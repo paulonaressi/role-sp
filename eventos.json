@@ -1,6 +1,6 @@
 {
  "meta": {
-  "atualizado_em": "2026-11-26",
+  "atualizado_em": "2026-11-30",
   "fontes": [
    "ABC da Comunicação",
    "ABC do ABC",
@@ -10,18 +10,14 @@
    "Agenda Cultural São Paulo",
    "Amigos da Arte",
    "BaresSP",
-   "Bilheteria Express",
    "Billboard Brasil / Eventim",
-   "Blue Note SP",
    "CCBB SP",
    "CCBB São Paulo",
    "Casa Natura Musical",
    "Catraca Livre",
-   "Centro Cultural São Paulo",
    "Cinemateca Brasileira",
    "Correio da Manhã (site oficial: festivalcinemaitaliano.com)",
    "Elle Brasil",
-   "Espaço Unimed",
    "Eventim",
    "Guia da Semana",
    "IMS",
@@ -35,8 +31,6 @@
    "Museu da Imigração",
    "Museu do Futebol",
    "Museu do Ipiranga",
-   "Nubank Parque",
-   "Osesp",
    "Parque Ibirapuera / A Cidade de São Paulo",
    "Parque Villa-Lobos / A Cidade de São Paulo",
    "Passeios",
@@ -73,16 +67,11 @@
    "Sympla",
    "Sympla / Catraca Livre",
    "Sympla / São Paulo para Crianças",
-   "Sympla / Teatro Santander",
    "São Paulo para Crianças",
    "São Paulo para Crianças (site oficial bloqueado para leitura)",
-   "Teatro FAAP",
    "Teatro Renaissance",
-   "Teatro Sérgio Cardoso (Amigos da Arte)",
    "Theatro Municipal de São Paulo",
    "Ticketmaster",
-   "Ticketmaster Brasil",
-   "Tokio Marine Hall",
    "Uhuu",
    "Visite São Paulo / Eventim",
    "ma.to"
@@ -783,35 +772,6 @@
    "bom_para_criancas": false,
    "link": "https://www.correiodamanha.com.br/nacional/sao-paulo/2026/10/325673-festival-de-cinema-italiano-tera-sessoes-gratuitas.html",
    "fonte": "Correio da Manhã (site oficial: festivalcinemaitaliano.com)",
-   "promocao": null
-  },
-  {
-   "titulo": "Cine na Praça - novembro (CCSP)",
-   "categoria": "cinema",
-   "subcategoria": "cinema ao ar livre",
-   "descricao": "Sessões grátis às 19h no Jardim Suspenso: Interestelar (6), Ilha de Cachorros (7), filmes do MixBrasil (12-14), Tim Maia (19), Festival Nicho (20) e mais.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "19:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Jardim Suspenso",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://abcdoabc.com.br/cine-na-praca-tera-sessoes-gratuitas/",
-   "fonte": "ABC do ABC",
    "promocao": null
   },
   {
@@ -2711,30 +2671,6 @@
    "promocao": null
   },
   {
-   "categoria": "cinema",
-   "tipo_data": "temporada",
-   "datas": null,
-   "endereco": "Largo Senador Raul Cardoso, 207",
-   "bairro": "Vila Clementino",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "fonte": "Cinemateca Brasileira",
-   "promocao": null,
-   "local": "Cinemateca Brasileira",
-   "titulo": "8º Festival Nicho",
-   "subcategoria": "mostra de cinema",
-   "descricao": "Festival com mostras de clássicos e de filmes internacionais, com sessões na Cinemateca e encerramento na Sala Grande Otelo.",
-   "inicio": "2026-11-25",
-   "fim": "2026-11-27",
-   "dias_horarios": "25 a 27/11, sessões às 20h",
-   "link": "https://cinemateca.org.br/serie/8o-festival-nicho/"
-  },
-  {
    "titulo": "O Ser Querido",
    "categoria": "cinema",
    "subcategoria": "drama",
@@ -3095,92 +3031,52 @@
    "promocao": null
   },
   {
-   "titulo": "Sábado Infantil: Alice dos Anjos (Cinemateca)",
+   "titulo": "Jumanji: Mundo Real",
    "categoria": "cinema",
-   "subcategoria": "sessão infantil",
-   "descricao": "Sessão do Sábado Infantil na Sala Grande Otelo da Cinemateca.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "14:30"
-    }
-   ],
-   "inicio": null,
+   "subcategoria": "aventura",
+   "descricao": "Nova aventura da franquia Jumanji, com Dwayne Johnson, Jack Black e Karen Gillan. Estreia prevista para o Natal.",
+   "tipo_data": "temporada",
+   "datas": null,
+   "inicio": "2026-12-24",
    "fim": null,
-   "dias_horarios": null,
-   "local": "Cinemateca Brasileira",
-   "endereco": "Largo Senador Raul Cardoso, 207",
-   "bairro": "Vila Mariana",
+   "dias_horarios": "Horários no link",
+   "local": "Vários cinemas",
+   "endereco": null,
+   "bairro": null,
    "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://cinemateca.org.br/exibicao/sabado-infantil-alice-dos-anjos/",
-   "fonte": "Cinemateca Brasileira",
-   "promocao": null
-  },
-  {
-   "titulo": "Os Doces Bárbaros (13º Festival de Finos Filmes)",
-   "categoria": "cinema",
-   "subcategoria": "sessão especial",
-   "descricao": "Sessão especial do 13º Festival de Finos Filmes na Sala Grande Otelo da Cinemateca.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Cinemateca Brasileira",
-   "endereco": "Largo Senador Raul Cardoso, 207",
-   "bairro": "Vila Mariana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
+   "regiao": null,
    "preco_min": null,
    "preco_max": null,
    "gratuito": false,
    "faixa_etaria": null,
    "bom_para_criancas": false,
-   "link": "https://cinemateca.org.br/exibicao/sessao-especial-os-doces-barbaros/",
-   "fonte": "Cinemateca Brasileira",
+   "link": "https://www.adorocinema.com/filmes/agenda/mes/mes-2026-12/",
+   "fonte": "AdoroCinema",
    "promocao": null
   },
   {
-   "titulo": "Family Fest by Hasbro",
-   "categoria": "infantil",
-   "subcategoria": "experiência imersiva",
-   "descricao": "Vila de brincadeiras com cenários de Peppa Pig, Play-Doh, My Little Pony, Furby, NERF, Transformers e Monopoly. Horário agendado; menores de 2 anos não pagam.",
+   "titulo": "Cinco Júlias",
+   "categoria": "cinema",
+   "subcategoria": "comédia",
+   "descricao": "Comédia brasileira dirigida por Matheus Souza, com Jade Picon no elenco.",
    "tipo_data": "temporada",
    "datas": null,
-   "inicio": "2026-10-08",
-   "fim": "2026-11-29",
-   "dias_horarios": "terça a domingo; ingressos a partir das 10h, com agendamento",
-   "local": "Shopping Eldorado",
+   "inicio": "2026-12-24",
+   "fim": null,
+   "dias_horarios": "Horários no link",
+   "local": "Vários cinemas",
    "endereco": null,
-   "bairro": "Pinheiros",
+   "bairro": null,
    "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 25.0,
-   "preco_max": 150.0,
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
    "gratuito": false,
-   "faixa_etaria": "Todas as idades",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/family-fest-by-hasbro-sp/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": {
-    "texto": "Entrada Combo 3x2: três ingressos pelo preço de dois, conforme disponibilidade da sessão",
-    "validade": null,
-    "link": "https://saopauloparacriancas.com.br/family-fest-by-hasbro-sp/",
-    "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-11-04"
-   }
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "link": "https://www.adorocinema.com/filmes/agenda/mes/mes-2026-12/",
+   "fonte": "AdoroCinema",
+   "promocao": null
   },
   {
    "titulo": "Villa de Natal São Paulo 2026",
@@ -3231,30 +3127,6 @@
    "promocao": null
   },
   {
-   "titulo": "O bocejo da serpente",
-   "categoria": "teatro",
-   "subcategoria": "infantil / poesia",
-   "descricao": "Espetáculo lúdico sobre a busca por poemas perdidos, inspirado no livro homônimo de Antônia Gomes Minchoni.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-08-02",
-   "fim": "2026-11-29",
-   "dias_horarios": "domingos 16h (ingressos gratuitos pelo Inti, na terça anterior)",
-   "local": "Itaú Cultural",
-   "endereco": "Av. Paulista, 149",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.itaucultural.org.br/secoes/agenda/o-bocejo-da-serpente-aborda-a-poetica-e-o-ludico-na-busca-por-poesias-perdidas",
-   "fonte": "Itaú Cultural",
-   "promocao": null
-  },
-  {
    "titulo": "O Show da Luna no Planetário",
    "categoria": "infantil",
    "subcategoria": "show / sessão de planetário",
@@ -3276,39 +3148,6 @@
    "bom_para_criancas": true,
    "link": "https://agendaculturalsaopaulo.com/eventos/sessao-infantil-o-show-da-luna-no-planetario-no-parque-ibirapuera-788/",
    "fonte": "Agenda Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "O Violinista Mosca Morta",
-   "categoria": "infantil",
-   "subcategoria": "palhaçaria e música",
-   "descricao": "Espetáculo de palhaçaria com música ao vivo, com Pedro Caroca. Crianças até 2 anos não pagam.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "15:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro B32",
-   "endereco": "Av. Brigadeiro Faria Lima, 3.732",
-   "bairro": "Itaim Bibi",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 40.0,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/teatro-b32-programacao-infantil-abril-2025/",
-   "fonte": "São Paulo para Crianças",
    "promocao": null
   },
   {
@@ -3338,30 +3177,6 @@
     "idade_max_meses": 23,
     "verificado_em": "2026-11-04"
    },
-   "promocao": null
-  },
-  {
-   "titulo": "PiraPop Park",
-   "categoria": "infantil",
-   "subcategoria": "parque indoor",
-   "descricao": "Parque coberto com circuito inflável, camas elásticas, piscina de bolinhas em área para bebês e cantinhos de faz de conta.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-04",
-   "fim": "2026-11-29",
-   "dias_horarios": "qua a sex 12h-18h; sáb, dom e feriados 12h-19h",
-   "local": "PiraPop Park",
-   "endereco": "R. Adolfo Gordo, 139",
-   "bairro": "Campos Elíseos",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "Todas as idades",
-   "bom_para_criancas": true,
-   "link": "https://agendaculturalsaopaulo.com/eventos/pirapop-park-no-sp/",
-   "fonte": "Agenda Cultural São Paulo",
    "promocao": null
   },
   {
@@ -3443,22 +3258,6 @@
    "descricao": "Musical natalino de 60 minutos para crianças e adultos, em sessões à tarde no Teatro Shopping Metrô Tatuapé. Também há sessões no Multiplan Morumbi em 19 e 20/12.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "17:30"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "17:30"
-    },
     {
      "data": "2026-12-05",
      "hora": "15:00"
@@ -3556,30 +3355,6 @@
    "promocao": null
   },
   {
-   "titulo": "Nós e Ninhos, Roupa de Brincar (Sesc 14 Bis)",
-   "categoria": "infantil",
-   "subcategoria": "brincar com bebês",
-   "descricao": "Tecidos viram ninhos, capas e esconderijos para bebês brincarem junto com os cuidadores.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-01",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb, dom e feriado, 10h-12h",
-   "local": "Sesc 14 Bis",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 3 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
    "titulo": "Brinquedos Naturalizados (Sesc 14 Bis)",
    "categoria": "infantil",
    "subcategoria": "instalação de brincar",
@@ -3598,54 +3373,6 @@
    "preco_max": null,
    "gratuito": true,
    "faixa_etaria": "a partir de 4 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Musicalização para Bebês (Sesc Santana)",
-   "categoria": "infantil",
-   "subcategoria": "música para bebês",
-   "descricao": "Cantigas e jogos sonoros para a primeira infância, com participação dos adultos.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-08",
-   "fim": "2026-11-29",
-   "dias_horarios": "domingos e feriado, 10h-12h",
-   "local": "Sesc Santana",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 3 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Primeiros Afrobrincares (Sesc Campo Limpo)",
-   "categoria": "infantil",
-   "subcategoria": "brincar com bebês",
-   "descricao": "Música, oralidade e brincadeiras afro-brasileiras para bebês e cuidadores.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-01",
-   "fim": "2026-11-29",
-   "dias_horarios": "domingos, 14h-16h",
-   "local": "Sesc Campo Limpo",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
    "bom_para_criancas": true,
    "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
    "fonte": "São Paulo para Crianças",
@@ -3694,236 +3421,6 @@
    "preco_max": null,
    "gratuito": true,
    "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Planeta Pelúcia (Sesc Belenzinho)",
-   "categoria": "infantil",
-   "subcategoria": "teatro",
-   "descricao": "Peça sobre uma criança que quer crescer antes da hora.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-24",
-   "fim": "2026-11-28",
-   "dias_horarios": "sáb, dom e feriado, 12h",
-   "local": "Sesc Belenzinho",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 12.0,
-   "preco_max": 40.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "#Sextinha! (Sesc Pinheiros)",
-   "categoria": "infantil",
-   "subcategoria": "brincar sensorial",
-   "descricao": "Brincadeiras sensoriais com texturas, cores e formas nas tardes de sexta.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-04",
-   "fim": "2026-11-27",
-   "dias_horarios": "sextas, 15h30-16h30",
-   "local": "Sesc Pinheiros",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Arquitetando (Sesc Pinheiros)",
-   "categoria": "infantil",
-   "subcategoria": "jogos de construção",
-   "descricao": "Jogos de construção em duas e três dimensões para os pequenos.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-07",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb e dom, 11h-14h",
-   "local": "Sesc Pinheiros",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincar Junto (Sesc Casa Verde)",
-   "categoria": "infantil",
-   "subcategoria": "brincar livre",
-   "descricao": "Espaço para brincar livremente em grupo, com crianças e adultos.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-07",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb, dom e feriado, 13h-15h e 16h30-17h30",
-   "local": "Sesc Casa Verde",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincadeiras da Mata Encantada (Sesc Vila Mariana)",
-   "categoria": "infantil",
-   "subcategoria": "brincar",
-   "descricao": "Brincadeiras coletivas ligadas à natureza e aos quintais; senhas 30 min antes.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-04",
-   "fim": "2026-11-28",
-   "dias_horarios": "sábados e feriado, 16h-17h30",
-   "local": "Sesc Vila Mariana",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Maré de Histórias (Sesc 24 de Maio)",
-   "categoria": "infantil",
-   "subcategoria": "leitura e oficina",
-   "descricao": "Leituras compartilhadas seguidas de atividades manuais.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-07",
-   "fim": "2026-11-28",
-   "dias_horarios": "sábados, 11h-12h",
-   "local": "Sesc 24 de Maio",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincantes (Sesc Santana)",
-   "categoria": "infantil",
-   "subcategoria": "brincar",
-   "descricao": "Vivência de brincadeiras com raízes afro-brasileiras.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-07",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb e dom, 15h-18h",
-   "local": "Sesc Santana",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Asas à Imaginação: Brinquedos que Voam! (Sesc Itaquera)",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Construção e lançamento de aviões, frisbees e paraquedas.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "10:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Itaquera",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "3 a 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Rei Menino (Sesc Bom Retiro)",
-   "categoria": "infantil",
-   "subcategoria": "teatro",
-   "descricao": "Pepê descobre as coroações de reis e rainhas na Penha (Festival Omodé).",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "12:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "12:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Bom Retiro",
-   "endereco": "Alameda Nothmann, 185",
-   "bairro": "Campos Elíseos",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 12.0,
-   "preco_max": 40.0,
-   "gratuito": false,
-   "faixa_etaria": null,
    "bom_para_criancas": true,
    "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
    "fonte": "São Paulo para Crianças",
@@ -4110,10 +3607,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    },
-    {
      "data": "2026-12-05",
      "hora": "15:00"
     }
@@ -4289,6 +3782,35 @@
    "fonte": "Catraca Livre"
   },
   {
+   "titulo": "Brincar e Imaginar (Maria Clara e JP)",
+   "categoria": "infantil",
+   "subcategoria": "show musical",
+   "descricao": "Show da dupla Maria Clara e JP com músicas e brincadeiras para a família, no Teatro Bradesco. Crianças até 2 anos não pagam.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": "14:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Teatro Bradesco (Bourbon Shopping)",
+   "endereco": null,
+   "bairro": "Perdizes",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": 55.0,
+   "preco_max": 80.0,
+   "gratuito": false,
+   "faixa_etaria": "Livre",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/maria-clara-jp-brincar-e-imaginar/",
+   "fonte": "São Paulo para Crianças",
+   "promocao": null
+  },
+  {
    "categoria": "cinema",
    "datas": [],
    "inicio": null,
@@ -4361,14 +3883,14 @@
    "gratis_crianca": {
     "regra": "ingressos valem a partir de 2 anos; menores de 2 só apresentam documento",
     "idade_max_meses": 23,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "promocao": {
     "texto": "Ingresso Reserva promocional R$ 150 (cheio R$ 380), com agendamento. Professor e 60+ pagam R$ 100. · Animália Diversão + Aventura por R$ 40 online (R$ 50 na bilheteria) junto com Reserva promocional; sem combo, R$ 100.",
-    "validade": null,
+    "validade": "2027-01-31",
     "link": "https://animaliapark.com.br/precos-e-horario/",
     "fonte": "Animália Park (site oficial)",
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4397,14 +3919,14 @@
    "gratis_crianca": {
     "regra": "0 a 3 anos, 11 meses e 29 dias não pagam (com documento)",
     "idade_max_meses": 47,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "promocao": {
-    "texto": "\"Todo mundo paga meia\" a partir de R$ 69,90 e Combo Black November a partir de R$ 129,90 na página de ingressos.",
+    "texto": "\"Todo mundo paga meia\" a partir de R$ 69,90 e Combo Black November a partir de R$ 119,90 na página de ingressos.",
     "validade": null,
     "link": "https://www.zoologico.com.br/tickets",
     "fonte": "Zoo SP (site oficial)",
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4433,14 +3955,14 @@
    "gratis_crianca": {
     "regra": "até 3 anos, 11 meses e 30 dias não pagam; 4 a 13 anos pagam meia",
     "idade_max_meses": 47,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "promocao": {
-    "texto": "Combão Black November a partir de R$ 129,90 (avulso a partir de R$ 99,90). Itens e datas não informados.",
+    "texto": "Combo Black November a partir de R$ 119,90 (avulso a partir de R$ 89,90). Itens e datas não informados.",
     "validade": null,
     "link": "https://www.simbasafari.com.br/tickets",
     "fonte": "Simba Safari (site oficial)",
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4469,14 +3991,14 @@
    "gratis_crianca": {
     "regra": "ingresso infantil de 2 a 12 anos; site oficial não cita gratuidade para menores de 2, confirme",
     "idade_max_meses": 23,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "promocao": {
     "texto": "Ingresso promocional online: adulto R$ 150, infantil (2 a 12 anos) R$ 120 (cheio R$ 300); segundas R$ 120 para todos. Promo por tempo limitado.",
     "validade": null,
     "link": "https://aquariodesp.com.br/site/preco-e-horarios/",
     "fonte": "Aquário de SP (site oficial)",
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4600,14 +4122,14 @@
    "gratis_crianca": {
     "regra": "até 1 ano e 11 meses não pagam",
     "idade_max_meses": 23,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "promocao": {
     "texto": "Compra antecipada pelo site: ingresso por R$ 72,90 (de R$ 79,90).",
     "validade": null,
     "link": "https://www.bichomania.com.br",
     "fonte": "Bichomania (site oficial)",
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4969,7 +4491,7 @@
    "gratis_crianca": {
     "regra": "crianças até 7 anos não pagam",
     "idade_max_meses": 83,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-11-30"
    },
    "promocao": null,
    "verificado_em": "2026-11-23"
@@ -5421,59 +4943,6 @@
    "promocao": null
   },
   {
-   "categoria": "infantil",
-   "tipo_data": "temporada",
-   "datas": null,
-   "cidade": "São Paulo",
-   "gratuito": false,
-   "promocao": null,
-   "preco_max": 40.0,
-   "titulo": "Planeta Pelúcia",
-   "subcategoria": "teatro infantil",
-   "descricao": "Pati, de nove anos, quer crescer logo, mas se afasta do ursinho de pelúcia e precisa reencontrar a imaginação. Peça sobre a pressa de crescer; 60 minutos.",
-   "inicio": null,
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb e dom 12h; sessão extra sex 20/11 12h",
-   "local": "Sesc Belenzinho (Teatro)",
-   "endereco": "Rua Padre Adelino, 1.000",
-   "bairro": "Belenzinho",
-   "regiao": "Zona Leste",
-   "preco_min": 12.0,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://abcdoabc.com.br/planeta-pelucia-adultizacao-sesc-belenzinho/",
-   "fonte": "ABC do ABC (Sesc SP)"
-  },
-  {
-   "titulo": "Leiturinha | Vozes negras na Literatura",
-   "categoria": "infantil",
-   "subcategoria": "leitura",
-   "descricao": "Leitura mediada de autoras e autores negros na biblioteca, com oralidade, corpo e escuta para crianças e famílias. Domingos à tarde.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "13:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo Amaro - Biblioteca",
-   "endereco": "Rua Amador Bueno, 505",
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/leiturinha-vozes-negras-na-literatura",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
    "titulo": "Espaço de Brincar",
    "categoria": "infantil",
    "subcategoria": "espaço de brincar",
@@ -5494,97 +4963,6 @@
    "faixa_etaria": "0 a 6 anos",
    "bom_para_criancas": true,
    "link": "https://www.sescsp.org.br/programacao/espaco-de-brincar-5",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Traquinartes",
-   "categoria": "infantil",
-   "subcategoria": "brincar livre",
-   "descricao": "Brincar livre ao ar livre com jogos e brincadeiras tradicionais para crianças e suas famílias, no quiosque do Sesc Santana.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santana - Quiosque",
-   "endereco": "Avenida Luiz Dumont Villares, 579",
-   "bairro": "Santana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/traquinartes-brincadeiras-de-quintal",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Domingo de Brincar",
-   "categoria": "infantil",
-   "subcategoria": "brincadeira",
-   "descricao": "Brincadeiras e vivências sensoriais com elementos da natureza para bebês e crianças de até seis anos e seus adultos, aos domingos.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo André - Espaço de Brincar",
-   "endereco": "Rua Tamarutaca, 302",
-   "bairro": "Vila Guiomar",
-   "cidade": "Santo André",
-   "regiao": "Grande SP",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/domingo-de-brincar",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincadeiras da Mata Encantada",
-   "categoria": "infantil",
-   "subcategoria": "contação brincante",
-   "descricao": "História-brincante de faz de conta numa mata encantada, para crianças de até 6 anos e adultos. Dura 30 minutos; senhas no térreo.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Vila Mariana - Sala CURUMIM (Torre A, 5° Andar)",
-   "endereco": "Rua Pelotas, 141",
-   "bairro": "Vila Mariana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/brincadeiras-da-mata-encantada",
    "fonte": "Sesc SP",
    "promocao": null
   },
@@ -5618,175 +4996,6 @@
    "promocao": null
   },
   {
-   "titulo": "Que Som É Esse?",
-   "categoria": "infantil",
-   "subcategoria": "música",
-   "descricao": "Experiência musical de descobertas sonoras para bebês e crianças no Espaço de Brincar do Sesc Casa Verde.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Casa Verde - Espaço de Brincar",
-   "endereco": "Av. Casa Verde, 327",
-   "bairro": "Jardim São Bento",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/que-som-e-esse-3",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "As Irmãs Bellaneiro",
-   "categoria": "infantil",
-   "subcategoria": "circo",
-   "descricao": "Palhaças instrumentistas e um músico excêntrico levam ao picadeiro as gags tradicionais do circo brasileiro. Dura uma hora.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc São Caetano - Área de Convivência",
-   "endereco": "Rua Piauí, 554",
-   "bairro": "Santa Paula",
-   "cidade": "São Caetano do Sul",
-   "regiao": "Grande SP",
-   "preco_min": 20.0,
-   "preco_max": 40.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/as-irmas-bellaneiro-4",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Pernambucaninhus",
-   "categoria": "infantil",
-   "subcategoria": "show musical",
-   "descricao": "Música ao vivo e histórias interativas sobre a cultura popular pernambucana, usando objetos do dia a dia como instrumentos.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc 24 de Maio - Área de Convivência | 3º andar (26/11) e Praça - Térreo (28 e 29/11)",
-   "endereco": "Rua 24 de Maio, 109",
-   "bairro": "Centro",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/pernambucaninhus",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincantes",
-   "categoria": "infantil",
-   "subcategoria": "brincadeira",
-   "descricao": "Brincadeiras tradicionais, música, dança e cantigas afro-brasileiras para crianças e famílias no Espaço de Brincar.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "15:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santana - Espaço de Brincar",
-   "endereco": "Avenida Luiz Dumont Villares, 579",
-   "bairro": "Santana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/brincantes-6",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincar Juntos",
-   "categoria": "infantil",
-   "subcategoria": "espaço de brincar",
-   "descricao": "Brincar livre para crianças de 0 a 6 anos e suas famílias no Espaço de Brincar do Sesc Casa Verde, em dois horários.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "13:00"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "16:30"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "13:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "16:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Casa Verde - Espaço de Brincar",
-   "endereco": "Av. Casa Verde, 327",
-   "bairro": "Jardim São Bento",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "0 a 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/brincar-juntos",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
    "titulo": "Espaço de Brincar",
    "categoria": "infantil",
    "subcategoria": "espaço de brincar",
@@ -5811,130 +5020,6 @@
    "promocao": null
   },
   {
-   "titulo": "Mãos que brincam",
-   "categoria": "infantil",
-   "subcategoria": "brincadeira",
-   "descricao": "Vivência para bebês, crianças e adultos brincarem juntos com elementos da natureza e brinquedos tradicionais de quintal.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "13:30"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "13:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc 24 de Maio - Espaço de Brincar | 9º andar",
-   "endereco": "Rua 24 de Maio, 109",
-   "bairro": "Centro",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/maos-que-brincam-2",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "IBEJADA",
-   "categoria": "infantil",
-   "subcategoria": "dança",
-   "descricao": "Espetáculo de dança sobre irmandade, coragem e cuidado, com narrativa doce e fantasiosa. Dura 45 minutos; classificação livre.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:30"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "16:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pompeia - Área de Convivência",
-   "endereco": "Rua Clélia, 93",
-   "bairro": "Pompeia",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/ibejada-6",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Forró CCSP convida Os Bocadas",
-   "categoria": "show",
-   "subcategoria": "forró",
-   "descricao": "Show de forró pé de serra, xote e baião ao ar livre no Jardim Sul do CCSP, com entrada gratuita e classificação livre.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "19:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Jardim Sul",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/forro-ccsp-convida-os-bocadas/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Yoga com Sitar",
-   "categoria": "esporte",
-   "subcategoria": "yoga e música",
-   "descricao": "Prática de yoga e meditação acompanhada de música ao vivo de sitar, nas quintas à noite no Jardim Suspenso. Gratuito.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Jardim Suspenso",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/yoga-com-sitar-3",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
    "titulo": "Ruas Abertas - Avenida Paulista",
    "categoria": "passeio",
    "subcategoria": "rua aberta",
@@ -5956,523 +5041,6 @@
    "bom_para_criancas": true,
    "link": "https://prefeitura.sp.gov.br/web/se/w/programa-ruas-abertas",
    "fonte": "Prefeitura de São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Eugênia e os Robôs",
-   "categoria": "teatro",
-   "subcategoria": "teatro infantojuvenil",
-   "descricao": "Peça inspirada no livro de Janaina Tokitaka: menina que se entende melhor com seus robôs do que com as pessoas descobre que nem tudo pode ser controlado. 60 min; horário a confirmar no site.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pinheiros - Auditório (3º andar)",
-   "endereco": "Rua Paes Leme, 195",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/programacao/eugenia-e-os-robos",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Marie e a Descoberta Luminosa",
-   "categoria": "teatro",
-   "subcategoria": "teatro para família",
-   "descricao": "Companhia Delas conta, com humor e poesia, a vida de Marie Curie da infância às descobertas sobre radioatividade. 60 min; horários a confirmar no site.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Ipiranga - Teatro",
-   "endereco": "Rua Bom Pastor, 822",
-   "bairro": "Ipiranga",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/programacao/marie-e-a-descoberta-luminosa-5",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Livros Bichos",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Oficina para crianças e adultos: inspirados em bichos da fauna brasileira, as famílias montam livrinhos com papéis coloridos e depois contam as histórias. Grátis, 2h.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Campo Limpo - Conteiner Oficinas",
-   "endereco": "Rua Nossa Senhora do Bom Conselho, 120",
-   "bairro": "Campo Limpo",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/livros-bichos",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "LabIN - Seres aquáticos em aquarela",
-   "categoria": "infantil",
-   "subcategoria": "oficina para famílias",
-   "descricao": "Laboratório criativo para famílias: pintar peixes, águas-vivas e outros bichos do mar com aquarela, brincando com manchas e transparências. Senhas no local 30 min antes.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pompeia - Espaço de Tecnologias e Artes",
-   "endereco": "Rua Clélia, 93",
-   "bairro": "Pompeia",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/labin-seres-aquaticos-em-aquarela",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Pequenos Sons, Grandes Encontros",
-   "categoria": "infantil",
-   "subcategoria": "musicalização",
-   "descricao": "Encontros de musicalização para crianças de até 6 anos com seus responsáveis, com canções, histórias e jogos sonoros. Exige inscrição prévia (vagas limitadas).",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Vila Mariana - Centro de Música, Sala 3 (2º andar, Torre A)",
-   "endereco": "Rua Pelotas, 141",
-   "bairro": "Vila Mariana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/pequenos-sons-grandes-encontros",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Musicalização para Bebês",
-   "categoria": "infantil",
-   "subcategoria": "musicalização",
-   "descricao": "Oficina para a primeiríssima infância com cantigas, percussão, escuta e movimento, valorizando culturas afro-brasileira e indígena. Grátis, sem retirada de ingresso.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "10:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santana - Quiosque",
-   "endereco": "Avenida Luiz Dumont Villares, 579",
-   "bairro": "Santana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "bebês",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/musicalizacao-para-bebes-4",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Nós e ninhos, roupa de brincar",
-   "categoria": "infantil",
-   "subcategoria": "brincar com bebês",
-   "descricao": "Vivência para crianças de 0 a 3 anos e cuidadores: tecidos viram ninhos, capas e esconderijos para brincar e se mexer juntos. Grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "10:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "10:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc 14 Bis - Espaço de Brincar (térreo)",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "0 a 3 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/nos-e-ninhos-roupa-de-brincar",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Kizombinha",
-   "categoria": "infantil",
-   "subcategoria": "roda cantada para bebês",
-   "descricao": "Roda cantada multissensorial da Cia. Alcina da Palavra com músicas afro-brasileiras, pandeiro, caxixi e djembê. Das 10h30 às 14h30, entra e sai livre. Grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "10:30"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "10:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Ipiranga - Sala 2",
-   "endereco": "Rua Bom Pastor, 822",
-   "bairro": "Ipiranga",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "bebês e crianças",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/kizombinha_nov",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Stop Motion para Crianças",
-   "categoria": "infantil",
-   "subcategoria": "oficina de animação",
-   "descricao": "Oficina gratuita de 2 horas em que as crianças criam pequenas animações quadro a quadro. Inscrição no local, 30 min antes.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pinheiros - Espaço de Tecnologias e Artes (2º andar)",
-   "endereco": "Rua Paes Leme, 195",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/programacao/stop-motion-para-criancas",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Inventatório",
-   "categoria": "infantil",
-   "subcategoria": "vivência de brincar",
-   "descricao": "Vivência de brincar e inventar para crianças de até 6 anos, com Rosas Periféricas. 2 horas, grátis, sem retirada de ingresso.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "15:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Consolação - Sala Gama (7º andar)",
-   "endereco": "Rua Dr. Vila Nova, 245",
-   "bairro": "Vila Buarque",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/inventatorio",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Primeiros Afrobrincares",
-   "categoria": "infantil",
-   "subcategoria": "brincar com bebês",
-   "descricao": "Encontro com o coletivo Brincar d'África para bebês de 0 a 3 anos com familiares (aceita até 6 anos), com brincadeiras e música de matriz africana. Grátis, 2h.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Campo Limpo - Conteiner Espaço de Brincar",
-   "endereco": "Rua Nossa Senhora do Bom Conselho, 120",
-   "bairro": "Campo Limpo",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "0 a 3 anos (até 6)",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/primeiros-afrobrincares-3",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Requebrando",
-   "categoria": "danca",
-   "subcategoria": "dança de rua",
-   "descricao": "Encontro de dança da companhia Diladin que celebra danças nascidas nas ruas e a memória do corpo negro periférico. Ao ar livre, 60 min, grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "15:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Avenida Paulista - Bulevar (ao lado da unidade)",
-   "endereco": "Av. Paulista, 119",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/programacao/requebrando-12",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Banzo",
-   "categoria": "infantil",
-   "subcategoria": "contação de histórias",
-   "descricao": "Contação de histórias performática do Ateliê Afrocultural sobre o banzo, a saudade dos africanos escravizados, e sobre memória e resistência negra. Grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Interlagos - Hall de Exposições",
-   "endereco": "Avenida Manuel Alves Soares, 1100",
-   "bairro": "Parque Colonial",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/programacao/banzo",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Ateliê para a família: criando com material reciclável",
-   "categoria": "infantil",
-   "subcategoria": "oficina para famílias",
-   "descricao": "Oficina de 90 minutos para crianças e adultos criarem juntos com materiais reaproveitados. Vagas limitadas; senhas no local 30 min antes.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "14:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo Amaro - Espaço de Tecnologias e Artes",
-   "endereco": "Rua Amador Bueno, 505",
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/atelie-para-a-familia-criando-com-material-reciclavel-3",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Arquitetando",
-   "categoria": "infantil",
-   "subcategoria": "jogos de construção",
-   "descricao": "A Cia. Volta e Meia leva peças coloridas de papelão que se encaixam para as crianças construírem e brincarem livremente. Grátis, 3 horas.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "11:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pinheiros - Espaço de Brincar",
-   "endereco": "Rua Paes Leme, 195",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/arquitetando-6",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Corpo brincante: brincadeiras e cantigas",
-   "categoria": "infantil",
-   "subcategoria": "brincadeiras",
-   "descricao": "Vivência de brincadeiras de roda e cantigas para crianças, com Ossaîê e Blenda Souto. 2 horas, grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc 14 Bis - Pracinha",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/corpo-brincante-brincadeiras-e-cantigas",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Maré de Histórias",
-   "categoria": "infantil",
-   "subcategoria": "contação de histórias",
-   "descricao": "Oficina de histórias de 1 hora para bebês e crianças até 6 anos acompanhados de um adulto, no Espaço de Brincar. Grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc 24 de Maio - Espaço de Brincar (9º andar)",
-   "endereco": "Rua 24 de Maio, 109",
-   "bairro": "Centro",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/mare-de-historias-4",
-   "fonte": "Sesc SP",
    "promocao": null
   },
   {
@@ -6548,64 +5116,6 @@
    "promocao": null
   },
   {
-   "titulo": "Jogos de Tabuleiro Africano",
-   "categoria": "infantil",
-   "subcategoria": "oficina de jogos",
-   "descricao": "Oficina para conhecer e jogar jogos de tabuleiro de origem africana, suas histórias e estratégias. Grátis, sem inscrição.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "13:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Interlagos - Hall de Exposições",
-   "endereco": "Avenida Manuel Alves Soares, 1100",
-   "bairro": "Parque Colonial",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/programacao/jogos-de-tabuleiro-africano-2",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Kalunga Mar",
-   "categoria": "infantil",
-   "subcategoria": "teatro infantil",
-   "descricao": "A palhaça Ursa Maior navega num barquinho por mares e ilhas em busca de um lugar seguro; peça da Indômita Cia. sobre travessias vista pela infância. Grátis.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Mogi das Cruzes - Geodésica",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "Mogi das Cruzes",
-   "regiao": "Grande SP",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/kalunga-mar-4",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
    "categoria": "infantil",
    "tipo_data": "temporada",
    "datas": null,
@@ -6640,30 +5150,6 @@
    "bom_para_criancas": true,
    "fonte": "Sesc SP",
    "promocao": null,
-   "endereco": "Rua Paes Leme, 195",
-   "bairro": "Pinheiros",
-   "titulo": "#Sextinha!",
-   "subcategoria": "oficina / brincar",
-   "descricao": "Brincadeiras e experiências sensoriais para crianças e adultos de referência explorarem sentidos, texturas, cores e formas. Grátis, até 6 anos.",
-   "inicio": "2026-11-06",
-   "fim": "2026-11-27",
-   "dias_horarios": "sextas, 15h30-16h30",
-   "local": "Sesc Pinheiros - Espaço de Brincar",
-   "regiao": "Zona Oeste",
-   "faixa_etaria": "até 6 anos",
-   "link": "https://www.sescsp.org.br/programacao/sextinha/"
-  },
-  {
-   "categoria": "infantil",
-   "tipo_data": "temporada",
-   "datas": null,
-   "cidade": "São Paulo",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "bom_para_criancas": true,
-   "fonte": "Sesc SP",
-   "promocao": null,
    "endereco": null,
    "bairro": "Itaquera",
    "titulo": "Quintal do Curumim: Ateliê de Brincadeiras",
@@ -6678,348 +5164,12 @@
    "link": "https://www.sescsp.org.br/programacao/quintal-do-curumim-atelie-de-brincadeiras/"
   },
   {
-   "titulo": "Contação de história: Um mundo dentro de mim",
-   "categoria": "infantil",
-   "subcategoria": "contação de histórias",
-   "descricao": "Contação de histórias gratuita na Sala de Leitura Infantil do CCSP, por ordem de chegada e conforme a lotação.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "15:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Sala de Leitura Infantil Lizette Negreiros",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://centrocultural.sp.gov.br/contacao-de-historia-um-mundo-dentro-de-mim-com-dut/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Estação Nerd: Novembro (28/11)",
-   "categoria": "infantil",
-   "subcategoria": "cultura geek",
-   "descricao": "Ação cultural gratuita na Gibiteca Henfil, ligada aos quadrinhos e à cultura nerd.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Gibiteca Henfil",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/estacao-nerd-novembro-3/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Estação Nerd: André Vianco, histórias de vampiros, monstros e lendas",
-   "categoria": "infantil",
-   "subcategoria": "cultura geek",
-   "descricao": "Encontro gratuito na Gibiteca Henfil sobre histórias de vampiros, monstros e lendas.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Gibiteca Henfil",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/estacao-nerd-andre-vianco-historias-de-vampiros-monstros-e-lendas/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Piano na Praça com Gogô",
-   "categoria": "show",
-   "subcategoria": "piano",
-   "descricao": "Apresentação de piano gratuita ao ar livre na Praça das Bibliotecas do CCSP.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Praça das Bibliotecas",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/piano-na-praca-com-gogo/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Carta ao pai de Franz Kafka",
-   "categoria": "teatro",
-   "subcategoria": "teatro",
-   "descricao": "Espetáculo teatral gratuito no Espaço Ademar Guerra, por ordem de chegada.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "20:30"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "20:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Espaço Ademar Guerra",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/carta-ao-pai-de-franz-kafka/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Arquivo OL: Kxa, Red Lion, Rob Malako e Gioprod",
-   "categoria": "show",
-   "subcategoria": "reggae",
-   "descricao": "Tarde de música gratuita no Jardim Sul do CCSP com Kxa, Red Lion, Rob Malako e Gioprod.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "13:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Jardim Sul",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/arquivo-ol-original-legalize-it-convida-kxa-red-lion-rob-malako-gioprod/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Prisma",
-   "categoria": "show",
-   "subcategoria": "música",
-   "descricao": "Programação musical gratuita aos sábados no Jardim Suspenso do CCSP.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-14",
-   "fim": "2026-11-28",
-   "dias_horarios": "sábados, 15h às 19h",
-   "local": "Centro Cultural São Paulo - Jardim Suspenso",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/prisma-3/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "O Caso Lorena",
-   "categoria": "teatro",
-   "subcategoria": "teatro",
-   "descricao": "Espetáculo teatral gratuito na Sala Jardel Filho, por ordem de chegada.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-12",
-   "fim": "2026-11-28",
-   "dias_horarios": "diariamente, 20h30",
-   "local": "Centro Cultural São Paulo - Sala Jardel Filho",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/o-caso-lorena/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "35º Programa de Exposições do CCSP",
-   "categoria": "exposicao",
-   "subcategoria": "artes visuais",
-   "descricao": "Exposições gratuitas nos pisos Caio Graco e Flávio de Carvalho do CCSP.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-12",
-   "fim": "2026-11-29",
-   "dias_horarios": "diariamente 10h às 20h",
-   "local": "Centro Cultural São Paulo - Pisos Caio Graco e Flávio de Carvalho",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/35o-programa-de-exposicoes-do-ccsp/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Aulas de forró com Thamyra Miranda",
-   "categoria": "danca",
-   "subcategoria": "forró",
-   "descricao": "Aulas semanais de forró no Jardim Sul, gratuitas e por ordem de chegada.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Jardim Sul",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/aulas-de-forro-com-thamyra-miranda/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Passinho Charme com Murilo Prado",
-   "categoria": "danca",
-   "subcategoria": "aula de dança",
-   "descricao": "Aula semanal de passinho charme na Sala de Ensaio 1, gratuita e por ordem de chegada.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "19:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Centro Cultural São Paulo - Sala de Ensaio 1",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/passinho-charme-com-murilo-prado/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "1º Prêmio Cultural de Arquitetura Corporativa",
-   "categoria": "exposicao",
-   "subcategoria": "artes visuais",
-   "descricao": "Mostra em cartaz nas salas Tarsila do Amaral e Jardel Filho, com entrada gratuita.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-16",
-   "fim": "2026-11-29",
-   "dias_horarios": "diariamente, 10h às 20h",
-   "local": "Centro Cultural São Paulo - Sala Tarsila do Amaral",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/1o-premio-cultural-de-arquitetura-corporativa/",
-   "fonte": "Centro Cultural São Paulo",
-   "promocao": null
-  },
-  {
    "titulo": "Cantinho do Bebê",
    "categoria": "infantil",
    "subcategoria": "vivência sensorial",
    "descricao": "Vivência sensorial para bebês e crianças pequenas com cuidadores, usando água, argila, terra e tintas naturais. Gratuita.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "11:00"
-    },
     {
      "data": "2026-12-05",
      "hora": "11:00"
@@ -7048,30 +5198,6 @@
    "bom_para_criancas": true,
    "link": "https://www.sescsp.org.br/programacao/cantinho-do-bebe/",
    "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "8º Festival Nicho",
-   "categoria": "cinema",
-   "subcategoria": "festival de cinema",
-   "descricao": "Mostra de cinema gratuita na Sala Lima Barreto e no Jardim Suspenso; ingressos retirados na bilheteria uma hora antes.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-24",
-   "fim": "2026-11-27",
-   "dias_horarios": "diariamente até 27/11 (horários no site)",
-   "local": "Centro Cultural São Paulo - Sala Lima Barreto e Jardim Suspenso",
-   "endereco": "Rua Vergueiro, 1000",
-   "bairro": "Paraíso",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://centrocultural.sp.gov.br/8o-festival-nicho/",
-   "fonte": "Centro Cultural São Paulo",
    "promocao": null
   },
   {
@@ -7104,377 +5230,61 @@
    "promocao": null
   },
   {
-   "titulo": "Letrux - SadSexySillySongs",
-   "categoria": "show",
-   "subcategoria": "Pop",
-   "descricao": "Letrux encerra na casa a turnê do álbum SadSexySillySongs.",
+   "titulo": "A Futura Rainha (Cia. Mar)",
+   "categoria": "infantil",
+   "subcategoria": "teatro infantil",
+   "descricao": "Espetáculo sobre uma princesa que se perde na floresta e vive uma jornada de descobertas. Grátis, para todas as idades.",
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-11-28",
-     "hora": "21:00"
+     "data": "2026-12-19",
+     "hora": "16:00"
     }
    ],
    "inicio": null,
    "fim": null,
    "dias_horarios": null,
-   "local": "Casa Natura Musical",
-   "endereco": "Rua Artur de Azevedo, 2134",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 90.0,
-   "preco_max": 270.0,
-   "gratuito": false,
-   "faixa_etaria": "18 anos",
-   "bom_para_criancas": false,
-   "link": "https://casanaturamusical.com.br/eventos/letrux-2/",
-   "fonte": "Casa Natura Musical",
-   "promocao": null
-  },
-  {
-   "titulo": "A Perfect Circle",
-   "categoria": "show",
-   "subcategoria": "Rock alternativo",
-   "descricao": "A Perfect Circle, banda de Maynard James Keenan, toca no Suhai; Puscifer também participa da noite.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "21:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Suhai Music Hall",
-   "endereco": "Av. das Nações Unidas, 22540",
-   "bairro": null,
+   "local": "Sesc Campo Limpo - Tenda Praça",
+   "endereco": "Rua Nossa Senhora do Bom Conselho, 120",
+   "bairro": "Campo Limpo",
    "cidade": "São Paulo",
    "regiao": "Zona Sul",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "16 anos",
-   "bom_para_criancas": false,
-   "link": "https://suhaimusichall.com.br/evento/a-perfect-circle/",
-   "fonte": "Suhai Music Hall",
-   "promocao": null
-  },
-  {
-   "titulo": "Gipsy Kings by Diego Baliardo",
-   "categoria": "show",
-   "subcategoria": "Flamenco/World",
-   "descricao": "Diego Baliardo e os Gipsy Kings tocam rumba flamenca, com Sidney Magal como convidado especial.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "21:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Suhai Music Hall",
-   "endereco": "Av. das Nações Unidas, 22540",
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "16 anos",
-   "bom_para_criancas": false,
-   "link": "https://suhaimusichall.com.br/evento/gipsy-kings-by-diego-baliardo/",
-   "fonte": "Suhai Music Hall",
-   "promocao": {
-    "texto": "Clientes e colaboradores Suhai Seguradora: 15% de desconto na inteira, até 2 ingressos (opção 'Desconto Suhai').",
-    "validade": null,
-    "link": "https://suhaimusichall.com.br/evento/gipsy-kings-by-diego-baliardo/",
-    "fonte": "Suhai Music Hall",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Babymetal",
-   "categoria": "show",
-   "subcategoria": "Metal/J-pop",
-   "descricao": "Banda japonesa Babymetal mistura metal e j-pop no Espaço Unimed. Ingressos esgotados no site.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "21:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Espaço Unimed",
-   "endereco": "Rua Tagipuru, 795",
-   "bairro": "Barra Funda",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.espacounimed.com.br/show/babymetal/",
-   "fonte": "Espaço Unimed",
-   "promocao": null
-  },
-  {
-   "titulo": "Reggae Live Station",
-   "categoria": "show",
-   "subcategoria": "Reggae",
-   "descricao": "Tarde e noite de reggae com Leões de Israel, Edson Gomes e a banda americana Groundation.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Espaço Unimed",
-   "endereco": "Rua Tagipuru, 795",
-   "bairro": "Barra Funda",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "18 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.espacounimed.com.br/show/reggae-live-station-4/",
-   "fonte": "Espaço Unimed",
-   "promocao": {
-    "texto": "Membros do programa Azul: 30% de desconto em 1 ingresso comprado na bilheteria do Espaço Unimed, com cartão Tudo Azul.",
-    "validade": null,
-    "link": "https://www.espacounimed.com.br/show/reggae-live-station-4/",
-    "fonte": "Espaço Unimed",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Fagner",
-   "categoria": "show",
-   "subcategoria": "MPB",
-   "descricao": "Show do cantor cearense Fagner no Tokio Marine Hall.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "21:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Tokio Marine Hall",
-   "endereco": "R. Luis Seraphico Jr., 979",
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 210.0,
-   "preco_max": 405.0,
-   "gratuito": false,
-   "faixa_etaria": "16 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.tokiomarinehall.com.br/fagner-6/",
-   "fonte": "Tokio Marine Hall",
-   "promocao": {
-    "texto": "Segurados, colaboradores e corretores Tokio Marine: 20% de desconto, até 4 ingressos por CPF (não vale p/ meia).",
-    "validade": null,
-    "link": "https://www.tokiomarinehall.com.br/fagner-6/",
-    "fonte": "Tokio Marine Hall",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Crua: Jaloo Acústica",
-   "categoria": "show",
-   "subcategoria": "Pop",
-   "descricao": "Jaloo em versão acústica, com repertório de sua carreira.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Blue Note São Paulo",
-   "endereco": null,
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://bluenotesp.com/shows/crua-jaloo-acustica/",
-   "fonte": "Blue Note SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Lobão - Luau Indoor",
-   "categoria": "show",
-   "subcategoria": "Rock brasileiro",
-   "descricao": "Lobão faz seu show em formato de luau em duas sessões.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "22:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Blue Note São Paulo",
-   "endereco": null,
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://bluenotesp.com/shows/lobao/",
-   "fonte": "Blue Note SP",
-   "promocao": null
-  },
-  {
-   "titulo": "POP3 com George Israel, Henrique Portugal e Charles Gavin",
-   "categoria": "show",
-   "subcategoria": "Pop rock",
-   "descricao": "Trio formado por três nomes do rock nacional em duas sessões.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-11-27",
-     "hora": "22:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Blue Note São Paulo",
-   "endereco": null,
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://bluenotesp.com/shows/pop3-georgeisrael-henriqueportugal-e-charlesgavin/",
-   "fonte": "Blue Note SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Coro da Osesp recebe Pierre-Fabien Roubaty",
-   "categoria": "show",
-   "subcategoria": "Coral",
-   "descricao": "O Coro da Osesp recebe o regente convidado Pierre-Fabien Roubaty.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Estação Motiva Cultural",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 50.0,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://osesp.art.br/osesp/pt/concerto/1603",
-   "fonte": "Osesp",
-   "promocao": null
-  },
-  {
-   "titulo": "Domingos com a Osesp: Mahler",
-   "categoria": "show",
-   "subcategoria": "Música clássica",
-   "descricao": "Concerto matinal gratuito com a Sinfonia nº 5 de Mahler, com fala introdutória. Ingressos liberados 3 dias antes, ao meio-dia.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "10:50"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sala São Paulo",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
    "preco_min": 0.0,
    "preco_max": 0.0,
    "gratuito": true,
    "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://osesp.art.br/osesp/pt/concerto/1802",
-   "fonte": "Osesp",
+   "bom_para_criancas": true,
+   "link": "https://www.sescsp.org.br/editorial/dezembro-no-sesc-campo-limpo/",
+   "fonte": "Sesc SP",
    "promocao": null
   },
   {
-   "titulo": "Quarteto de Cordas - Diálogos: Price, Brahms e Dvořák",
-   "categoria": "show",
-   "subcategoria": "Música de câmara",
-   "descricao": "Quarteto de cordas com obras de Price, Brahms e Dvořák na Praça das Artes.",
+   "titulo": "ASTRONAUT(A)",
+   "categoria": "infantil",
+   "subcategoria": "espetáculo",
+   "descricao": "Espetáculo gratuito na Tenda Praça do Sesc Campo Limpo, aberto a todas as idades.",
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-11-26",
-     "hora": "20:00"
+     "data": "2026-12-20",
+     "hora": "16:00"
     }
    ],
    "inicio": null,
    "fim": null,
    "dias_horarios": null,
-   "local": "Praça das Artes",
-   "endereco": "Av. São João, 281",
-   "bairro": "Sé",
+   "local": "Sesc Campo Limpo - Tenda Praça",
+   "endereco": "Rua Nossa Senhora do Bom Conselho, 120",
+   "bairro": "Campo Limpo",
    "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratuito": false,
+   "regiao": "Zona Sul",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
    "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://theatromunicipal.org.br/eventos/quarteto-de-cordas-apresenta-dialogos-price-brahms-e-dvorak/",
-   "fonte": "Theatro Municipal de São Paulo",
+   "bom_para_criancas": true,
+   "link": "https://www.sescsp.org.br/editorial/dezembro-no-sesc-campo-limpo/",
+   "fonte": "Sesc SP",
    "promocao": null
   },
   {
@@ -7500,285 +5310,6 @@
    "link": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
    "fonte": "Theatro Municipal de São Paulo",
    "promocao": null
-  },
-  {
-   "titulo": "Alzira E: Senhora do Tempo",
-   "categoria": "show",
-   "subcategoria": "MPB",
-   "descricao": "Alzira E apresenta 'Senhora do Tempo' com Marcelo Dworecki e Chicão.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Bona Casa de Música",
-   "endereco": "Rua Doutor Paulo Vieira, 101",
-   "bairro": "Sumaré",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/alzira-e-senhora-do-tempo-com-marcelo-dworecki-e-chicao-bona-casa-de-musica-22165655/",
-   "fonte": "Eventim",
-   "promocao": {
-    "texto": "Clientes Elo: 20% de desconto em toda a programação do Bona e drink de boas-vindas.",
-    "validade": null,
-    "link": "https://www.eventim.com.br/artist/bona-casa-musica/otto-acustico-4253767/",
-    "fonte": "Eventim",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Banda Comitatus: Beatles, 60 anos de Revolver",
-   "categoria": "show",
-   "subcategoria": "tributo",
-   "descricao": "Banda Comitatus toca o disco Revolver, dos Beatles.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "22:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Blue Note São Paulo",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/banda-comitatus-beatles-60-anos-do-disco-revolver-blue-note-sao-paulo-22248746/",
-   "fonte": "Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Tricky",
-   "categoria": "show",
-   "subcategoria": "eletrônica",
-   "descricao": "O músico inglês Tricky, nome do trip-hop, no Cine Joia.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": "23:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Cine Joia",
-   "endereco": null,
-   "bairro": "Liberdade",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/tricky-cine-joia-22047970/",
-   "fonte": "Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Somos 90: Belo, Pixote, Rodriguinho e Marquinhos Sensação",
-   "categoria": "show",
-   "subcategoria": "pagode",
-   "descricao": "Encontro de vozes do pagode dos anos 90 no estádio.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "19:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Nubank Parque",
-   "endereco": "Av. Francisco Matarazzo, 1705",
-   "bairro": "Água Branca",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 82.5,
-   "preco_max": 975.0,
-   "gratuito": false,
-   "faixa_etaria": "5 a 15 anos acompanhados",
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/somos-90-belo-pixote-rodriguinho-e-marquinhos-sensacao-a-reuniao-do-pagode-nubank-parque-21982914/",
-   "fonte": "Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Seal: 30 anos dos álbuns I & II",
-   "categoria": "show",
-   "subcategoria": "pop internacional",
-   "descricao": "Seal celebra os 30 anos de seus dois primeiros discos.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Nubank Parque",
-   "endereco": "Av. Francisco Matarazzo, 1705",
-   "bairro": "Água Branca",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 172.5,
-   "preco_max": 1795.0,
-   "gratuito": false,
-   "faixa_etaria": "5 a 15 anos acompanhados",
-   "bom_para_criancas": false,
-   "link": "https://nubankparque.com/seal/",
-   "fonte": "Nubank Parque",
-   "promocao": null
-  },
-  {
-   "titulo": "Funk Como Le Gusta: Roda de Funk",
-   "categoria": "show",
-   "subcategoria": "funk/soul",
-   "descricao": "A banda Funk Como Le Gusta em roda de funk e soul.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Blue Note São Paulo - Sala 02",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/funk-como-le-gusta-apresenta-roda-de-funk-blue-note-sao-paulo-sala-02-22259418/",
-   "fonte": "Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Martins voz e violão",
-   "categoria": "show",
-   "subcategoria": "MPB",
-   "descricao": "Show de voz e violão de Martins.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "21:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Bona Casa de Música",
-   "endereco": "Rua Doutor Paulo Vieira, 101",
-   "bairro": "Sumaré",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/martins-voz-e-violao-bona-casa-de-musica-22300732/",
-   "fonte": "Eventim",
-   "promocao": {
-    "texto": "Clientes Elo: 20% de desconto em toda a programação do Bona e drink de boas-vindas.",
-    "validade": null,
-    "link": "https://www.eventim.com.br/artist/bona-casa-musica/otto-acustico-4253767/",
-    "fonte": "Eventim",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Rodrigo Ogi: Crônicas da Cidade Cinza 15 anos",
-   "categoria": "show",
-   "subcategoria": "rap",
-   "descricao": "Rodrigo Ogi celebra 15 anos do disco 'Crônicas da Cidade Cinza'.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "22:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Blue Note São Paulo - Sala 02",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/rodrigo-ogi-e-banda-cronicas-da-cidade-cinza-15-anos-blue-note-sao-paulo-sala-02-22270087/",
-   "fonte": "Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Juca Novaes",
-   "categoria": "show",
-   "subcategoria": "MPB",
-   "descricao": "Show do compositor Juca Novaes.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Bona Casa de Música",
-   "endereco": "Rua Doutor Paulo Vieira, 101",
-   "bairro": "Sumaré",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/juca-novaes-no-bona-bona-casa-de-musica-22319780/",
-   "fonte": "Eventim",
-   "promocao": {
-    "texto": "Clientes Elo: 20% de desconto em toda a programação do Bona e drink de boas-vindas.",
-    "validade": null,
-    "link": "https://www.eventim.com.br/artist/bona-casa-musica/otto-acustico-4253767/",
-    "fonte": "Eventim",
-    "verificado_em": "2026-11-04"
-   }
   },
   {
    "titulo": "SIM SP: Noite Coala Records",
@@ -7816,70 +5347,6 @@
    }
   },
   {
-   "titulo": "Elton John Cover",
-   "categoria": "show",
-   "subcategoria": null,
-   "descricao": "Show cover com sucessos de Elton John.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "The Cavern Club",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.ticketmaster.com.br/event/elton-john-cover-the-cavern-club",
-   "fonte": "Ticketmaster Brasil",
-   "promocao": null
-  },
-  {
-   "titulo": "Gian & Giovani: lançamento do DVD Planeta Sonho",
-   "categoria": "show",
-   "subcategoria": null,
-   "descricao": "A dupla sertaneja lança o DVD 'Planeta Sonho'.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "22:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Vibra São Paulo",
-   "endereco": "Av. das Nações Unidas, 17955",
-   "bairro": "Vila Almeida",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 60.0,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "18 anos",
-   "bom_para_criancas": false,
-   "link": "https://uhuu.com/evento/sp/sao-paulo/gian-giovani-lancamento-de-dvd-planeta-sonho-16540",
-   "fonte": "Uhuu",
-   "promocao": {
-    "texto": "Sócios do Clube Opus: 40% de desconto, até 2 ingressos por sócio (limite de 5% por setor).",
-    "validade": null,
-    "link": "https://uhuu.com/evento/sp/sao-paulo/gian-giovani-lancamento-de-dvd-planeta-sonho-16540",
-    "fonte": "Uhuu",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
    "titulo": "Daniel Caesar",
    "categoria": "show",
    "subcategoria": "R&B",
@@ -7906,122 +5373,6 @@
    "bom_para_criancas": false,
    "link": "https://suhaimusichall.com.br/evento/daniel-caesar/",
    "fonte": "Suhai Music Hall",
-   "promocao": null
-  },
-  {
-   "titulo": "Ensaio aberto: Coro da Osesp recebe Pierre-Fabien Roubaty",
-   "categoria": "show",
-   "subcategoria": "Música coral",
-   "descricao": "Ensaio aberto do Coro da Osesp com o regente convidado Pierre-Fabien Roubaty.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "10:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Estação Motiva Cultural",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 25.0,
-   "preco_max": 25.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://osesp.art.br/osesp/pt/concerto/1769",
-   "fonte": "Osesp",
-   "promocao": null
-  },
-  {
-   "titulo": "Quando a Música Entra em Cena: clássicos no cinema",
-   "categoria": "show",
-   "subcategoria": "trilhas de cinema",
-   "descricao": "Orquestra Sinfônica Heliópolis toca grandes temas clássicos usados no cinema.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sala São Paulo",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 300.0,
-   "preco_max": 300.0,
-   "gratuito": false,
-   "faixa_etaria": "7 anos",
-   "bom_para_criancas": false,
-   "link": "https://salasaopaulo.art.br/salasp/pt/concerto/1967",
-   "fonte": "Sala São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Palavras na Estação: Conceição Evaristo",
-   "categoria": "show",
-   "subcategoria": "literatura/encontro",
-   "descricao": "Encontro gratuito com a escritora Conceição Evaristo na série Palavras na Estação.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Estação Motiva Cultural",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://salasaopaulo.art.br/salasp/pt/concerto/1905",
-   "fonte": "Sala São Paulo",
-   "promocao": null
-  },
-  {
-   "titulo": "Primeiros Acordes: Música para bebês",
-   "categoria": "show",
-   "subcategoria": "concerto para bebês",
-   "descricao": "Jovens músicos tocam de pertinho para bebês de 0 a 3 anos, explorando timbres, gestos e movimento.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "10:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Estação Motiva Cultural",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": "0 a 3 anos",
-   "bom_para_criancas": true,
-   "link": "https://salasaopaulo.art.br/salasp/pt/concerto/1844",
-   "fonte": "Sala São Paulo",
    "promocao": null
   },
   {
@@ -8149,6 +5500,10 @@
    "datas": [
     {
      "data": "2026-12-05",
+     "hora": "21:00"
+    },
+    {
+     "data": "2026-12-06",
      "hora": "21:00"
     }
    ],
@@ -8515,41 +5870,6 @@
    "link": "https://saopauloparacriancas.com.br/na-paulista-exposicao-sp/",
    "fonte": "São Paulo para Crianças",
    "promocao": null
-  },
-  {
-   "titulo": "Trem de Natal da Maria Fumaça",
-   "categoria": "passeio",
-   "subcategoria": "passeio de trem natalino",
-   "descricao": "Passeio noturno de Maria Fumaça de Campinas a Jaguariúna com chegada do Papai Noel na estação; volta prevista às 22h30. Crianças até 5 anos pagam R$ 65.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "17:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Estação Anhumas (ABPF)",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "Campinas",
-   "regiao": "Interior/Litoral",
-   "preco_min": 65.0,
-   "preco_max": 300.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/maria-fumaca-campinas/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": {
-    "texto": "Cupom TREM: ingresso adulto de R$ 300 sai por R$ 150",
-    "validade": null,
-    "link": "https://saopauloparacriancas.com.br/maria-fumaca-campinas/",
-    "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-11-04"
-   }
   },
   {
    "titulo": "Rosa Elena Curruchich: crônicas de Comalapa",
@@ -9032,255 +6352,6 @@
    "promocao": null
   },
   {
-   "titulo": "A Menina que Inundou o Mundo",
-   "categoria": "teatro",
-   "subcategoria": "musical infantil",
-   "descricao": "Musical da Cia. Planeta Biê sobre uma menina de 9 anos que descobre que cada emoção tem seu lugar.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-10-10",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb e dom 15h",
-   "local": "Teatro Sérgio Cardoso",
-   "endereco": "R. Rui Barbosa, 153",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 45.0,
-   "preco_max": 120.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://amigosdaarte.org.br/agenda-equipamento/a-menina-que-inundou-o-mundo/",
-   "fonte": "Teatro Sérgio Cardoso (Amigos da Arte)",
-   "promocao": null
-  },
-  {
-   "titulo": "A Raiz",
-   "categoria": "teatro",
-   "subcategoria": "solo",
-   "descricao": "Monólogo de Newton Moreno sobre um menino andrógino, a descoberta da sexualidade, o amor e o preconceito.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-10-24",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb e dom 18h30",
-   "local": "Teatro Sérgio Cardoso",
-   "endereco": "R. Rui Barbosa, 153",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 25.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": "12 anos",
-   "bom_para_criancas": false,
-   "link": "https://amigosdaarte.org.br/agenda-equipamento/a-raiz/",
-   "fonte": "Teatro Sérgio Cardoso (Amigos da Arte)",
-   "promocao": null
-  },
-  {
-   "titulo": "Quasar Cia de Dança: Menos da Metade",
-   "categoria": "danca",
-   "subcategoria": "dança contemporânea",
-   "descricao": "Espetáculo de oito bailarinos sobre o Cerrado e os desafios de preservá-lo, do fim das chuvas à seca.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Sérgio Cardoso",
-   "endereco": "R. Rui Barbosa, 153",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://amigosdaarte.org.br/agenda-equipamento/menos-da-metade/",
-   "fonte": "Teatro Sérgio Cardoso (Amigos da Arte)",
-   "promocao": null
-  },
-  {
-   "titulo": "Alice no País das Maravilhas, um Musical Desconcertante",
-   "categoria": "teatro",
-   "subcategoria": "musical infantil",
-   "descricao": "Versão musical e bem-humorada do clássico de Lewis Carroll, em cartaz no teatro do Shopping Metrô Tatuapé.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-12",
-   "fim": "2026-11-29",
-   "dias_horarios": "dom 15h e 17h30; seg 15h; sex e sáb 17h30 (conforme listagem)",
-   "local": "Teatro Shopping Metrô Tatuapé (Sala Lea Garcia)",
-   "endereco": "Rua Domingos Agostim, 91",
-   "bairro": "Tatuapé",
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 40.0,
-   "preco_max": 90.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-alice-no-pais-das-maravilhas-um-musical-desconcertante-teatro-shopping-metro-tatuape-n-sala-lea-garcia-teatro-infantil-70036988455753.html",
-   "fonte": "Bilheteria Express",
-   "promocao": {
-    "texto": "Ingresso promocional de R$ 90 por R$ 40 (+ taxa)",
-    "validade": null,
-    "link": "https://www.bilheteriaexpress.com.br/ingressos-para-alice-no-pais-das-maravilhas-um-musical-desconcertante-teatro-shopping-metro-tatuape-n-sala-lea-garcia-teatro-infantil-70036988455753.html",
-    "fonte": "Bilheteria Express",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Os Três Porquinhos – O Mundo Nos Espera",
-   "categoria": "teatro",
-   "subcategoria": "infantil",
-   "descricao": "Releitura infantil da história dos três porquinhos, no teatro do Shopping Metrô Tatuapé.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": null,
-   "fim": "2026-11-29",
-   "dias_horarios": "dom 13h e 15h; seg 11h e 13h; sex 11h e 15h; sáb 15h (conforme listagem)",
-   "local": "Teatro Shopping Metrô Tatuapé (Sala Lea Garcia)",
-   "endereco": "Rua Domingos Agostim, 91",
-   "bairro": "Tatuapé",
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 40.0,
-   "preco_max": 90.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-os-tres-porquinhos-o-mundo-nos-espera-teatro-shopping-metro-tatuape-n-sala-lea-garcia-teatro-infantil-151524813935051.html",
-   "fonte": "Bilheteria Express",
-   "promocao": {
-    "texto": "Ingresso promocional de R$ 90 por R$ 40 (+ taxa)",
-    "validade": null,
-    "link": "https://www.bilheteriaexpress.com.br/teatro-por-genero/ingressos-para-teatro-infantil.html",
-    "fonte": "Bilheteria Express",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "O Mágico de Oz",
-   "categoria": "teatro",
-   "subcategoria": "infantil",
-   "descricao": "Adaptação infantil da aventura de Dorothy pela Estrada de Tijolos Amarelos, no Teatro Bibi Ferreira.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-05",
-   "fim": "2026-11-28",
-   "dias_horarios": "sáb 17h30; seg 17h30 e 17h45",
-   "local": "Teatro Bibi Ferreira",
-   "endereco": "Av. Brigadeiro Luís Antônio, 931",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 45.0,
-   "preco_max": 90.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-o-magico-de-oz-teatro-bibi-ferreira-teatro-infantil-332921320547303.html",
-   "fonte": "Bilheteria Express",
-   "promocao": {
-    "texto": "Ingresso promocional a R$ 49,90 (+ taxa); inteira R$ 90",
-    "validade": null,
-    "link": "https://www.bilheteriaexpress.com.br/ingressos-para-o-magico-de-oz-teatro-bibi-ferreira-teatro-infantil-332921320547303.html",
-    "fonte": "Bilheteria Express",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Os Três Porquinhos, o Musical",
-   "categoria": "teatro",
-   "subcategoria": "musical infantil",
-   "descricao": "Versão musical da fábula dos três porquinhos, em cartaz no Teatro Bibi Ferreira.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-05",
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb 16h15; dom 15h; seg 16h15 e 16h30",
-   "local": "Teatro Bibi Ferreira",
-   "endereco": "Av. Brigadeiro Luís Antônio, 931",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 44.9,
-   "preco_max": 90.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-os-tres-porquinhos-o-musical-teatro-bibi-ferreira-musical-infantil-163573802523919.html",
-   "fonte": "Bilheteria Express",
-   "promocao": {
-    "texto": "Ingresso promocional de R$ 90 por R$ 44,90 (+ taxa)",
-    "validade": null,
-    "link": "https://www.bilheteriaexpress.com.br/ingressos-para-os-tres-porquinhos-o-musical-teatro-bibi-ferreira-musical-infantil-163573802523919.html",
-    "fonte": "Bilheteria Express",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Sexta do Stand Up Comedy (grátis)",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Noite gratuita de stand-up às sextas no Bixiga Comedy Club.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-24",
-   "fim": "2026-11-27",
-   "dias_horarios": "sextas 21h (conforme listagem)",
-   "local": "Bixiga Comedy Club",
-   "endereco": null,
-   "bairro": "Bixiga",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-gratis-sexta-do-stand-up-comedy-as-21h-bixiga-comedy-club-comedia-stand-up-727828900569504.html",
-   "fonte": "Bilheteria Express",
-   "promocao": null
-  },
-  {
-   "titulo": "Noite da Comédia",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Programação de humor com stand-up no Bixiga Comedy Club.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-01",
-   "fim": "2026-11-28",
-   "dias_horarios": "dom 21h; sáb 19h (conforme listagem)",
-   "local": "Bixiga Comedy Club",
-   "endereco": null,
-   "bairro": "Bixiga",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 30.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-noite-da-comedia-bixiga-comedy-club-comedia-stand-up-862293355724349.html",
-   "fonte": "Bilheteria Express",
-   "promocao": null
-  },
-  {
    "titulo": "On Your Feet! – O Musical da Gloria Estefan",
    "categoria": "teatro",
    "subcategoria": "musical",
@@ -9337,117 +6408,6 @@
    "bom_para_criancas": false,
    "link": "https://uhuu.com/evento/sp/sao-paulo/joguei-no-grupo-16841",
    "fonte": "Uhuu",
-   "promocao": null
-  },
-  {
-   "titulo": "Fábio Rabin em Séloko",
-   "categoria": "standup",
-   "subcategoria": "comédia",
-   "descricao": "Sétimo show do humorista, sobre as mudanças indesejadas da vida e a filha que virou pré-adolescente.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-28",
-     "hora": "21:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Bradesco",
-   "endereco": null,
-   "bairro": "Perdizes",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 44.0,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "14 anos",
-   "bom_para_criancas": false,
-   "link": "https://uhuu.com/evento/sp/sao-paulo/fabio-rabin-em-seloko-15628",
-   "fonte": "Uhuu",
-   "promocao": null
-  },
-  {
-   "titulo": "Igor Guimarães – Stand Up de Humor",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Show de humor em cartaz no teatro; detalhes de horário e preço na página do evento.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-26",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Sabesp Frei Caneca",
-   "endereco": "Rua Frei Caneca, 569 (Shopping Frei Caneca, 7º piso)",
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://uhuu.com/evento/sp/sao-paulo/igor-guimaraes-stand-up-de-humor-16059",
-   "fonte": "Uhuu",
-   "promocao": null
-  },
-  {
-   "titulo": "Fernando Pedrosa – Xaveca a Plateia e Bebe Vinho",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Show de humor em cartaz no teatro; detalhes de horário e preço na página do evento.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Sabesp Frei Caneca",
-   "endereco": "Rua Frei Caneca, 569 (Shopping Frei Caneca, 7º piso)",
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://uhuu.com/evento/sp/sao-paulo/fernando-pedrosa-xaveca-a-plateia-e-bebe-vinho-15847",
-   "fonte": "Uhuu",
-   "promocao": null
-  },
-  {
-   "titulo": "Gil – Andar com Fé, o Musical",
-   "categoria": "teatro",
-   "subcategoria": "musical",
-   "descricao": "Musical dirigido por Miguel Falabella que percorre a vida e as canções de Gilberto Gil, do exílio aos clássicos.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-08-20",
-   "fim": "2026-11-29",
-   "dias_horarios": "qui e sex 20h; sáb 16h e 20h; dom 15h e 19h",
-   "local": "Teatro Santander",
-   "endereco": "Av. Pres. Juscelino Kubitschek, 2041",
-   "bairro": "Itaim Bibi",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 25.0,
-   "preco_max": 400.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre (menores de 12 com responsável)",
-   "bom_para_criancas": false,
-   "link": "https://bileto.sympla.com.br/event/115256",
-   "fonte": "Sympla / Teatro Santander",
    "promocao": null
   },
   {
@@ -9547,83 +6507,6 @@
    "promocao": null
   },
   {
-   "titulo": "HaHaHappy Hour",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Noite de comédia em formato happy hour; local e preço não constam na listagem.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-06",
-   "fim": "2026-11-27",
-   "dias_horarios": null,
-   "local": null,
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://bileto.sympla.com.br/event/79703",
-   "fonte": "Sympla",
-   "promocao": null
-  },
-  {
-   "titulo": "Cerveja com a Sua Mãe ao vivo: parte II",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Gravação ao vivo do programa de humor.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Youtube",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.eventim.com.br/event/cerveja-com-a-sua-mae-ao-vivo-parte-ii-teatro-youtube-22319134/",
-   "fonte": "Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Do Cavalo Nada Sabemos",
-   "categoria": "teatro",
-   "subcategoria": "drama",
-   "descricao": "Solo com João Paulo Lorenzon dirigido por Denise Stoklos e Alessandra Maestrini; algumas sessões têm debate depois.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": null,
-   "fim": "2026-11-26",
-   "dias_horarios": "qua e qui 20h",
-   "local": "Teatro FAAP",
-   "endereco": null,
-   "bairro": "Higienópolis",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://teatrofaap.showare.com.br/Default.aspx?EventId=216&sw_sc=internet&trk_eventId=216",
-   "fonte": "Teatro FAAP",
-   "promocao": null
-  },
-  {
    "titulo": "Miró: Mestre das Formas",
    "categoria": "exposicao",
    "subcategoria": "arte moderna",
@@ -9696,35 +6579,6 @@
    "promocao": null
   },
   {
-   "titulo": "Casa de Vó",
-   "categoria": "danca",
-   "subcategoria": "dança-teatro",
-   "descricao": "Duas netas recontam memórias para salvar a casa da avó da demolição; crianças são convidadas a brincar e dançar junto.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Sérgio Cardoso",
-   "endereco": "R. Rui Barbosa, 153",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://amigosdaarte.org.br/agenda-equipamento/casa-de-vo/",
-   "fonte": "Teatro Sérgio Cardoso (Amigos da Arte)",
-   "promocao": null
-  },
-  {
    "titulo": "As Bodas de Fígaro, de Mozart",
    "categoria": "teatro",
    "subcategoria": "ópera",
@@ -9753,99 +6607,6 @@
     "fonte": "Uhuu",
     "verificado_em": "2026-11-04"
    }
-  },
-  {
-   "titulo": "Chapeuzinho Vermelho",
-   "categoria": "teatro",
-   "subcategoria": "infantil",
-   "descricao": "Releitura em que o lobo é um lobo-guará do bem e se une a Chapeuzinho e à vovó para ensinar um caçador a cuidar da floresta.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-01",
-   "fim": "2026-11-29",
-   "dias_horarios": "dom 16h15",
-   "local": "Teatro Bibi Ferreira",
-   "endereco": "Av. Brigadeiro Luís Antônio, 931",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 39.9,
-   "preco_max": 80.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-chapeuzinho-vermelho-teatro-bibi-ferreira-teatro-infantil-374455720533701.html",
-   "fonte": "Bilheteria Express",
-   "promocao": {
-    "texto": "Ingresso promocional a R$ 39,90 (+ taxa); inteira R$ 80",
-    "validade": null,
-    "link": "https://www.bilheteriaexpress.com.br/ingressos-para-chapeuzinho-vermelho-teatro-bibi-ferreira-teatro-infantil-374455720533701.html",
-    "fonte": "Bilheteria Express",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Deu a Louca nos Contos de Fada – Uma Comédia Além da Magia",
-   "categoria": "teatro",
-   "subcategoria": "infantil",
-   "descricao": "Um vento misterioso vira o reino encantado do avesso: princesas e vilões acordam trocados e precisam desvendar o que houve.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-04",
-   "fim": "2026-11-29",
-   "dias_horarios": "dom 17h30",
-   "local": "Teatro Raposo Shopping (Sala Bibi Ferreira)",
-   "endereco": "Rod. Raposo Tavares (SP-270), km 14",
-   "bairro": "Jardim Boa Vista",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 39.9,
-   "preco_max": 80.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-deu-a-louca-nos-contos-de-fada-uma-comedia-alem-da-magia-teatro-raposo-shopping-sala-bibi-ferreira-teatro-infantil-355206777827760.html",
-   "fonte": "Bilheteria Express",
-   "promocao": {
-    "texto": "De R$ 80 por R$ 39,90 (+ taxa)",
-    "validade": null,
-    "link": "https://www.bilheteriaexpress.com.br/ingressos-para-deu-a-louca-nos-contos-de-fada-uma-comedia-alem-da-magia-teatro-raposo-shopping-sala-bibi-ferreira-teatro-infantil-355206777827760.html",
-    "fonte": "Bilheteria Express",
-    "verificado_em": "2026-11-04"
-   }
-  },
-  {
-   "titulo": "Estúdio 8 – Dançando Pelas Nações",
-   "categoria": "danca",
-   "subcategoria": "espetáculo de escola de dança",
-   "descricao": "Viagem pelo mundo em coreografias de balé, jazz, danças urbanas e contemporâneo, cada uma representando um país.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "19:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro São Francisco",
-   "endereco": "Av. Reg. Feijó, 412",
-   "bairro": "Vila Regente Feijó",
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-espetaculo-2026-estudio-8-dancando-pelas-nacoes-teatro-sao-francisco-danca-543955819699011.html",
-   "fonte": "Bilheteria Express",
-   "promocao": null
   },
   {
    "titulo": "Um Dia Muito Especial",
@@ -9893,102 +6654,6 @@
    "bom_para_criancas": false,
    "link": "https://catracalivre.com.br/gira/o-ovo-e-a-galinha-ganha-temporada-no-teatro-oficina-com-ana-hartmann-na-pele-de-clarice-lispector/",
    "fonte": "Catraca Livre",
-   "promocao": null
-  },
-  {
-   "titulo": "Eu Sou Minha Própria Mulher",
-   "categoria": "teatro",
-   "subcategoria": "monólogo",
-   "descricao": "Edwin Luisi interpreta 20 personagens na história real de Charlotte von Mahlsdorf, mulher trans que sobreviveu ao nazismo.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-09-11",
-   "fim": "2026-11-29",
-   "dias_horarios": "sex e sáb 20h; dom 17h",
-   "local": "Teatro FAAP",
-   "endereco": "Rua Alagoas, 903",
-   "bairro": "Higienópolis",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 80.0,
-   "preco_max": 160.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://catracalivre.com.br/gira/espetaculo-eu-sou-minha-propria-mulher-estreia-em-nova-montagem-no-palco-do-teatro-faap/",
-   "fonte": "Catraca Livre",
-   "promocao": null
-  },
-  {
-   "titulo": "33 Risos Festival",
-   "categoria": "standup",
-   "subcategoria": "festival de stand-up",
-   "descricao": "Festival de stand-up nas madrugadas de sábado do Bixiga Comedy Club.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-18",
-   "fim": "2026-11-28",
-   "dias_horarios": "sáb 23h",
-   "local": "Bixiga Comedy Club",
-   "endereco": null,
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 30.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-33-risos-festival-bixiga-comedy-club-comedia-stand-up-7874626822365.html",
-   "fonte": "Bilheteria Express",
-   "promocao": null
-  },
-  {
-   "titulo": "Quinta da Gargalhada (grátis)",
-   "categoria": "standup",
-   "subcategoria": "stand-up",
-   "descricao": "Sessão gratuita de stand-up às quintas no Bixiga Comedy Club (paga-se só a taxa do ingresso).",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-06",
-   "fim": "2026-11-26",
-   "dias_horarios": "qui 21h",
-   "local": "Bixiga Comedy Club",
-   "endereco": null,
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.bilheteriaexpress.com.br/ingressos-para-gratis-quinta-da-gargalhada-21h00-stand-up-comedy-bixiga-comedy-club-comedia-stand-up-719368049156450.html",
-   "fonte": "Bilheteria Express",
-   "promocao": null
-  },
-  {
-   "titulo": "O bocejo da serpente",
-   "categoria": "infantil",
-   "subcategoria": "teatro infantil",
-   "descricao": "Quatro atrizes vão encenar uma peça, mas poemas e desenhos somem; elas saem para recuperá-los. Baseado no livro de Antônia Gomes Minchoni, com Libras.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-08-02",
-   "fim": "2026-11-29",
-   "dias_horarios": "domingos 16h (24/10 sábado no lugar de 25/10); reserva de ingresso gratuito pela plataforma Inti",
-   "local": "Itaú Cultural (Auditório)",
-   "endereco": "Avenida Paulista, 149",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.itaucultural.org.br/secoes/agenda/o-bocejo-da-serpente-aborda-a-poetica-e-o-ludico-na-busca-por-poesias-perdidas",
-   "fonte": "Itaú Cultural",
    "promocao": null
   },
   {
@@ -10110,35 +6775,6 @@
    "regiao": "Centro",
    "fonte": "Amigos da Arte",
    "link": "https://amigosdaarte.org.br/agenda-equipamento/verona-brasilandia-entre-romeus-e-julietas-nossos-amores-nao-cabem-em-seus-muros/"
-  },
-  {
-   "titulo": "Carmina Burana",
-   "categoria": "show",
-   "subcategoria": "música erudita",
-   "descricao": "Apresentação gratuita de Carmina Burana no domingo 29/11, às 16h, no Teatro Sérgio Cardoso.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-29",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "promocao": null,
-   "local": "Teatro Sérgio Cardoso",
-   "endereco": "Rua Rui Barbosa, 153",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "fonte": "Amigos da Arte",
-   "link": "https://amigosdaarte.org.br/agenda-equipamento/carmina-burana/"
   },
   {
    "titulo": "Natal Solidário 2026 – Milton Bituca Nascimento In Concert",
@@ -10280,43 +6916,6 @@
    "bairro": "Pinheiros",
    "cidade": "São Paulo",
    "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": false,
-   "link": "https://elle.com.br/?p=216842",
-   "fonte": "Elle Brasil",
-   "promocao": null
-  },
-  {
-   "titulo": "Design Barra Funda",
-   "categoria": "exposicao",
-   "subcategoria": "design",
-   "descricao": "Sexta edição do evento com 31 ateliês e galerias abertos ao público na Barra Funda, sem inscrição.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-11-27",
-     "hora": "12:00"
-    },
-    {
-     "data": "2026-11-28",
-     "hora": "12:00"
-    },
-    {
-     "data": "2026-11-29",
-     "hora": "12:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Bairro da Barra Funda (ateliês e galerias)",
-   "endereco": null,
-   "bairro": "Barra Funda",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
    "preco_min": 0.0,
    "preco_max": 0.0,
    "gratuito": true,
@@ -10471,30 +7070,6 @@
    "fonte": "Catraca Livre",
    "promocao": null,
    "titulo": "Mande Notícias do Mundo de Lá"
-  },
-  {
-   "categoria": "teatro",
-   "subcategoria": "drama",
-   "descricao": "Temporada gratuita no iBT que debate racismo e educação; últimos dias em cartaz.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": null,
-   "fim": "2026-11-29",
-   "dias_horarios": "sáb 20h; dom 19h",
-   "local": "iBT – Instituto Brasileiro de Teatro",
-   "endereco": "Av. Brigadeiro Luís Antônio, 277",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://catracalivre.com.br/rede/escola-modelo-ganha-nova-temporada-gratuita-no-ibt-para-debater-racismo-e-educacao-em-sp/",
-   "fonte": "Catraca Livre",
-   "promocao": null,
-   "titulo": "Escola Modelo"
   },
   {
    "categoria": "exposicao",
