@@ -1,562 +1,620 @@
 [
-  {
-    "titulo": "Ópera Os Pescadores de Pérolas, de Bizet",
-    "categoria": "show",
-    "subcategoria": "Ópera",
-    "descricao": "Ópera de Bizet ambientada no Ceilão, na Sala de Espetáculos do Municipal; cerca de 2h30 com intervalo.",
-    "tipo_data": "temporada",
-    "datas": null,
-    "inicio": "2026-11-27",
-    "fim": "2026-12-06",
-    "dias_horarios": "27/11, 1/12, 2/12 e 4/12 às 20h; 28/11, 29/11, 5/12 e 6/12 às 17h",
-    "local": "Theatro Municipal de São Paulo",
-    "endereco": "Praça Ramos de Azevedo, s/nº",
-    "bairro": "Sé",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 47.0,
-    "preco_max": 290.0,
-    "gratuito": false,
-    "faixa_etaria": "12 anos",
-    "bom_para_criancas": false,
-    "link": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
-    "fonte": "Theatro Municipal de São Paulo",
-    "promocao": null
-  },
-  {
-    "titulo": "SIM SP: Noite Coala Records",
-    "categoria": "show",
-    "subcategoria": "música independente",
-    "descricao": "Noite do selo Coala Records dentro da Semana Internacional de Música de SP.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-01",
-        "hora": "21:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Bona Casa de Música",
-    "endereco": "Rua Doutor Paulo Vieira, 101",
-    "bairro": "Sumaré",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://www.eventim.com.br/event/sim-sp-apresenta-noite-coala-records-bona-casa-de-musica-22356869/",
-    "fonte": "Eventim",
-    "promocao": {
-      "texto": "Clientes Elo: 20% de desconto em toda a programação do Bona e drink de boas-vindas.",
-      "validade": null,
-      "link": "https://www.eventim.com.br/artist/bona-casa-musica/otto-acustico-4253767/",
-      "fonte": "Eventim",
-      "verificado_em": "2026-11-04"
-    }
-  },
-  {
-    "titulo": "Daniel Caesar",
-    "categoria": "show",
-    "subcategoria": "R&B",
-    "descricao": "O cantor canadense de R&B Daniel Caesar faz show no Suhai Music Hall.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-02",
-        "hora": "21:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Suhai Music Hall",
-    "endereco": "Av. das Nações Unidas, 22540",
-    "bairro": null,
-    "cidade": "São Paulo",
-    "regiao": "Zona Sul",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": "16 anos",
-    "bom_para_criancas": false,
-    "link": "https://suhaimusichall.com.br/evento/daniel-caesar/",
-    "fonte": "Suhai Music Hall",
-    "promocao": null
-  },
-  {
-    "titulo": "Fresno Sinfonia '26",
-    "categoria": "show",
-    "subcategoria": "rock com orquestra",
-    "descricao": "A banda Fresno revisita seu repertório com orquestra na Sala São Paulo.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-02",
-        "hora": "22:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Sala São Paulo",
-    "endereco": null,
-    "bairro": "Luz",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 300.0,
-    "preco_max": 450.0,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://salasaopaulo.art.br/salasp/pt/concerto/1990",
-    "fonte": "Sala São Paulo",
-    "promocao": null
-  },
-  {
-    "titulo": "Nina Oliveira",
-    "categoria": "show",
-    "subcategoria": "Forró",
-    "descricao": "Nina Oliveira celebra dois anos do álbum \"Tocou um Forró\" com show na casa de Pinheiros; portas abrem às 17h30.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-06",
-        "hora": "19:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Casa Natura Musical",
-    "endereco": "Rua Artur de Azevedo, 2134",
-    "bairro": "Pinheiros",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": 35.0,
-    "preco_max": 200.0,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://baressp.com.br/shows/nina-oliveira-celebra-dois-anos-do-album-tocou-um-forro-com-show-na-casa-natura-musical",
-    "fonte": "BaresSP",
-    "promocao": null
-  },
-  {
-    "titulo": "Eros Ramazzotti - Una Storia Importante",
-    "categoria": "show",
-    "subcategoria": "pop italiano",
-    "descricao": "Turnê mundial do cantor italiano, com sucessos de quatro décadas de carreira, em noite única na Vibra São Paulo.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-11-30",
-        "hora": "21:30"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Vibra São Paulo",
-    "endereco": "Av. das Nações Unidas, 17.955",
-    "bairro": "Santo Amaro",
-    "cidade": "São Paulo",
-    "regiao": "Zona Sul",
-    "preco_min": 272.5,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": "18 anos",
-    "bom_para_criancas": false,
-    "link": "https://visitesaopaulo.com/evento/eros-ramazzotti-una-storia-importante-2026/",
-    "fonte": "Visite São Paulo / Eventim",
-    "promocao": null
-  },
-  {
-    "titulo": "Deep Purple",
-    "categoria": "show",
-    "subcategoria": "rock",
-    "descricao": "Única apresentação da banda britânica de hard rock no Brasil em 2026, no Suhai Music Hall. Portas às 19h.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-05",
-        "hora": "21:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Suhai Music Hall",
-    "endereco": "Shopping SP Market, Av. das Nações Unidas",
-    "bairro": "Santo Amaro",
-    "cidade": "São Paulo",
-    "regiao": "Zona Sul",
-    "preco_min": 230,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": "16 anos",
-    "bom_para_criancas": false,
-    "link": "https://billboard.com.br/deep-purple-show-unico-brasil-dezembro/",
-    "fonte": "Billboard Brasil / Eventim",
-    "promocao": null
-  },
-  {
-    "titulo": "Ed Sheeran - Loop Tour",
-    "categoria": "show",
-    "subcategoria": "pop",
-    "descricao": "Ed Sheeran traz a Loop Tour ao Allianz Parque; portões às 16h. A fonte cita ainda um show extra no dia seguinte.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-05",
-        "hora": "21:00"
-      },
-      {
-        "data": "2026-12-06",
-        "hora": "21:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Allianz Parque",
-    "endereco": "Av. Francisco Matarazzo, 1705",
-    "bairro": "Água Branca",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": 220,
-    "preco_max": 880,
-    "gratuito": false,
-    "faixa_etaria": "16 anos",
-    "bom_para_criancas": false,
-    "link": "https://billboard.com.br/ed-sheeran-brasil-2026/",
-    "fonte": "Billboard Brasil / Eventim",
-    "promocao": null
-  },
-  {
-    "titulo": "Djavan - Turnê 50 anos de carreira",
-    "categoria": "show",
-    "subcategoria": "MPB",
-    "descricao": "Djavan celebra 50 anos de carreira com um repertório de grandes sucessos em duas noites no Pacaembu; o show de 12/12 esgotou e foi aberta a data extra de 13/12.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-12",
-        "hora": null
-      },
-      {
-        "data": "2026-12-13",
-        "hora": null
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Mercado Livre Arena Pacaembu",
-    "endereco": null,
-    "bairro": "Pacaembu",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": 130,
-    "preco_max": 595,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://songkick.com/pt/concerts/43219137-djavan-at-mercado-livre-arena-pacaembu",
-    "fonte": "Songkick / Band",
-    "promocao": null
-  },
-  {
-    "titulo": "Kell Smith e Daniel Jobim",
-    "categoria": "show",
-    "subcategoria": "MPB",
-    "descricao": "Show da cantora Kell Smith com Daniel Jobim na Sala São Paulo, com repertório de MPB e bossa. Abertura da casa às 21h.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-05",
-        "hora": "21:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Sala São Paulo",
-    "endereco": "Praça Julio Prestes, 16",
-    "bairro": "Luz",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 37.5,
-    "preco_max": 380,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://songkick.com/concerts/43347590-kell-smith-at-sala-sao-paulo",
-    "fonte": "Songkick",
-    "promocao": null
-  },
-  {
-    "titulo": "Liberation Festival 2026",
-    "categoria": "festival",
-    "subcategoria": "metal",
-    "descricao": "Festival de metal com Testament, Slaughter To Prevail, Dimmu Borgir, Municipal Waste e Immolation no Vibra São Paulo.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-12",
-        "hora": null
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Vibra São Paulo",
-    "endereco": "Av. das Nações Unidas, 17955",
-    "bairro": "Santo Amaro",
-    "cidade": "São Paulo",
-    "regiao": "Zona Sul",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://www.songkick.com/pt/festivals/132756-liberation/id/43411370-liberation-festival-2026",
-    "fonte": "Songkick",
-    "promocao": null
-  },
-  {
-    "titulo": "Ed Motta Quarteto - Sessões Especiais",
-    "categoria": "show",
-    "subcategoria": "jazz/soul",
-    "descricao": "Ed Motta apresenta formação de quarteto numa noite das Sessões Especiais do Blue Note, com clima intimista de jazz e soul.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-05",
-        "hora": "20:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Blue Note São Paulo",
-    "endereco": "Av. Paulista, 2073 - 2º andar",
-    "bairro": "Consolação",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://ma.to/event/ed-motta-quarteto-blue-note-sp-2026-12-05-20h",
-    "fonte": "ma.to",
-    "promocao": null
-  },
-  {
-    "titulo": "Natività del Signore - Coral Paulistano",
-    "categoria": "show",
-    "subcategoria": "música clássica",
-    "descricao": "Concerto natalino do Coral Paulistano no encerramento da temporada 2026 do Theatro Municipal.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-03",
-        "hora": "20:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Theatro Municipal de São Paulo",
-    "endereco": "Praça Ramos de Azevedo, s/n",
-    "bairro": "República",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 50,
-    "preco_max": 50,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-    "fonte": "BaresSP",
-    "promocao": null
-  },
-  {
-    "titulo": "Quarteto de Cordas da Cidade",
-    "categoria": "show",
-    "subcategoria": "música clássica",
-    "descricao": "Concerto de câmara do Quarteto de Cordas da Cidade na Sala do Conservatório da Praça das Artes.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-10",
-        "hora": "20:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Praça das Artes - Sala do Conservatório",
-    "endereco": null,
-    "bairro": "República",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 50,
-    "preco_max": 50,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-    "fonte": "BaresSP",
-    "promocao": null
-  },
-  {
-    "titulo": "Noite de Festa - Orquestra Sinfônica Municipal",
-    "categoria": "show",
-    "subcategoria": "música clássica",
-    "descricao": "Orquestra Sinfônica Municipal, Coro Lírico e Coral Paulistano num programa festivo de fim de ano.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-18",
-        "hora": "20:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Theatro Municipal de São Paulo",
-    "endereco": "Praça Ramos de Azevedo, s/n",
-    "bairro": "República",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 13,
-    "preco_max": 100,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-    "fonte": "BaresSP",
-    "promocao": null
-  },
-  {
-    "titulo": "Corpo Sonoro - Orquestra Experimental de Repertório",
-    "categoria": "show",
-    "subcategoria": "música clássica",
-    "descricao": "Concerto matinal da Orquestra Experimental de Repertório na Sala de Espetáculos do Theatro Municipal.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-20",
-        "hora": "11:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Theatro Municipal de São Paulo",
-    "endereco": "Praça Ramos de Azevedo, s/n",
-    "bairro": "República",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 13,
-    "preco_max": 50,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-    "fonte": "BaresSP",
-    "promocao": null
-  },
-  {
-    "titulo": "Puro Suco, com Emicida, Clara Lima e Douglas Germano",
-    "categoria": "show",
-    "subcategoria": "MPB",
-    "descricao": "Show Puro Suco na Casa Natura Musical, com participações de Emicida, Clara Lima e Douglas Germano.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-05",
-        "hora": null
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Casa Natura Musical",
-    "endereco": "Rua Artur de Azevedo, 2134",
-    "bairro": "Pinheiros",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://casanaturamusical.com.br/eventos/puro-suco/",
-    "fonte": "Casa Natura Musical",
-    "promocao": null
-  },
-  {
-    "titulo": "FBC: Skarnaval",
-    "categoria": "show",
-    "subcategoria": "Ska",
-    "descricao": "Show da banda FBC com o Skarnaval na Casa Natura Musical.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-12",
-        "hora": null
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Casa Natura Musical",
-    "endereco": "Rua Artur de Azevedo, 2134",
-    "bairro": "Pinheiros",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://casanaturamusical.com.br/eventos/fbc/",
-    "fonte": "Casa Natura Musical",
-    "promocao": null
-  },
-  {
-    "titulo": "Vanessa Moreno Visita Djavan",
-    "categoria": "show",
-    "subcategoria": "MPB",
-    "descricao": "Vanessa Moreno apresenta um tributo ao repertório de Djavan na Casa Natura Musical.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-13",
-        "hora": null
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Casa Natura Musical",
-    "endereco": "Rua Artur de Azevedo, 2134",
-    "bairro": "Pinheiros",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": null,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": false,
-    "link": "https://casanaturamusical.com.br/eventos/vanessa-moreno-visita-djavan-2/",
-    "fonte": "Casa Natura Musical",
-    "promocao": null
+ {
+  "titulo": "Ópera Os Pescadores de Pérolas, de Bizet",
+  "categoria": "show",
+  "subcategoria": "Ópera",
+  "descricao": "Ópera de Bizet ambientada no Ceilão, na Sala de Espetáculos do Municipal; cerca de 2h30 com intervalo.",
+  "tipo_data": "temporada",
+  "datas": null,
+  "inicio": "2026-11-27",
+  "fim": "2026-12-06",
+  "dias_horarios": "27/11, 1/12, 2/12 e 4/12 às 20h; 28/11, 29/11, 5/12 e 6/12 às 17h",
+  "local": "Theatro Municipal de São Paulo",
+  "endereco": "Praça Ramos de Azevedo, s/nº",
+  "bairro": "Sé",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 47.0,
+  "preco_max": 290.0,
+  "gratuito": false,
+  "faixa_etaria": "12 anos",
+  "bom_para_criancas": false,
+  "link": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
+  "fonte": "Theatro Municipal de São Paulo",
+  "promocao": null
+ },
+ {
+  "titulo": "SIM SP: Noite Coala Records",
+  "categoria": "show",
+  "subcategoria": "música independente",
+  "descricao": "Noite do selo Coala Records dentro da Semana Internacional de Música de SP.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-01",
+    "hora": "21:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Bona Casa de Música",
+  "endereco": "Rua Doutor Paulo Vieira, 101",
+  "bairro": "Sumaré",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://www.eventim.com.br/event/sim-sp-apresenta-noite-coala-records-bona-casa-de-musica-22356869/",
+  "fonte": "Eventim",
+  "promocao": {
+   "texto": "Clientes Elo: 20% de desconto em toda a programação do Bona e drink de boas-vindas.",
+   "validade": null,
+   "link": "https://www.eventim.com.br/artist/bona-casa-musica/otto-acustico-4253767/",
+   "fonte": "Eventim",
+   "verificado_em": "2026-11-04"
   }
+ },
+ {
+  "titulo": "Daniel Caesar",
+  "categoria": "show",
+  "subcategoria": "R&B",
+  "descricao": "O cantor canadense de R&B Daniel Caesar faz show no Suhai Music Hall.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-02",
+    "hora": "21:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Suhai Music Hall",
+  "endereco": "Av. das Nações Unidas, 22540",
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": "Zona Sul",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": "16 anos",
+  "bom_para_criancas": false,
+  "link": "https://suhaimusichall.com.br/evento/daniel-caesar/",
+  "fonte": "Suhai Music Hall",
+  "promocao": null
+ },
+ {
+  "titulo": "Fresno Sinfonia '26",
+  "categoria": "show",
+  "subcategoria": "rock com orquestra",
+  "descricao": "A banda Fresno revisita seu repertório com orquestra na Sala São Paulo.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-02",
+    "hora": "22:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sala São Paulo",
+  "endereco": null,
+  "bairro": "Luz",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 300.0,
+  "preco_max": 450.0,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://salasaopaulo.art.br/salasp/pt/concerto/1990",
+  "fonte": "Sala São Paulo",
+  "promocao": null
+ },
+ {
+  "titulo": "Nina Oliveira",
+  "categoria": "show",
+  "subcategoria": "Forró",
+  "descricao": "Nina Oliveira celebra dois anos do álbum \"Tocou um Forró\" com show na casa de Pinheiros; portas abrem às 17h30.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-06",
+    "hora": "19:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": 35.0,
+  "preco_max": 200.0,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://baressp.com.br/shows/nina-oliveira-celebra-dois-anos-do-album-tocou-um-forro-com-show-na-casa-natura-musical",
+  "fonte": "BaresSP",
+  "promocao": null
+ },
+ {
+  "titulo": "Eros Ramazzotti - Una Storia Importante",
+  "categoria": "show",
+  "subcategoria": "pop italiano",
+  "descricao": "Turnê mundial do cantor italiano, com sucessos de quatro décadas de carreira, em noite única na Vibra São Paulo.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-11-30",
+    "hora": "21:30"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Vibra São Paulo",
+  "endereco": "Av. das Nações Unidas, 17.955",
+  "bairro": "Santo Amaro",
+  "cidade": "São Paulo",
+  "regiao": "Zona Sul",
+  "preco_min": 272.5,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": "18 anos",
+  "bom_para_criancas": false,
+  "link": "https://visitesaopaulo.com/evento/eros-ramazzotti-una-storia-importante-2026/",
+  "fonte": "Visite São Paulo / Eventim",
+  "promocao": null
+ },
+ {
+  "titulo": "Deep Purple",
+  "categoria": "show",
+  "subcategoria": "rock",
+  "descricao": "Única apresentação da banda britânica de hard rock no Brasil em 2026, no Suhai Music Hall. Portas às 19h.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-05",
+    "hora": "21:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Suhai Music Hall",
+  "endereco": "Shopping SP Market, Av. das Nações Unidas",
+  "bairro": "Santo Amaro",
+  "cidade": "São Paulo",
+  "regiao": "Zona Sul",
+  "preco_min": 230,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": "16 anos",
+  "bom_para_criancas": false,
+  "link": "https://billboard.com.br/deep-purple-show-unico-brasil-dezembro/",
+  "fonte": "Billboard Brasil / Eventim",
+  "promocao": null
+ },
+ {
+  "titulo": "Ed Sheeran - Loop Tour",
+  "categoria": "show",
+  "subcategoria": "pop",
+  "descricao": "Ed Sheeran traz a Loop Tour ao Allianz Parque; portões às 16h. A fonte cita ainda um show extra no dia seguinte.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-05",
+    "hora": "21:00"
+   },
+   {
+    "data": "2026-12-06",
+    "hora": "21:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Allianz Parque",
+  "endereco": "Av. Francisco Matarazzo, 1705",
+  "bairro": "Água Branca",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": 220,
+  "preco_max": 880,
+  "gratuito": false,
+  "faixa_etaria": "16 anos",
+  "bom_para_criancas": false,
+  "link": "https://billboard.com.br/ed-sheeran-brasil-2026/",
+  "fonte": "Billboard Brasil / Eventim",
+  "promocao": null
+ },
+ {
+  "titulo": "Djavan - Turnê 50 anos de carreira",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Djavan celebra 50 anos de carreira com um repertório de grandes sucessos em duas noites no Pacaembu; o show de 12/12 esgotou e foi aberta a data extra de 13/12.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-12",
+    "hora": null
+   },
+   {
+    "data": "2026-12-13",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Mercado Livre Arena Pacaembu",
+  "endereco": null,
+  "bairro": "Pacaembu",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": 130,
+  "preco_max": 595,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://songkick.com/pt/concerts/43219137-djavan-at-mercado-livre-arena-pacaembu",
+  "fonte": "Songkick / Band",
+  "promocao": null
+ },
+ {
+  "titulo": "Kell Smith e Daniel Jobim",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show da cantora Kell Smith com Daniel Jobim na Sala São Paulo, com repertório de MPB e bossa. Abertura da casa às 21h.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-05",
+    "hora": "21:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sala São Paulo",
+  "endereco": "Praça Julio Prestes, 16",
+  "bairro": "Luz",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 37.5,
+  "preco_max": 380,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://songkick.com/concerts/43347590-kell-smith-at-sala-sao-paulo",
+  "fonte": "Songkick",
+  "promocao": null
+ },
+ {
+  "titulo": "Liberation Festival 2026",
+  "categoria": "festival",
+  "subcategoria": "metal",
+  "descricao": "Festival de metal com Testament, Slaughter To Prevail, Dimmu Borgir, Municipal Waste e Immolation no Vibra São Paulo.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-12",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Vibra São Paulo",
+  "endereco": "Av. das Nações Unidas, 17955",
+  "bairro": "Santo Amaro",
+  "cidade": "São Paulo",
+  "regiao": "Zona Sul",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://www.songkick.com/pt/festivals/132756-liberation/id/43411370-liberation-festival-2026",
+  "fonte": "Songkick",
+  "promocao": null
+ },
+ {
+  "titulo": "Ed Motta Quarteto - Sessões Especiais",
+  "categoria": "show",
+  "subcategoria": "jazz/soul",
+  "descricao": "Ed Motta apresenta formação de quarteto numa noite das Sessões Especiais do Blue Note, com clima intimista de jazz e soul.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-05",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Blue Note São Paulo",
+  "endereco": "Av. Paulista, 2073 - 2º andar",
+  "bairro": "Consolação",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://ma.to/event/ed-motta-quarteto-blue-note-sp-2026-12-05-20h",
+  "fonte": "ma.to",
+  "promocao": null
+ },
+ {
+  "titulo": "Natività del Signore - Coral Paulistano",
+  "categoria": "show",
+  "subcategoria": "música clássica",
+  "descricao": "Concerto natalino do Coral Paulistano no encerramento da temporada 2026 do Theatro Municipal.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-03",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Theatro Municipal de São Paulo",
+  "endereco": "Praça Ramos de Azevedo, s/n",
+  "bairro": "República",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 50,
+  "preco_max": 50,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
+  "fonte": "BaresSP",
+  "promocao": null
+ },
+ {
+  "titulo": "Quarteto de Cordas da Cidade",
+  "categoria": "show",
+  "subcategoria": "música clássica",
+  "descricao": "Concerto de câmara do Quarteto de Cordas da Cidade na Sala do Conservatório da Praça das Artes.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-10",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Praça das Artes - Sala do Conservatório",
+  "endereco": null,
+  "bairro": "República",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 50,
+  "preco_max": 50,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
+  "fonte": "BaresSP",
+  "promocao": null
+ },
+ {
+  "titulo": "Noite de Festa - Orquestra Sinfônica Municipal",
+  "categoria": "show",
+  "subcategoria": "música clássica",
+  "descricao": "Orquestra Sinfônica Municipal, Coro Lírico e Coral Paulistano num programa festivo de fim de ano.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-18",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Theatro Municipal de São Paulo",
+  "endereco": "Praça Ramos de Azevedo, s/n",
+  "bairro": "República",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 13,
+  "preco_max": 100,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
+  "fonte": "BaresSP",
+  "promocao": null
+ },
+ {
+  "titulo": "Corpo Sonoro - Orquestra Experimental de Repertório",
+  "categoria": "show",
+  "subcategoria": "música clássica",
+  "descricao": "Concerto matinal da Orquestra Experimental de Repertório na Sala de Espetáculos do Theatro Municipal.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-20",
+    "hora": "11:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Theatro Municipal de São Paulo",
+  "endereco": "Praça Ramos de Azevedo, s/n",
+  "bairro": "República",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 13,
+  "preco_max": 50,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
+  "fonte": "BaresSP",
+  "promocao": null
+ },
+ {
+  "titulo": "Puro Suco, com Emicida, Clara Lima e Douglas Germano",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show Puro Suco na Casa Natura Musical, com participações de Emicida, Clara Lima e Douglas Germano.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-05",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://casanaturamusical.com.br/eventos/puro-suco/",
+  "fonte": "Casa Natura Musical",
+  "promocao": null
+ },
+ {
+  "titulo": "FBC: Skarnaval",
+  "categoria": "show",
+  "subcategoria": "Ska",
+  "descricao": "Show da banda FBC com o Skarnaval na Casa Natura Musical.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-12",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://casanaturamusical.com.br/eventos/fbc/",
+  "fonte": "Casa Natura Musical",
+  "promocao": null
+ },
+ {
+  "titulo": "Vanessa Moreno Visita Djavan",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Vanessa Moreno apresenta um tributo ao repertório de Djavan na Casa Natura Musical.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-13",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "link": "https://casanaturamusical.com.br/eventos/vanessa-moreno-visita-djavan-2/",
+  "fonte": "Casa Natura Musical",
+  "promocao": null
+ },
+ {
+  "categoria": "show",
+  "tipo_data": "unica",
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "cidade": "São Paulo",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "fonte": "Songkick",
+  "titulo": "Nedim Jahic - Kaleidoskop World Tour",
+  "subcategoria": "turnê internacional",
+  "descricao": "Nedim Jahic traz a Kaleidoskop World Tour ao Espaço Unimed, na Barra Funda. Horário e preços ainda não divulgados na fonte.",
+  "datas": [
+   {
+    "data": "2026-12-04",
+    "hora": null
+   }
+  ],
+  "local": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795",
+  "bairro": "Barra Funda",
+  "regiao": "Zona Oeste",
+  "link": "https://www.songkick.com/pt/concerts/43547006-nedim-jahic-at-espaco-unimed"
+ },
+ {
+  "categoria": "show",
+  "tipo_data": "unica",
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "cidade": "São Paulo",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "fonte": "Songkick",
+  "titulo": "Jota Quest",
+  "subcategoria": "pop rock",
+  "descricao": "Show da banda mineira Jota Quest no Suhai Music Hall, com portões abertos às 21h. Ingressos pela Ticketmaster.",
+  "datas": [
+   {
+    "data": "2026-12-19",
+    "hora": null
+   }
+  ],
+  "local": "Suhai Music Hall",
+  "endereco": "Av. das Nações Unidas, 22540",
+  "bairro": "Jurubatuba",
+  "regiao": "Zona Sul",
+  "link": "https://www.songkick.com/pt/concerts/43538287-jota-quest-at-suhai-music-hall"
+ }
 ]
