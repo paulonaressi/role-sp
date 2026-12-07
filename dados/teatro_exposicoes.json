@@ -216,30 +216,6 @@
   "promocao": null
  },
  {
-  "titulo": "Caleidoscópio Xapiri Yanomami",
-  "categoria": "exposicao",
-  "subcategoria": "fotografia",
-  "descricao": "Trinta fotografias feitas na comunidade Xihopi, na região do rio Demini, sobre o povo Yanomami.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-10-28",
-  "fim": "2026-12-06",
-  "dias_horarios": null,
-  "local": "MIS - Museu da Imagem e do Som",
-  "endereco": null,
-  "bairro": "Jardim Europa",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://mis-sp.org.br/exposicao/caleidoscopio-xapiri-yanomam/",
-  "fonte": "MIS",
-  "promocao": null
- },
- {
   "titulo": "39º Panorama da Arte Brasileira: Depois que tudo foi dito",
   "categoria": "exposicao",
   "subcategoria": "arte contemporânea",
@@ -534,35 +510,6 @@
   }
  },
  {
-  "titulo": "Joguei no Grupo",
-  "categoria": "standup",
-  "subcategoria": "comédia / podcast ao vivo",
-  "descricao": "Versão de palco do podcast de Jennifer Prioli e Controle Y, com interação da plateia e convidados surpresa.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-11-30",
-    "hora": "20:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Teatro Sabesp Frei Caneca",
-  "endereco": "Rua Frei Caneca, 569 (Shopping Frei Caneca, 7º piso)",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 50.0,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": "16 anos",
-  "bom_para_criancas": false,
-  "link": "https://uhuu.com/evento/sp/sao-paulo/joguei-no-grupo-16841",
-  "fonte": "Uhuu",
-  "promocao": null
- },
- {
   "titulo": "Rita Lee, uma Autobiografia Musical – 2026",
   "categoria": "teatro",
   "subcategoria": "musical",
@@ -608,30 +555,6 @@
   "bom_para_criancas": false,
   "link": "https://bileto.sympla.com.br/event/126797",
   "fonte": "Sympla",
-  "promocao": null
- },
- {
-  "titulo": "Imagina na Adolescência",
-  "categoria": "teatro",
-  "subcategoria": "comédia",
-  "descricao": "Comédia com Priscila Assum sobre uma mãe às voltas com o filho adolescente que quer independência, baseada no livro de Thaís Vilarinho.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": null,
-  "fim": "2026-12-06",
-  "dias_horarios": "sáb e dom 17h",
-  "local": "Teatro Multiplan MorumbiShopping",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 60.0,
-  "preco_max": 120.0,
-  "gratuito": false,
-  "faixa_etaria": "12 anos",
-  "bom_para_criancas": false,
-  "link": "https://bileto.sympla.com.br/event/123873",
-  "fonte": "Sympla / São Paulo para Crianças",
   "promocao": null
  },
  {
@@ -731,36 +654,6 @@
   "promocao": null
  },
  {
-  "titulo": "As Bodas de Fígaro, de Mozart",
-  "categoria": "teatro",
-  "subcategoria": "ópera",
-  "descricao": "Ópera cômica de Mozart sobre o casamento de Fígaro e Susanna, ameaçado pelo Conde; cantada em italiano com legendas.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-11-27",
-  "fim": "2026-12-06",
-  "dias_horarios": "sessões diárias (horários no link)",
-  "local": "Teatro Bradesco",
-  "endereco": "Rua Palestra Itália, 500 (Bourbon Shopping, 3º piso)",
-  "bairro": "Perdizes",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": 90.0,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": false,
-  "link": "https://uhuu.com/evento/sp/sao-paulo/as-bodas-de-figaro-de-mozart-16600",
-  "fonte": "Uhuu",
-  "promocao": {
-   "texto": "50% de desconto para clientes Bradesco e Next (limite de 260 ingressos)",
-   "validade": null,
-   "link": "https://uhuu.com/evento/sp/sao-paulo/as-bodas-de-figaro-de-mozart-16600",
-   "fonte": "Uhuu",
-   "verificado_em": "2026-11-04"
-  }
- },
- {
   "titulo": "Um Dia Muito Especial",
   "categoria": "teatro",
   "subcategoria": "comédia dramática",
@@ -807,54 +700,6 @@
   "link": "https://catracalivre.com.br/gira/o-ovo-e-a-galinha-ganha-temporada-no-teatro-oficina-com-ana-hartmann-na-pele-de-clarice-lispector/",
   "fonte": "Catraca Livre",
   "promocao": null
- },
- {
-  "subcategoria": "drama",
-  "datas": null,
-  "inicio": "2026-11-12",
-  "fim": "2026-12-05",
-  "dias_horarios": "qui a sáb 20h30 (estreia qua 11/11, 20h30)",
-  "endereco": "Rua Pelotas, 141",
-  "bairro": "Vila Mariana",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "categoria": "teatro",
-  "tipo_data": "temporada",
-  "titulo": "Avó Inventada",
-  "descricao": "Espetáculo em que a busca por uma avó que o artista não chegou a conhecer vira retrato íntimo; tem sessões acessíveis em 27 e 28/11.",
-  "local": "Sesc Vila Mariana",
-  "link": "https://abcdoabc.com.br/peca-avo-inventada-estreia-sesc-vila-mariana-sp",
-  "fonte": "ABCdoABC"
- },
- {
-  "subcategoria": "drama",
-  "datas": null,
-  "inicio": "2026-11-09",
-  "fim": "2026-12-02",
-  "dias_horarios": "ter e qua 20h",
-  "endereco": null,
-  "bairro": "Barra Funda",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "categoria": "teatro",
-  "tipo_data": "temporada",
-  "titulo": "Revolte-se. Ela disse. Revolte-se de novo.",
-  "descricao": "Montagem da Verve Cia com texto inédito da dramaturga britânica Alice Birch, em temporada no Teatro do Núcleo Experimental.",
-  "local": "Teatro do Núcleo Experimental",
-  "link": "https://abcdoabc.com.br/verve-cia-estreia-peca-alice-birch-sao-paulo/",
-  "fonte": "ABCdoABC"
  },
  {
   "titulo": "O Princípio do Mundo",
@@ -927,35 +772,6 @@
   "regiao": "Centro",
   "fonte": "Amigos da Arte",
   "link": "https://amigosdaarte.org.br/agenda-equipamento/verona-brasilandia-entre-romeus-e-julietas-nossos-amores-nao-cabem-em-seus-muros/"
- },
- {
-  "titulo": "Natal Solidário 2026 – Milton Bituca Nascimento In Concert",
-  "categoria": "show",
-  "subcategoria": "MPB",
-  "descricao": "Concerto em homenagem a Milton Nascimento no Teatro Sérgio Cardoso, em 3/12; ingressos pelo Sympla.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-03",
-    "hora": "20:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "local": "Teatro Sérgio Cardoso",
-  "endereco": "Rua Rui Barbosa, 153",
-  "bairro": "Bela Vista",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "fonte": "Amigos da Arte",
-  "link": "https://amigosdaarte.org.br/agenda-equipamento/natal-solidario-2026-milton-bituca-nascimento-in-concert/"
  },
  {
   "categoria": "infantil",
@@ -1081,65 +897,24 @@
   "titulo": "Fábrica dos Sonhos de Natal – O Musical",
   "categoria": "infantil",
   "subcategoria": "musical natalino",
-  "descricao": "Musical natalino de 60 minutos para crianças e adultos, em sessões à tarde no Teatro Shopping Metrô Tatuapé. Também há sessões no Multiplan Morumbi em 19 e 20/12.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-11-28",
-    "hora": "15:00"
-   },
-   {
-    "data": "2026-11-28",
-    "hora": "17:30"
-   },
-   {
-    "data": "2026-11-29",
-    "hora": "15:00"
-   },
-   {
-    "data": "2026-11-29",
-    "hora": "17:30"
-   },
-   {
-    "data": "2026-12-05",
-    "hora": "15:00"
-   },
-   {
-    "data": "2026-12-05",
-    "hora": "17:30"
-   },
-   {
-    "data": "2026-12-06",
-    "hora": "15:00"
-   },
-   {
-    "data": "2026-12-06",
-    "hora": "17:30"
-   },
-   {
-    "data": "2026-12-12",
-    "hora": "15:00"
-   },
-   {
-    "data": "2026-12-12",
-    "hora": "17:30"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
+  "descricao": "Musical natalino de 60 minutos para toda a família, em sessões à tarde no Teatro Shopping Metrô Tatuapé. Depois segue para o Multiplan Morumbi em 19 e 20/12.",
+  "tipo_data": "temporada",
+  "datas": [],
+  "inicio": "2026-11-21",
+  "fim": "2026-12-13",
+  "dias_horarios": "sessões às 15h e 17h30 (datas no site de ingressos)",
   "local": "Teatro Shopping Metrô Tatuapé (Sala Léa Garcia)",
-  "endereco": "Rua Domingos Agostin, 91",
+  "endereco": "Rua Domingos Agostim, 91",
   "bairro": "Cidade Mãe do Céu",
   "cidade": "São Paulo",
   "regiao": "Zona Leste",
   "preco_min": 50,
   "preco_max": 100,
   "gratuito": false,
-  "faixa_etaria": null,
+  "faixa_etaria": "Livre",
   "bom_para_criancas": true,
-  "link": "https://www.baressp.com.br/eventos/fabrica-dos-sonhos-de-natal-chega-ao-teatro-shopping-metro-tatuape-",
-  "fonte": "BaresSP",
+  "link": "https://catracalivre.com.br/vila-mundo/musical-infantil-fabrica-dos-sonhos-de-natal-estreia-neste-sabado-com-aventura-para-toda-a-familia/",
+  "fonte": "Catraca Livre",
   "promocao": {
    "texto": "Ingresso promocional a R$ 60 (40% off) em vez de R$ 100",
    "validade": null,
@@ -1293,30 +1068,6 @@
   "fonte": "Catraca Livre",
   "promocao": null,
   "titulo": "Mande Notícias do Mundo de Lá"
- },
- {
-  "categoria": "infantil",
-  "subcategoria": "teatro infantil",
-  "descricao": "Espetáculo infantil de sábado de manhã no Teatro Anchieta do Sesc Consolação; crianças até 12 anos não pagam.",
-  "tipo_data": "temporada",
-  "datas": null,
-  "inicio": "2026-10-03",
-  "fim": "2026-12-05",
-  "dias_horarios": "sáb 11h",
-  "local": "Sesc Consolação (Teatro Anchieta)",
-  "endereco": "Rua Dr. Vila Nova, 245",
-  "bairro": "Vila Buarque",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 12.0,
-  "preco_max": 40.0,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/barulhos-4/",
-  "fonte": "Catraca Livre",
-  "promocao": null,
-  "titulo": "Barulhos"
  },
  {
   "categoria": "infantil",
@@ -1727,26 +1478,59 @@
   "promocao": null
  },
  {
-  "titulo": "Human Bodies – Maravilhas do Corpo Humano",
-  "categoria": "exposicao",
-  "subcategoria": "imersiva",
-  "descricao": "Mostra sobre o corpo humano no Shopping Anália Franco, com ingressos pela Fever.",
-  "tipo_data": "temporada",
-  "datas": [],
+  "titulo": "Fábrica dos Sonhos de Natal – O Musical (Morumbi)",
+  "categoria": "infantil",
+  "subcategoria": "musical natalino",
+  "descricao": "Musical natalino de 60 minutos para toda a família, em duas sessões no Teatro Multiplan MorumbiShopping, após a temporada no Tatuapé.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-19",
+    "hora": "17:00"
+   },
+   {
+    "data": "2026-12-20",
+    "hora": "17:00"
+   }
+  ],
   "inicio": null,
-  "fim": "2026-12-06",
-  "dias_horarios": "Consulte o site do local para horários de visita",
-  "local": "Shopping Anália Franco (Piso Acácia)",
-  "endereco": "Av. Regente Feijó, 1739",
-  "bairro": "Tatuapé",
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Teatro Multiplan MorumbiShopping",
+  "endereco": "Av. Roque Petroni Júnior, 1089",
+  "bairro": "Morumbi",
   "cidade": "São Paulo",
-  "regiao": "Zona Leste",
-  "preco_min": 50,
+  "regiao": "Zona Sul",
+  "preco_min": 60,
   "preco_max": 120,
   "gratuito": false,
-  "faixa_etaria": null,
+  "faixa_etaria": "Livre",
   "bom_para_criancas": true,
-  "link": "https://feverup.com/m/754128",
+  "link": "https://catracalivre.com.br/vila-mundo/musical-infantil-fabrica-dos-sonhos-de-natal-estreia-neste-sabado-com-aventura-para-toda-a-familia/",
+  "fonte": "Catraca Livre",
+  "promocao": null
+ },
+ {
+  "titulo": "Tomar a Palavra/Reescrever o Mapa",
+  "categoria": "exposicao",
+  "subcategoria": "arte contemporânea",
+  "descricao": "Cerca de 50 obras de artistas de quatro continentes que reinventam o português, com Arthur Bispo do Rosário e Vik Muniz. Curadoria de Keyna Eleison.",
+  "tipo_data": "temporada",
+  "datas": [],
+  "inicio": "2026-12-11",
+  "fim": "2027-06-30",
+  "dias_horarios": "ter a dom 9h-16h30 (permanência até 18h); fechado às segundas",
+  "local": "Museu da Língua Portuguesa",
+  "endereco": "Praça da Luz, s/n",
+  "bairro": "Luz",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 12.5,
+  "preco_max": 25,
+  "gratuito": false,
+  "faixa_etaria": "Livre",
+  "bom_para_criancas": true,
+  "link": "https://catracalivre.com.br/gira/exposicao-temporaria-tomar-a-palavra-reescrever-o-mapa-museu-da-lingua-portuguesa/",
   "fonte": "Catraca Livre",
   "promocao": null
  }
