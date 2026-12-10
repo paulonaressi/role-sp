@@ -296,5 +296,154 @@
     "link": "https://visitesaopaulo.com/evento/livinho-fazer-falta-tour-2026/",
     "fonte": "Visite São Paulo",
     "promocao": null
+  },
+  {
+    "titulo": "Charlotte Wessels e The Obsession",
+    "categoria": "show",
+    "subcategoria": "rock/metal",
+    "descricao": "Side show da cantora holandesa com a nova banda, na véspera do Liberation Festival, em casa de shows de Pinheiros.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-11",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Carioca Club",
+    "endereco": "Rua Cardeal Arcoverde, 2899",
+    "bairro": "Pinheiros",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "link": "https://visitesaopaulo.com/evento/charlotte-wessels-2026/",
+    "fonte": "Visite São Paulo",
+    "promocao": null
+  },
+  {
+    "titulo": "Dead Fish - Especial de Natal",
+    "categoria": "show",
+    "subcategoria": "rock/punk",
+    "descricao": "Show natalino da banda capixaba de hardcore e punk rock no Hangar 110, no Bom Retiro.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-20",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Hangar 110",
+    "endereco": "Rua Rodolfo Miranda, 110",
+    "bairro": "Bom Retiro",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "link": "https://visitesaopaulo.com/evento/dead-fish-especial-de-natal-2026/",
+    "fonte": "Visite São Paulo",
+    "promocao": null
+  },
+  {
+    "titulo": "Lionel Richie",
+    "categoria": "show",
+    "subcategoria": "pop/soul",
+    "descricao": "Show do ícone do pop e soul com repertório de hits, em estádio na Água Branca; venda pela Eventim.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-19",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Nubank Parque",
+    "endereco": "Av. Francisco Matarazzo, 1705",
+    "bairro": "Água Branca",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": 147.5,
+    "preco_max": 9895,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "link": "https://www.riotimesonline.com/lionel-richie-sao-paulo-2026-nubank-parque-december-19/",
+    "fonte": "Rio Times / Eventim",
+    "promocao": null
+  },
+  {
+    "titulo": "Natal na Sala - Fundação Osesp",
+    "categoria": "show",
+    "subcategoria": "música clássica / coral",
+    "descricao": "Concerto natalino com coro, orquestra acadêmica e coro infantil da Fundação Osesp, regência de Kaique Stumpf; dia 13 com intérprete de Libras.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-12",
+        "hora": "20:00"
+      },
+      {
+        "data": "2026-12-13",
+        "hora": "18:00"
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Sala São Paulo",
+    "endereco": null,
+    "bairro": "Campos Elíseos",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": 50,
+    "preco_max": 50,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": true,
+    "link": "https://www.correiodamanha.com.br/cultura/2026/11/339355-natal-na-sala-tera-transmissao-e-interprete-de-libras.html",
+    "fonte": "Correio da Manhã",
+    "promocao": null
+  },
+  {
+    "titulo": "Anyma - ÆDEN",
+    "categoria": "show",
+    "subcategoria": "música eletrônica",
+    "descricao": "Única apresentação no Brasil do projeto de música eletrônica Anyma, no Nubank Parque.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-23",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Nubank Parque",
+    "endereco": null,
+    "bairro": "Água Branca",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "link": "https://www.riotimesonline.com/nubank-parque-anyma-sao-paulo-2026/",
+    "fonte": "Rio Times",
+    "promocao": null
   }
 ]
