@@ -1,15 +1,13 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-14",
   "fontes": [
-   "ABC do ABC (Sesc SP)",
    "AdoroCinema",
    "Agenda Cultural São Paulo",
    "Amigos da Arte",
    "BaresSP",
    "CCBB SP",
    "CCBB São Paulo",
-   "Casa Natura Musical",
    "Catraca Livre",
    "Correio da Manhã",
    "Elle Brasil",
@@ -17,6 +15,7 @@
    "IMS",
    "Ingresso.com",
    "Itaú Cultural",
+   "Livehoje",
    "MAM SP",
    "MASP",
    "MIS",
@@ -37,7 +36,6 @@
    "Rio Times / Eventim",
    "SEMIL-SP / Melhores Destinos",
    "Sesc SP",
-   "Sesi SP",
    "Site oficial Action Park",
    "Site oficial Animália Park",
    "Site oficial Aquário de SP",
@@ -58,9 +56,7 @@
    "Site oficial Velho Jou",
    "Site oficial Zoo SP",
    "Songkick",
-   "Songkick / Band",
    "Sympla",
-   "Sympla / Catraca Livre",
    "São Paulo para Crianças",
    "São Paulo para Crianças (guia dos Sescs)",
    "São Paulo para Crianças (site oficial bloqueado para leitura)",
@@ -71,1014 +67,6 @@
   ]
  },
  "eventos": [
-  {
-   "titulo": "Feito Pipa",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama brasileiro que estreia nos cinemas paulistanos e aparece entre os filmes mais aguardados do mês.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000015851/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "O Gatola da Cartola",
-   "categoria": "cinema",
-   "subcategoria": "animação",
-   "descricao": "Animação em que o Gatola tenta alegrar dois irmãos recém-mudados de cidade enquanto arrisca perder sua cartola mágica.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.adorocinema.com/filmes/filme-204864/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Cavalo Selvagem Nove",
-   "categoria": "cinema",
-   "subcategoria": "suspense",
-   "descricao": "Suspense com estreia no dia 5; bem avaliado pelos usuários do site.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-298024/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Os Farofeiros 3",
-   "categoria": "cinema",
-   "subcategoria": "comédia",
-   "descricao": "Terceiro filme da série de comédia brasileira, em estreia nacional.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000026046/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Godzilla Minus Zero",
-   "categoria": "cinema",
-   "subcategoria": "ficção científica",
-   "descricao": "Nova aventura de ficção científica da franquia do monstro japonês.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000014492/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Klara e o Sol",
-   "categoria": "cinema",
-   "subcategoria": "ficção científica",
-   "descricao": "Mistura de comédia, drama e ficção científica que estreia nesta semana.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-315883/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Ghost Soldier",
-   "categoria": "cinema",
-   "subcategoria": "ação",
-   "descricao": "Filme de ação que chega aos cinemas em 5 de novembro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000033278/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Assalto à Brasileira",
-   "categoria": "cinema",
-   "subcategoria": "ação",
-   "descricao": "Produção nacional de ação e drama com estreia no dia 5.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000025960/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "George Michael: The Faith Tour",
-   "categoria": "cinema",
-   "subcategoria": "documentário musical",
-   "descricao": "Registro em cinema de um show da turnê Faith, do cantor George Michael.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000041856/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Vicentina Pede Desculpas",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama nacional em estreia no circuito paulistano.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000047147/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Night Of The Reaper",
-   "categoria": "cinema",
-   "subcategoria": "terror",
-   "descricao": "Terror que estreia em 5 de novembro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000029775/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Nova Éden",
-   "categoria": "cinema",
-   "subcategoria": "terror",
-   "descricao": "Filme de terror com estreia na primeira semana da janela.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-05",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000040317/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Braço Forte",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama brasileiro que entra em cartaz no dia 8.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-08",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000048924/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Cara-de-Barro",
-   "categoria": "cinema",
-   "subcategoria": "terror",
-   "descricao": "Drama com clima de suspense e terror, em cartaz desde 22 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000016901/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Street Fighter",
-   "categoria": "cinema",
-   "subcategoria": "ação",
-   "descricao": "Adaptação de artes marciais do clássico dos games de luta.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-15",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-314939/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "As Dez Vantagens de Morrer Depois de Você",
-   "categoria": "cinema",
-   "subcategoria": "comédia dramática",
-   "descricao": "Comédia dramática em cartaz desde 29 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000016188/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "O Bosque Selvagem",
-   "categoria": "cinema",
-   "subcategoria": "animação",
-   "descricao": "Animação de fantasia do estúdio Laika sobre uma menina que busca o irmão levado a uma floresta mágica.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "14 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-296439/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "100 Dias",
-   "categoria": "cinema",
-   "subcategoria": "biopic",
-   "descricao": "Cinebiografia em cartaz desde o fim de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000011785/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Três Horas Para Viver",
-   "categoria": "cinema",
-   "subcategoria": "ação",
-   "descricao": "Mistura de ação, comédia e suspense, em cartaz.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000014093/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Razão e Sensibilidade",
-   "categoria": "cinema",
-   "subcategoria": "drama de época",
-   "descricao": "Nova adaptação de romance histórico, em cartaz desde 29 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000026622/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Daniel e a Fornalha Ardente",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama baseado em tema bíblico, em cartaz.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000044840/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "As Aventuras de Tadeo e a Lâmpada Mágica",
-   "categoria": "cinema",
-   "subcategoria": "animação",
-   "descricao": "Tadeo e a turma soltam um feitiço antigo sem querer e precisam desfazê-lo em meio a muito humor.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-08",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "10 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-257425/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "A Princesa e o Plebeu",
-   "categoria": "cinema",
-   "subcategoria": "animação",
-   "descricao": "Um rei se disfarça de jardineiro para conquistar uma princesa e descobre que o amor pede sinceridade.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-03",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.adorocinema.com/filmes/filme-324728/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Willow e a Floresta Encantada",
-   "categoria": "cinema",
-   "subcategoria": "aventura família",
-   "descricao": "Menina descobre um dom mágico e reúne outras garotas para proteger uma floresta ameaçada.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.adorocinema.com/filmes/filme-319890/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "De Gaulle: A França Livre – Parte 1",
-   "categoria": "cinema",
-   "subcategoria": "histórico",
-   "descricao": "Primeira parte da cinebiografia histórica de De Gaulle; também exibida no Festival de Cinema Francês.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-294280/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Sem Piedade",
-   "categoria": "cinema",
-   "subcategoria": "drama suspense",
-   "descricao": "Drama de suspense em cartaz e na programação do Festival de Cinema Francês.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000027249/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Everest: O Outro Lado",
-   "categoria": "cinema",
-   "subcategoria": "documentário",
-   "descricao": "Documentário sobre o Everest em cartaz desde 29 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000049433/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Mestre Zu",
-   "categoria": "cinema",
-   "subcategoria": "documentário",
-   "descricao": "Documentário em cartaz desde 22 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-03",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000051958/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Se Eu Fosse Você 3",
-   "categoria": "cinema",
-   "subcategoria": "comédia",
-   "descricao": "Volta da comédia nacional de troca de corpos, em cartaz desde 8 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-08",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000028650/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Um Tio Quase Perfeito 3",
-   "categoria": "cinema",
-   "subcategoria": "comédia",
-   "descricao": "Tony e os sobrinhos tentam descobrir de quem é a bebê deixada na porta de casa.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-08",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "6 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-324305/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Carros (relançamento 20 anos)",
-   "categoria": "cinema",
-   "subcategoria": "animação",
-   "descricao": "Clássico da Pixar volta às telas pelos 20 anos: Relâmpago McQueen fica preso numa cidadezinha da Rota 66.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-08",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.adorocinema.com/filmes/filme-55774/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "O Outro Lado das Redes",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama em cartaz desde 22 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000026649/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Dentro da Baleia",
-   "categoria": "cinema",
-   "subcategoria": "drama suspense",
-   "descricao": "Drama com suspense em cartaz desde meados de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-15",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-318791/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Bem-vindos a La Comédie Française",
-   "categoria": "cinema",
-   "subcategoria": "comédia",
-   "descricao": "Comédia francesa em cartaz desde 29 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000037046/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "A Ilustre Desconhecida",
-   "categoria": "cinema",
-   "subcategoria": "comédia",
-   "descricao": "Comédia que estreou em 29 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000023992/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Consequências Paralelas",
-   "categoria": "cinema",
-   "subcategoria": "ficção científica",
-   "descricao": "Ficção científica com suspense, em cartaz desde 15 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-15",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000028828/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "A Caixa do Demônio",
-   "categoria": "cinema",
-   "subcategoria": "terror",
-   "descricao": "Filme de terror em cartaz desde 22 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000026358/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Rosebush Pruning",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama em cartaz desde 15 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-15",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-316571/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "A Casa das Mulheres",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama que estreou em 29 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000012019/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Overman",
-   "categoria": "cinema",
-   "subcategoria": "comédia",
-   "descricao": "Comédia em cartaz desde 22 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-324230/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "Meu Verão na Sicília",
-   "categoria": "cinema",
-   "subcategoria": "drama",
-   "descricao": "Drama ambientado na Sicília, em cartaz desde 22 de outubro.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-22",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-1000027163/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
-  {
-   "titulo": "De Gaulle: A França Livre – Parte 2",
-   "categoria": "cinema",
-   "subcategoria": "histórico",
-   "descricao": "Segunda parte da cinebiografia de De Gaulle, lançada junto com a primeira.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-10-29",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.adorocinema.com/filmes/filme-294281/",
-   "fonte": "AdoroCinema",
-   "promocao": null
-  },
   {
    "titulo": "Super Charlie",
    "categoria": "cinema",
@@ -2814,7 +1802,7 @@
    "descricao": "Drama histórico e romântico sobre um soldado belga que enfrenta o medo nas trincheiras da Primeira Guerra.",
    "tipo_data": "temporada",
    "datas": null,
-   "inicio": "2026-12-17",
+   "inicio": "2026-12-31",
    "fim": null,
    "dias_horarios": "Horários no link",
    "local": "Vários cinemas",
@@ -3600,6 +2588,59 @@
    "promocao": null
   },
   {
+   "categoria": "cinema",
+   "tipo_data": "temporada",
+   "datas": null,
+   "fim": null,
+   "dias_horarios": "Horários no link",
+   "local": "Vários cinemas",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "titulo": "Adeus, Mundo Cruel",
+   "subcategoria": "cinema",
+   "descricao": "Estreia de 17 de dezembro listada na agenda do AdoroCinema; sinopse e sessões na página do filme.",
+   "inicio": "2026-12-17",
+   "link": "https://www.adorocinema.com/filmes/filme-1000012310/",
+   "fonte": "AdoroCinema"
+  },
+  {
+   "categoria": "cinema",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-29",
+     "hora": null
+    }
+   ],
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Vários cinemas",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "titulo": "BTS World Tour 'ARIRANG' em Jacarta: transmissão ao vivo",
+   "subcategoria": "show no cinema",
+   "descricao": "Transmissão ao vivo, nos cinemas, do show de fim de ano do BTS em Jacarta, em 29 de dezembro.",
+   "inicio": null,
+   "link": "https://www.ingresso.com/noticias/lista-filmes-estreias-lancamentos-cinema-mes-dezembro-2026",
+   "fonte": "Ingresso.com"
+  },
+  {
    "titulo": "Villa de Natal São Paulo 2026",
    "categoria": "infantil",
    "subcategoria": "vila de Natal",
@@ -3621,30 +2662,6 @@
    "bom_para_criancas": true,
    "link": "https://www.ticketmaster.com.br/event/villa-de-natal-sao-paulo-2026",
    "fonte": "Ticketmaster",
-   "promocao": null
-  },
-  {
-   "titulo": "João, Joãozinho, Joãozito",
-   "categoria": "infantil",
-   "subcategoria": "musical",
-   "descricao": "Musical inédito sobre a infância de João Guimarães Rosa, com entrada gratuita e reserva de ingressos.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-03",
-   "fim": "2026-12-13",
-   "dias_horarios": "sábados 15h, domingos 14h (qui e sex 11h só para grupos); sessões de fim de semana com Libras e audiodescrição",
-   "local": "Teatro do SESI-SP",
-   "endereco": "Av. Paulista, 1.313 (Centro Cultural Fiesp)",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sesisp.org.br/cultura/musical-inedito-sobre-a-infancia-de-joao-guimaraes-rosa-estreia-no-teatro-do-sesi-sp",
-   "fonte": "Sesi SP",
    "promocao": null
   },
   {
@@ -3773,36 +2790,6 @@
    "promocao": null
   },
   {
-   "titulo": "Fábrica dos Sonhos de Natal – O Musical",
-   "categoria": "infantil",
-   "subcategoria": "musical natalino",
-   "descricao": "Musical natalino de 60 minutos para toda a família, em sessões à tarde no Teatro Shopping Metrô Tatuapé. Depois segue para o Multiplan Morumbi em 19 e 20/12.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-21",
-   "fim": "2026-12-13",
-   "dias_horarios": "sessões às 15h e 17h30 (datas no site de ingressos)",
-   "local": "Teatro Shopping Metrô Tatuapé (Sala Léa Garcia)",
-   "endereco": "Rua Domingos Agostim, 91",
-   "bairro": "Cidade Mãe do Céu",
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 50.0,
-   "preco_max": 100.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://catracalivre.com.br/vila-mundo/musical-infantil-fabrica-dos-sonhos-de-natal-estreia-neste-sabado-com-aventura-para-toda-a-familia/",
-   "fonte": "Catraca Livre",
-   "promocao": {
-    "texto": "Ingresso promocional a R$ 60 (40% off) em vez de R$ 100",
-    "validade": null,
-    "link": "https://www.baressp.com.br/eventos/fabrica-dos-sonhos-de-natal-chega-ao-teatro-shopping-metro-tatuape-",
-    "fonte": "BaresSP",
-    "verificado_em": "2026-11-23"
-   }
-  },
-  {
    "titulo": "A Fabulosa Casa do Natal Mágico",
    "categoria": "infantil",
    "subcategoria": "experiência de Natal",
@@ -3869,54 +2856,6 @@
    "preco_max": null,
    "gratuito": true,
    "faixa_etaria": "a partir de 4 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Inventatório (Sesc Consolação)",
-   "categoria": "infantil",
-   "subcategoria": "instalação de brincar",
-   "descricao": "Instalação com peças modulares para encaixar e inventar formas.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-01",
-   "fim": "2026-12-13",
-   "dias_horarios": "sáb, dom e feriado, 15h-17h",
-   "local": "Sesc Consolação",
-   "endereco": "Rua Doutor Vila Nova, 245",
-   "bairro": "Vila Buarque",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Tamanduateí: Perto Daqui Tem um Rio (Sesc Belenzinho)",
-   "categoria": "infantil",
-   "subcategoria": "brincar",
-   "descricao": "Brincadeiras sobre o rio Tamanduateí e o nascimento de São Paulo.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-11-21",
-   "fim": "2026-12-13",
-   "dias_horarios": "sáb e dom, 10h-13h e 15h-18h",
-   "local": "Sesc Belenzinho",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 0.0,
-   "preco_max": null,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
    "bom_para_criancas": true,
    "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
    "fonte": "São Paulo para Crianças",
@@ -4016,35 +2955,6 @@
    "bom_para_criancas": true,
    "link": "https://catracalivre.com.br/vila-mundo/natal-do-shopping-taboao-tem-oficina-do-papai-noel-arvore-de-10-metros-e-tunel-iluminado/",
    "fonte": "Catraca Livre",
-   "promocao": null
-  },
-  {
-   "titulo": "Expresso de Natal - trem para Paranapiacaba",
-   "categoria": "infantil",
-   "subcategoria": "passeio de trem temático",
-   "descricao": "Viagem de trem da Estação da Luz a Paranapiacaba com tema natalino, encontro com o Papai Noel e cartinhas. Menores de 2 anos viajam no colo, sem pagar.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-13",
-     "hora": "08:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Estação da Luz (saída)",
-   "endereco": null,
-   "bairro": "Luz",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.guiadasemana.com.br/sao-paulo/na-cidade/evento/expresso-de-natal-2026-trem-paranapiacaba-papai-noel",
-   "fonte": "Guia da Semana",
    "promocao": null
   },
   {
@@ -4175,48 +3085,13 @@
   {
    "categoria": "infantil",
    "subcategoria": "show musical",
-   "descricao": "Show natalino do Bita com os amigos bichos, em duas sessões no domingo; pensado para a plateia de crianças pequenas e famílias.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-13",
-     "hora": "14:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "17:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Teatro Bradesco",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": 60.0,
-   "preco_max": 80.0,
-   "gratuito": false,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/show-do-bita-especial-de-natal/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": {
-    "texto": "Até 30% off na Plateia Alta com o código SPPC30 (sujeito a disponibilidade)",
-    "validade": null,
-    "link": "https://saopauloparacriancas.com.br/show-do-bita-especial-de-natal/",
-    "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-12-03"
-   },
-   "titulo": "Show do Bita: Festa dos Bichos (Especial de Natal)"
-  },
-  {
-   "categoria": "infantil",
-   "subcategoria": "show musical",
    "descricao": "Show de Natal do Gato Galáctico com música e aventura espacial para a família. Até 2 anos não pagam; acima disso, meia-entrada.",
    "tipo_data": "unica",
    "datas": [
+    {
+     "data": "2026-12-20",
+     "hora": null
+    },
     {
      "data": "2026-12-20",
      "hora": "17:00"
@@ -4435,68 +3310,6 @@
    "promocao": null
   },
   {
-   "titulo": "Sessões natalinas gratuitas no Cine Marquise",
-   "categoria": "infantil",
-   "subcategoria": "cinema infantil",
-   "descricao": "Sessões de cinema com tema de Natal, gratuitas, no Conjunto Nacional.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "11:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Cine Marquise (Conjunto Nacional)",
-   "endereco": "Av. Paulista, 2.073",
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/cinemarquise-sp/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
-   "titulo": "Coral infantil com Palavra Cantada no Vão Livre do MASP",
-   "categoria": "infantil",
-   "subcategoria": "música",
-   "descricao": "Mostra de coral infantil com a Palavra Cantada, com entrada gratuita no vão livre do museu.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "MASP (Vão Livre)",
-   "endereco": "Av. Paulista, 1.578",
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/masp-entrada-gratuita/",
-   "fonte": "São Paulo para Crianças",
-   "promocao": null
-  },
-  {
    "titulo": "Natal Hello Kitty no Complexo Tatuapé",
    "categoria": "infantil",
    "subcategoria": "Natal",
@@ -4552,18 +3365,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-13",
-     "hora": "12:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "14:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "16:00"
-    },
-    {
      "data": "2026-12-20",
      "hora": "13:00"
     }
@@ -4583,6 +3384,35 @@
    "bom_para_criancas": true,
    "link": "https://espacodopovo.com.br/natal-em-sp-tera-papai-noel-negro-ballet-paraisopolis-e-atracoes-gratuitas-em-shoppings/",
    "fonte": "Passeios Kids",
+   "promocao": null
+  },
+  {
+   "titulo": "Ateliê com Natureza: Colagem com Arte Orgânica (Itaú Cultural)",
+   "categoria": "infantil",
+   "subcategoria": "oficina",
+   "descricao": "Oficina gratuita de colagem com materiais orgânicos para famílias, no Bulevar do Rádio, ao lado do Itaú Cultural. 20 vagas, por ordem de chegada.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-20",
+     "hora": "11:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Bulevar do Rádio (Itaú Cultural)",
+   "endereco": "Rua Leôncio de Carvalho, entre Av. Paulista e Al. Santos",
+   "bairro": "Paraíso",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "Livre",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/itau-cultural-programacao/",
+   "fonte": "São Paulo para Crianças",
    "promocao": null
   },
   {
@@ -4665,7 +3495,7 @@
     "validade": "2027-01-31",
     "link": "https://animaliapark.com.br/precos-e-horario/",
     "fonte": "Animália Park (site oficial)",
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4697,11 +3527,11 @@
     "verificado_em": "2026-12-07"
    },
    "promocao": {
-    "texto": "\"Todo mundo paga meia\" a partir de R$ 69,90 e Combo Black November a partir de R$ 119,90 na página de ingressos.",
+    "texto": "Combão de Natal a partir de R$ 149,90 e Natal Zoo a partir de R$ 99,90 na página de ingressos. Validade não informada.",
     "validade": null,
     "link": "https://www.zoologico.com.br/tickets",
     "fonte": "Zoo SP (site oficial)",
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4733,11 +3563,11 @@
     "verificado_em": "2026-12-07"
    },
    "promocao": {
-    "texto": "Combo Black November a partir de R$ 119,90 (avulso a partir de R$ 89,90). Itens e datas não informados.",
+    "texto": "Combo Natal a partir de R$ 149,90 (avulso a partir de R$ 89,90). Itens e validade não informados.",
     "validade": null,
     "link": "https://www.simbasafari.com.br/tickets",
     "fonte": "Simba Safari (site oficial)",
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4773,7 +3603,7 @@
     "validade": null,
     "link": "https://aquariodesp.com.br/site/preco-e-horarios/",
     "fonte": "Aquário de SP (site oficial)",
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
    "verificado_em": "2026-11-23"
   },
@@ -4802,16 +3632,16 @@
    "gratis_crianca": {
     "regra": "até 1 ano e 11 meses não pagam (retirar na bilheteria com documento)",
     "idade_max_meses": 23,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
    },
    "promocao": {
-    "texto": "Ingresso antecipado online de R$ 109 a R$ 149 (varia por data), contra R$ 390 inteira sem promoção.",
+    "texto": "Ingresso antecipado online com preços promocionais a partir de R$ 109 (varia por data); inteira a partir de R$ 390.",
     "validade": null,
     "link": "https://saopauloparacriancas.com.br/parque-da-monica/",
     "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-11-04"
+    "verificado_em": "2026-12-14"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-14"
   },
   {
    "titulo": "Cia dos Bichos (fazendinha)",
@@ -4822,26 +3652,26 @@
    "datas": [],
    "inicio": null,
    "fim": null,
-   "dias_horarios": "Sáb, dom e feriados 10h-17h; só dinheiro e débito",
+   "dias_horarios": "Sáb, dom e feriados 10h-17h; só dinheiro e débito; fecha no Natal e Réveillon e na 1ª quinzena de janeiro",
    "local": "Cia dos Bichos",
    "endereco": "Estrada do Capuava, 2990",
    "bairro": null,
    "cidade": "Cotia",
    "regiao": "Grande SP",
-   "preco_min": 110.0,
-   "preco_max": 110.0,
+   "preco_min": null,
+   "preco_max": null,
    "gratuito": false,
    "faixa_etaria": "1 a 8 anos",
    "bom_para_criancas": true,
    "link": "https://www.ciadosbichos.com.br/funcionamento/",
    "fonte": "Site oficial Cia dos Bichos",
    "gratis_crianca": {
-    "regra": "menores de 2 anos completos não pagam",
-    "idade_max_meses": 23,
-    "verificado_em": "2026-11-23"
+    "regra": "regra não publicada em texto no site; confirme pelo WhatsApp (11) 93427-1398",
+    "idade_max_meses": null,
+    "verificado_em": "2026-12-14"
    },
    "promocao": null,
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-14"
   },
   {
    "titulo": "Mini Fazenda Pet Zoo (fazendinha)",
@@ -4897,16 +3727,16 @@
    "gratis_crianca": {
     "regra": "até 1 ano e 11 meses não pagam",
     "idade_max_meses": 23,
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
    "promocao": {
     "texto": "Compra antecipada pelo site: ingresso por R$ 72,90 (de R$ 79,90).",
     "validade": null,
     "link": "https://www.bichomania.com.br",
     "fonte": "Bichomania (site oficial)",
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-14"
   },
   {
    "titulo": "Fazendinha Velho Jou (Mairiporã)",
@@ -5303,7 +4133,7 @@
     "validade": null,
     "link": "https://museudasilusoes.com.br",
     "fonte": "Museu das Ilusões (site oficial)",
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
    },
    "verificado_em": "2026-11-23"
   },
@@ -5364,7 +4194,7 @@
    "datas": null,
    "inicio": null,
    "fim": null,
-   "dias_horarios": "ter 10h-20h (grátis); qua, qui, sáb e dom 10h-18h; sex 10h-21h (grátis 18h-21h); fechado seg",
+   "dias_horarios": "ter 10h-20h (grátis); qua a dom 10h-18h; sex 10h-21h (grátis 18h-21h); fechado seg, 24, 25 e 31/12 e 1/1; agendamento online obrigatório",
    "local": "MASP",
    "endereco": "Avenida Paulista, 1578",
    "bairro": "Bela Vista",
@@ -5380,10 +4210,10 @@
    "gratis_crianca": {
     "regra": "crianças com 10 anos ou menos não pagam (cortesia na bilheteria)",
     "idade_max_meses": 131,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
    },
    "promocao": null,
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-14"
   },
   {
    "titulo": "Parque Ibirapuera",
@@ -5442,7 +4272,7 @@
    "datas": [],
    "inicio": null,
    "fim": null,
-   "dias_horarios": "ter 10h-20h (grátis), qua, qui, sáb e dom 10h-18h, sex 10h-21h (grátis após 18h); fechado seg",
+   "dias_horarios": "ter 10h-20h (grátis); qua a dom 10h-18h; sex 10h-21h (grátis 18h-21h); fechado seg, 24, 25 e 31/12 e 1/1",
    "local": "MASP",
    "endereco": "Av. Paulista, 1578",
    "bairro": "Bela Vista",
@@ -5458,7 +4288,7 @@
    "gratis_crianca": {
     "regra": "crianças com 10 anos ou menos não pagam (cortesia na bilheteria)",
     "idade_max_meses": 131,
-    "verificado_em": "2026-11-04"
+    "verificado_em": "2026-12-14"
    },
    "promocao": null
   },
@@ -5524,26 +4354,26 @@
    "datas": [],
    "inicio": null,
    "fim": null,
-   "dias_horarios": "ter a dom 10h-17h (última entrada 16h); grátis às quartas e no 1º domingo do mês",
+   "dias_horarios": "ter a dom 10h-17h (última entrada 16h); grátis às quartas e no 1º domingo do mês (ingresso grátis retirado na bilheteria); fechado 24, 25 e 31/12 e 1/1",
    "local": "Museu do Ipiranga (Museu Paulista da USP)",
    "endereco": "Parque da Independência",
    "bairro": "Ipiranga",
    "cidade": "São Paulo",
    "regiao": "Zona Sul",
-   "preco_min": 15.0,
-   "preco_max": 30.0,
+   "preco_min": null,
+   "preco_max": null,
    "gratuito": false,
    "faixa_etaria": null,
    "bom_para_criancas": false,
    "link": "https://museudoipiranga.org.br/visite/",
    "fonte": "Museu do Ipiranga",
    "gratis_crianca": {
-    "regra": "menores de 6 anos não pagam",
-    "idade_max_meses": 71,
-    "verificado_em": "2026-11-23"
+    "regra": "crianças até 6 anos não pagam",
+    "idade_max_meses": 83,
+    "verificado_em": "2026-12-14"
    },
    "promocao": null,
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-14"
   },
   {
    "titulo": "Museu do Futebol: exposição principal",
@@ -5570,7 +4400,7 @@
    "gratis_crianca": {
     "regra": "crianças até 7 anos não pagam",
     "idade_max_meses": 83,
-    "verificado_em": "2026-12-07"
+    "verificado_em": "2026-12-14"
    },
    "promocao": null
   },
@@ -5650,11 +4480,11 @@
    "link": "https://museudaimigracao.org.br/visite-o-museu",
    "fonte": "Museu da Imigração",
    "promocao": null,
-   "verificado_em": "2026-11-09",
+   "verificado_em": "2026-12-14",
    "gratis_crianca": {
     "regra": "crianças até 7 anos não pagam (RG ou certidão)",
     "idade_max_meses": 83,
-    "verificado_em": "2026-11-09"
+    "verificado_em": "2026-12-14"
    }
   },
   {
@@ -5869,10 +4699,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-12",
-     "hora": "11:00"
-    },
-    {
      "data": "2026-12-19",
      "hora": "11:00"
     }
@@ -6001,78 +4827,6 @@
    "promocao": null
   },
   {
-   "titulo": "Mãos que Brincam",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Espaço de brincadeiras manuais para crianças pequenas nos fins de semana, com entrada gratuita.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-05",
-   "fim": "2026-12-13",
-   "dias_horarios": "sáb e dom 13h30-17h30",
-   "local": "Sesc 24 de Maio",
-   "endereco": null,
-   "bairro": "Centro",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Tamanduateí: Perto Daqui Tem um Rio",
-   "categoria": "infantil",
-   "subcategoria": "exposição interativa",
-   "descricao": "Vivência para crianças pequenas inspirada no rio Tamanduateí, em dois períodos nos fins de semana. Gratuita.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-05",
-   "fim": "2026-12-13",
-   "dias_horarios": "sáb e dom 10h-13h e 15h-18h",
-   "local": "Sesc Belenzinho",
-   "endereco": null,
-   "bairro": "Belenzinho",
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Inventatório",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Espaço de invenção e brincadeira para crianças até 6 anos, nos fins de semana e em dias extras de dezembro. Gratuito.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-05",
-   "fim": "2026-12-13",
-   "dias_horarios": "sáb e dom 15h-17h; também 5, 6 e 12/12 10h-12h",
-   "local": "Sesc Consolação",
-   "endereco": null,
-   "bairro": "Consolação",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
    "titulo": "Fulelê de Brincar",
    "categoria": "infantil",
    "subcategoria": "oficina",
@@ -6176,10 +4930,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-12",
-     "hora": "10:30"
-    },
-    {
      "data": "2026-12-26",
      "hora": "10:30"
     }
@@ -6274,39 +5024,6 @@
    "promocao": null
   },
   {
-   "titulo": "Brincar em Todo Lugar",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Vivência de brincadeiras para crianças pequenas, com duas sessões em cada dia. Gratuita.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-10",
-     "hora": "10:30"
-    },
-    {
-     "data": "2026-12-10",
-     "hora": "14:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Vila Mariana",
-   "endereco": null,
-   "bairro": "Vila Mariana",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
    "titulo": "Morro da Batucada",
    "categoria": "infantil",
    "subcategoria": "musical infantil",
@@ -6360,35 +5077,6 @@
    "promocao": null
   },
   {
-   "titulo": "Bolheiros e Bolhas",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Brincadeira com bolhas de sabão para crianças pequenas, aos domingos à tarde.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-13",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Campo Limpo",
-   "endereco": null,
-   "bairro": "Campo Limpo",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/bolheiros-e-bolhas/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
    "titulo": "Mistérios da Natureza",
    "categoria": "infantil",
    "subcategoria": "oficina",
@@ -6418,53 +5106,12 @@
    "promocao": null
   },
   {
-   "titulo": "Corpo-Sentir",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Vivência corporal e sensorial para crianças pequenas, de quarta a sexta.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-10",
-     "hora": "11:00"
-    },
-    {
-     "data": "2026-12-11",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pinheiros",
-   "endereco": null,
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/corpo-sentir-6/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
    "titulo": "Quintal de Vó",
    "categoria": "infantil",
    "subcategoria": "teatro",
    "descricao": "Espetáculo gratuito no Sesc Pompeia, com sessões nos fins de semana.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "16:30"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "16:30"
-    },
     {
      "data": "2026-12-20",
      "hora": "16:30"
@@ -6484,39 +5131,6 @@
    "faixa_etaria": "Livre",
    "bom_para_criancas": true,
    "link": "https://www.sescsp.org.br/programacao/quintal-de-vo/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "A Máquina do Mundo: Abeni e o Mistério que Veio do Espaço",
-   "categoria": "infantil",
-   "subcategoria": "teatro",
-   "descricao": "Espetáculo infantil gratuito; retirada de ingresso na Central a partir do meio-dia.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Casa Verde",
-   "endereco": null,
-   "bairro": "Casa Verde",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/a-maquina-do-mundo-abeni-e-o-misterio-que-veio-do-espaco-6/",
    "fonte": "São Paulo para Crianças (guia dos Sescs)",
    "promocao": null
   },
@@ -6594,14 +5208,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-12",
-     "hora": "11:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "11:00"
-    },
-    {
      "data": "2026-12-19",
      "hora": "11:00"
     },
@@ -6643,10 +5249,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-13",
-     "hora": "13:30"
-    },
-    {
      "data": "2026-12-20",
      "hora": "13:30"
     },
@@ -6679,14 +5281,6 @@
    "descricao": "Espaço de brincar com mediação para crianças pequenas, com senha 30 min antes.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "12:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "12:00"
-    },
     {
      "data": "2026-12-15",
      "hora": "14:00"
@@ -6728,10 +5322,6 @@
    "descricao": "Experiências de arte para crianças pequenas, aos sábados de manhã e início da tarde.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "11:00"
-    },
     {
      "data": "2026-12-19",
      "hora": "11:00"
@@ -6817,35 +5407,6 @@
    "promocao": null
   },
   {
-   "titulo": "Cafú e Café",
-   "categoria": "infantil",
-   "subcategoria": "espetáculo infantil",
-   "descricao": "Atração infantil gratuita no Sesc Interlagos, classificação livre.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Interlagos",
-   "endereco": null,
-   "bairro": "Interlagos",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/unidades/interlagos/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
    "titulo": "O Reizinho Mandão (narração de Ruth Rocha)",
    "categoria": "infantil",
    "subcategoria": "contação de histórias",
@@ -6882,10 +5443,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-12",
-     "hora": "16:00"
-    },
-    {
      "data": "2026-12-26",
      "hora": "16:00"
     }
@@ -6904,64 +5461,6 @@
    "faixa_etaria": "Livre",
    "bom_para_criancas": true,
    "link": "https://www.sescsp.org.br/programacao/narracoes-de-historias-de-ruth-rocha-a-cinderela-das-bonecas/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Encontro",
-   "categoria": "infantil",
-   "subcategoria": "espetáculo infantil",
-   "descricao": "Atração gratuita para toda a família no Sesc Bom Retiro, classificação livre.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-13",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Bom Retiro",
-   "endereco": null,
-   "bairro": "Bom Retiro",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/encontro-2/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "A Tartaruga que Queria Voar",
-   "categoria": "infantil",
-   "subcategoria": "contação de histórias",
-   "descricao": "História infantil gratuita no Sesc Santo Amaro, classificação livre.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo Amaro",
-   "endereco": null,
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/unidades/santo-amaro/",
    "fonte": "Sesc SP",
    "promocao": null
   },
@@ -7030,10 +5529,6 @@
    "descricao": "Atividade gratuita do Queremos Férias no Sesc Santo André, para todas as idades.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "13:30"
-    },
     {
      "data": "2026-12-19",
      "hora": "13:30"
@@ -7129,54 +5624,6 @@
    "promocao": null
   },
   {
-   "titulo": "Ateliê do Cuidado: Reparos de Brinquedos de Pano",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Oficina gratuita de reparo de brinquedos de pano no Sesc 14 Bis, para todas as idades.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-12-12",
-   "fim": "2026-12-13",
-   "dias_horarios": "sábado e domingo, 13h30 às 15h",
-   "local": "Sesc 14 Bis",
-   "endereco": null,
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/atelie-do-cuidado-reparos-de-brinquedos-de-pano/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Corpo Brincante: Brincadeiras e Cantigas",
-   "categoria": "infantil",
-   "subcategoria": "vivência",
-   "descricao": "Brincadeiras e cantigas gratuitas no Sesc 14 Bis, para todas as idades.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-12-12",
-   "fim": "2026-12-13",
-   "dias_horarios": "sábado e domingo, 16h às 18h",
-   "local": "Sesc 14 Bis",
-   "endereco": null,
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/corpo-brincante-brincadeiras-e-cantigas/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
    "titulo": "Curumininices (oficinas de arte)",
    "categoria": "infantil",
    "subcategoria": "oficina",
@@ -7198,97 +5645,6 @@
    "bom_para_criancas": false,
    "link": "https://www.sescsp.org.br/unidades/ipiranga/",
    "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "Djavan - Turnê 50 anos de carreira",
-   "categoria": "show",
-   "subcategoria": "MPB",
-   "descricao": "Djavan celebra 50 anos de carreira com um repertório de grandes sucessos em duas noites no Pacaembu; o show de 12/12 esgotou e foi aberta a data extra de 13/12.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": null
-    },
-    {
-     "data": "2026-12-13",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Mercado Livre Arena Pacaembu",
-   "endereco": null,
-   "bairro": "Pacaembu",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 130.0,
-   "preco_max": 595.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://songkick.com/pt/concerts/43219137-djavan-at-mercado-livre-arena-pacaembu",
-   "fonte": "Songkick / Band",
-   "promocao": null
-  },
-  {
-   "titulo": "Liberation Festival 2026",
-   "categoria": "festival",
-   "subcategoria": "metal",
-   "descricao": "Festival de metal com Testament, Slaughter To Prevail, Dimmu Borgir, Municipal Waste e Immolation no Vibra São Paulo.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Vibra São Paulo",
-   "endereco": "Av. das Nações Unidas, 17955",
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.songkick.com/pt/festivals/132756-liberation/id/43411370-liberation-festival-2026",
-   "fonte": "Songkick",
-   "promocao": null
-  },
-  {
-   "titulo": "Quarteto de Cordas da Cidade",
-   "categoria": "show",
-   "subcategoria": "música clássica",
-   "descricao": "Concerto de câmara do Quarteto de Cordas da Cidade na Sala do Conservatório da Praça das Artes.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-10",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Praça das Artes - Sala do Conservatório",
-   "endereco": null,
-   "bairro": "República",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-   "fonte": "BaresSP",
    "promocao": null
   },
   {
@@ -7351,64 +5707,6 @@
    "bom_para_criancas": false,
    "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
    "fonte": "BaresSP",
-   "promocao": null
-  },
-  {
-   "titulo": "FBC: Skarnaval",
-   "categoria": "show",
-   "subcategoria": "Ska",
-   "descricao": "Show da banda FBC com o Skarnaval na Casa Natura Musical.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Casa Natura Musical",
-   "endereco": "Rua Artur de Azevedo, 2134",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://casanaturamusical.com.br/eventos/fbc/",
-   "fonte": "Casa Natura Musical",
-   "promocao": null
-  },
-  {
-   "titulo": "Vanessa Moreno Visita Djavan",
-   "categoria": "show",
-   "subcategoria": "MPB",
-   "descricao": "Vanessa Moreno apresenta um tributo ao repertório de Djavan na Casa Natura Musical.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-13",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Casa Natura Musical",
-   "endereco": "Rua Artur de Azevedo, 2134",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://casanaturamusical.com.br/eventos/vanessa-moreno-visita-djavan-2/",
-   "fonte": "Casa Natura Musical",
    "promocao": null
   },
   {
@@ -7499,35 +5797,6 @@
    "promocao": null
   },
   {
-   "titulo": "Charlotte Wessels e The Obsession",
-   "categoria": "show",
-   "subcategoria": "rock/metal",
-   "descricao": "Side show da cantora holandesa com a nova banda, na véspera do Liberation Festival, em casa de shows de Pinheiros.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-11",
-     "hora": null
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Carioca Club",
-   "endereco": "Rua Cardeal Arcoverde, 2899",
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://visitesaopaulo.com/evento/charlotte-wessels-2026/",
-   "fonte": "Visite São Paulo",
-   "promocao": null
-  },
-  {
    "titulo": "Dead Fish - Especial de Natal",
    "categoria": "show",
    "subcategoria": "rock/punk",
@@ -7572,7 +5841,7 @@
    "fim": null,
    "dias_horarios": null,
    "local": "Nubank Parque",
-   "endereco": "Av. Francisco Matarazzo, 1705",
+   "endereco": null,
    "bairro": "Água Branca",
    "cidade": "São Paulo",
    "regiao": "Zona Oeste",
@@ -7583,39 +5852,6 @@
    "bom_para_criancas": false,
    "link": "https://www.riotimesonline.com/lionel-richie-sao-paulo-2026-nubank-parque-december-19/",
    "fonte": "Rio Times / Eventim",
-   "promocao": null
-  },
-  {
-   "titulo": "Natal na Sala - Fundação Osesp",
-   "categoria": "show",
-   "subcategoria": "música clássica / coral",
-   "descricao": "Concerto natalino com coro, orquestra acadêmica e coro infantil da Fundação Osesp, regência de Kaique Stumpf; dia 13 com intérprete de Libras.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "18:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sala São Paulo",
-   "endereco": null,
-   "bairro": "Campos Elíseos",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": true,
-   "link": "https://www.correiodamanha.com.br/cultura/2026/11/339355-natal-na-sala-tera-transmissao-e-interprete-de-libras.html",
-   "fonte": "Correio da Manhã",
    "promocao": null
   },
   {
@@ -7646,6 +5882,1004 @@
    "link": "https://www.riotimesonline.com/nubank-parque-anyma-sao-paulo-2026/",
    "fonte": "Rio Times",
    "promocao": null
+  },
+  {
+   "titulo": "A Espetacular Charanga do França",
+   "categoria": "show",
+   "subcategoria": "MPB/samba-rock",
+   "descricao": "Banda de metais e percussão leva ritmos brasileiros dançantes ao palco do Blue Note.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-17",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/a-espetacular-charanga-do-franca-sao-paulo-2026-12-17",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Gabi Anias - Eric Clapton Tribute",
+   "categoria": "show",
+   "subcategoria": "tributo/blues",
+   "descricao": "Tributo ao guitarrista Eric Clapton com repertório de blues e rock clássico.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-17",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/gabi-anias-eric-clapton-tribute-sao-paulo-2026-12-17",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Luna Di canta Édith Piaf",
+   "categoria": "show",
+   "subcategoria": "chanson",
+   "descricao": "Noite dedicada ao repertório de Édith Piaf, em show intimista no Blue Note.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-18",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/luna-di-canta-edith-piaf-sao-paulo-2026-12-18",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Manifesto Tropical - Pedro Baby e Lucio Mauro Filho",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Show de Pedro Baby e Lucio Mauro Filho com repertório da música brasileira.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-18",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/manifesto-tropical-pedro-baby-e-lucio-mauro-filho-sao-paulo-2026-12-18",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Mar Aberto - Nostalgia 30+",
+   "categoria": "show",
+   "subcategoria": "pop/nostalgia",
+   "descricao": "Show com sucessos que marcaram quem hoje tem mais de 30 anos.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-18",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/mar-aberto-nostalgia-30-sao-paulo-2026-12-18",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Mark Lambert - Tributo a Sting & The Police",
+   "categoria": "show",
+   "subcategoria": "tributo/pop rock",
+   "descricao": "Mark Lambert interpreta clássicos de Sting e The Police.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/mark-lambert-tributo-a-sting-e-the-police-sao-paulo-2026-12-19",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Paulinho Moska - Os violões fênix do Museu Nacional",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Paulinho Moska apresenta show com violões ligados ao acervo do Museu Nacional.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/paulinho-moska-os-violoes-fenix-do-museu-nacional-sao-paulo-2026-12-19",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Tonanni canta Michael Bublé - Especial de Natal",
+   "categoria": "show",
+   "subcategoria": "jazz/pop",
+   "descricao": "Repertório de Michael Bublé em edição especial de Natal.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/tonanni-canta-michael-buble-especial-de-natal-sao-paulo-2026-12-19",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Miles Davis 100 anos - Do Bebop à Bossa Nova",
+   "categoria": "show",
+   "subcategoria": "jazz",
+   "descricao": "Homenagem ao centenário de Miles Davis, passando do bebop à bossa nova.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-20",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/miles-davis-100-anos-do-bebop-a-bossa-nova-sao-paulo-2026-12-20",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "The Christmas Jazz Big Band",
+   "categoria": "show",
+   "subcategoria": "jazz/natal",
+   "descricao": "Big band de jazz com repertório natalino no Blue Note.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-23",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/the-christmas-jazz-big-band-sao-paulo-2026-12-23",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Réveillon 2027 - Blue Note São Paulo",
+   "categoria": "show",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de virada de ano com música ao vivo no Blue Note.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/reveillon-2027-blue-note-sao-paulo-sao-paulo-2026-12-31",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Dominic Miller",
+   "categoria": "show",
+   "subcategoria": "jazz/violão",
+   "descricao": "Show do violonista Dominic Miller no Blue Note.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-05",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/dominic-miller-sao-paulo-2027-01-05",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Antonio Lobato & Banda - George Michael Tribute",
+   "categoria": "show",
+   "subcategoria": "tributo/pop",
+   "descricao": "Tributo ao cantor George Michael com banda ao vivo.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-07",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/antonio-lobato-e-banda-george-michael-tribute-sao-paulo-2027-01-07",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Jay Vaquer - Voz e Piano",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Jay Vaquer em formato intimista, só voz e piano.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-07",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/jay-vaquer-voz-e-piano-sao-paulo-2027-01-07",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Diamond Dogs - David Bowie 80 anos",
+   "categoria": "show",
+   "subcategoria": "tributo/rock",
+   "descricao": "Tributo aos 80 anos de David Bowie com banda ao vivo.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-08",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/diamond-dogs-david-bowie-80-anos-sao-paulo-2027-01-08",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Elvis Is Alive",
+   "categoria": "show",
+   "subcategoria": "tributo/rock'n'roll",
+   "descricao": "Show em homenagem a Elvis Presley.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-08",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/elvis-is-alive-sao-paulo-2027-01-08",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Banda Mantiqueira - Jazz Brasileiro",
+   "categoria": "show",
+   "subcategoria": "jazz",
+   "descricao": "Big band paulista toca jazz brasileiro no Blue Note.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-09",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/banda-mantiqueira-jazz-brasileiro-sao-paulo-2027-01-09",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Celestino canta TimDjavan",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Celestino interpreta canções de Tim Maia e Djavan.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-10",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Consolação",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/celestino-canta-timdjavan-sao-paulo-2027-01-10",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Desorden Público e OBMJ - Mucho! Ciudad Sonora",
+   "categoria": "show",
+   "subcategoria": "ska/latino",
+   "descricao": "Noite com a banda venezuelana Desorden Público e OBMJ no Cine Joia.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-16",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Cine Joia",
+   "endereco": null,
+   "bairro": "Liberdade",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/desorden-publico-e-obmj-mucho-ciudad-sonora-sao-paulo-2026-12-16",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Marcos Valle e convidados",
+   "categoria": "show",
+   "subcategoria": "MPB/bossa nova",
+   "descricao": "Marcos Valle recebe convidados no Cine Joia.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-18",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Cine Joia",
+   "endereco": null,
+   "bairro": "Liberdade",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/marcos-valle-e-convidados-sao-paulo-2026-12-18",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Supercombo",
+   "categoria": "show",
+   "subcategoria": "rock",
+   "descricao": "Show da banda Supercombo no Cine Joia.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-20",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Cine Joia",
+   "endereco": null,
+   "bairro": "Liberdade",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/agenda/supercombo",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Irma",
+   "categoria": "show",
+   "subcategoria": "pop",
+   "descricao": "Show da cantora Irma no Cine Joia.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-08",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Cine Joia",
+   "endereco": null,
+   "bairro": "Liberdade",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/irma-sao-paulo-2027-01-08",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Chico Chico - encerramento de Deixa Arder, Let It Burn",
+   "categoria": "show",
+   "subcategoria": "pop/MPB",
+   "descricao": "Chico Chico encerra a turnê Deixa Arder no Audio.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Audio",
+   "endereco": null,
+   "bairro": "Água Branca",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/chico-chico-encerramento-de-deixa-arder-let-it-burn-sao-paulo-2026-12-19",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Pagode do Pericão - Especial de Verão",
+   "categoria": "show",
+   "subcategoria": "pagode",
+   "descricao": "Roda de pagode em edição especial de verão no Audio.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-07",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Audio",
+   "endereco": null,
+   "bairro": "Água Branca",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/pagode-do-pericao-especial-de-verao-sao-paulo-2027-01-07",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Réveillon Agrada Gregos",
+   "categoria": "show",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de virada de ano no Audio.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Audio",
+   "endereco": null,
+   "bairro": "Água Branca",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/reveillon-agrada-gregos-sao-paulo-2026-12-31",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Victor & Leo",
+   "categoria": "show",
+   "subcategoria": "sertanejo",
+   "descricao": "Dupla Victor & Leo no Suhai Music Hall.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-20",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Suhai Music Hall",
+   "endereco": "Av. das Nações Unidas, 22540",
+   "bairro": "Jurubatuba",
+   "cidade": "São Paulo",
+   "regiao": "Zona Sul",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/victor-e-leo-sao-paulo-2026-12-20",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Slayer - 40 anos de Reign in Blood",
+   "categoria": "show",
+   "subcategoria": "metal",
+   "descricao": "Slayer celebra os 40 anos do álbum Reign in Blood no Nubank Parque.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-17",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Nubank Parque",
+   "endereco": null,
+   "bairro": "Água Branca",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/slayer-40-anos-de-reign-in-blood-sao-paulo-2026-12-17",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Roberto Carlos",
+   "categoria": "show",
+   "subcategoria": "MPB/romântico",
+   "descricao": "Roberto Carlos em show no Ginásio do Corinthians.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-18",
+     "hora": "21:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Ginásio do Corinthians",
+   "endereco": null,
+   "bairro": "Tatuapé",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/agenda/roberto-carlos",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Luan Santana - Registro Histórico",
+   "categoria": "show",
+   "subcategoria": "sertanejo",
+   "descricao": "Luan Santana grava show ao ar livre no Pacaembu.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": "22:00"
+    },
+    {
+     "data": "2026-12-20",
+     "hora": "22:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Mercado Livre Arena Pacaembu",
+   "endereco": null,
+   "bairro": "Pacaembu",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/luan-santana-praca-publica-de-sao-paulo-2026-19-12-17",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Paulo Ricardo - Reinventar",
+   "categoria": "show",
+   "subcategoria": "pop rock",
+   "descricao": "Paulo Ricardo apresenta o show Reinventar no Teatro Bradesco.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": "21:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Teatro Bradesco",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/agenda/paulo-ricardo",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Rodrigo Teaser - Tributo ao Rei do Pop",
+   "categoria": "show",
+   "subcategoria": "tributo",
+   "descricao": "Espetáculo em homenagem a Michael Jackson no Teatro Bradesco.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-21",
+     "hora": null
+    },
+    {
+     "data": "2026-12-22",
+     "hora": null
+    },
+    {
+     "data": "2026-12-23",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Teatro Bradesco",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/rodrigo-teaser-tributo-ao-rei-do-pop-sao-paulo-2026-12-21",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "João Carlos Martins - Concerto de Natal",
+   "categoria": "show",
+   "subcategoria": "clássico",
+   "descricao": "Concerto natalino do maestro e pianista João Carlos Martins no Teatro Santander.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-15",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Teatro Santander",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": "Zona Sul",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/evento/sao-paulo/joao-carlos-martins-concerto-de-natal-sao-paulo-2026-12-15",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Paralamas e Frejat",
+   "categoria": "show",
+   "subcategoria": "rock",
+   "descricao": "Os Paralamas do Sucesso e Frejat dividem o palco no Juventus Live Hall.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-19",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Juventus Live Hall",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://livehoje.com.br/agenda/paralamas-do-sucesso",
+   "fonte": "Livehoje"
+  },
+  {
+   "titulo": "Corpo Sonoro - Ensaio Aberto",
+   "categoria": "show",
+   "subcategoria": "música clássica",
+   "descricao": "Ensaio aberto e gratuito da Orquestra Experimental de Repertório, na Praça das Artes.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-18",
+     "hora": "17:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Praça das Artes - Sala das Orquestras",
+   "endereco": "Av. São João, 281",
+   "bairro": "Centro",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://catracalivre.com.br/gira/theatro-municipal-encerra-o-ano-com-concertos-natalinos-beethoven-e-ensaios-abertos-gratuitos/",
+   "fonte": "Catraca Livre"
   },
   {
    "titulo": "Pixel Zoo Ocean",
@@ -8158,54 +7392,6 @@
    }
   },
   {
-   "titulo": "Rita Lee, uma Autobiografia Musical – 2026",
-   "categoria": "teatro",
-   "subcategoria": "musical",
-   "descricao": "Mel Lisboa volta a viver Rita Lee no musical baseado na autobiografia da cantora, com os grandes sucessos ao vivo.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-10-02",
-   "fim": "2026-12-13",
-   "dias_horarios": "sex e sáb 20h; dom 17h",
-   "local": "Teatro Porto",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": 50.0,
-   "preco_max": 220.0,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://bileto.sympla.com.br/event/116591",
-   "fonte": "Sympla / Catraca Livre",
-   "promocao": null
-  },
-  {
-   "titulo": "Todas as Coisas Maravilhosas",
-   "categoria": "teatro",
-   "subcategoria": "peça",
-   "descricao": "Temporada da peça 'Todas as Coisas Maravilhosas'; local e preço não constam na listagem.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-11-06",
-   "fim": "2026-12-13",
-   "dias_horarios": null,
-   "local": null,
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://bileto.sympla.com.br/event/126797",
-   "fonte": "Sympla",
-   "promocao": null
-  },
-  {
    "titulo": "Rodrigo Marques – Stand-up Comedy",
    "categoria": "standup",
    "subcategoria": "stand-up",
@@ -8227,30 +7413,6 @@
    "bom_para_criancas": false,
    "link": "https://bileto.sympla.com.br/event/113928",
    "fonte": "Sympla",
-   "promocao": null
-  },
-  {
-   "titulo": "Miró: Mestre das Formas",
-   "categoria": "exposicao",
-   "subcategoria": "arte moderna",
-   "descricao": "Mais de 140 obras de Joan Miró, entre pinturas, esculturas e tapeçarias; visita leva cerca de uma hora e ingresso tem horário marcado.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-10-02",
-   "fim": "2026-12-13",
-   "dias_horarios": "Horários no link",
-   "local": "MAB FAAP",
-   "endereco": null,
-   "bairro": "Higienópolis",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.guiadasemana.com.br/sao-paulo/exposicao/evento/exposicao-joan-miro-mab-faap-sao-paulo",
-   "fonte": "Guia da Semana",
    "promocao": null
   },
   {
@@ -8398,30 +7560,6 @@
    "link": "https://amigosdaarte.org.br/agenda-equipamento/verona-brasilandia-entre-romeus-e-julietas-nossos-amores-nao-cabem-em-seus-muros/"
   },
   {
-   "categoria": "infantil",
-   "tipo_data": "temporada",
-   "datas": null,
-   "cidade": "São Paulo",
-   "gratuito": false,
-   "promocao": null,
-   "preco_max": 40.0,
-   "titulo": "A Chave do Labirinto",
-   "subcategoria": "teatro infantil",
-   "descricao": "Um menino perdido num canavial busca o Minotauro para entender por que ele é visto como mau. Mitologia grega e memórias de infância no campo; 50 minutos.",
-   "inicio": "2026-11-01",
-   "fim": "2026-12-13",
-   "dias_horarios": "domingos 16h30",
-   "local": "Sesc Vila Mariana (Auditório)",
-   "endereco": "Rua Pelotas, 141",
-   "bairro": "Vila Mariana",
-   "regiao": "Zona Sul",
-   "preco_min": 12.0,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://abcdoabc.com.br/peca-infantil-recria-mito-do-minotauro",
-   "fonte": "ABC do ABC (Sesc SP)"
-  },
-  {
    "titulo": "Tomie Ohtake – O sol daqui",
    "categoria": "exposicao",
    "subcategoria": "pintura",
@@ -8525,22 +7663,6 @@
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-12",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-12-12",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "16:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "20:00"
-    },
-    {
      "data": "2026-12-17",
      "hora": "16:00"
     },
@@ -8595,47 +7717,6 @@
    "faixa_etaria": null,
    "bom_para_criancas": false,
    "link": "https://www.baressp.com.br/eventos/o-quebra-nozes-chega-a-43a-temporada-em-sao-paulo-com-ana-botafogo-no-elenco",
-   "fonte": "BaresSP",
-   "promocao": null
-  },
-  {
-   "titulo": "Tarsila, a Brasileira",
-   "categoria": "teatro",
-   "subcategoria": "musical",
-   "descricao": "Musical sobre a vida de Tarsila do Amaral no Theatro Municipal, com Claudia Raia, no encerramento da temporada 2026. Duração de 150 minutos com intervalo.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-12",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-12-12",
-     "hora": "20:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "15:00"
-    },
-    {
-     "data": "2026-12-13",
-     "hora": "20:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Theatro Municipal de São Paulo",
-   "endereco": "Praça Ramos de Azevedo, s/n",
-   "bairro": "República",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 30.0,
-   "preco_max": 420.0,
-   "gratuito": false,
-   "faixa_etaria": "10 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
    "fonte": "BaresSP",
    "promocao": null
   },
@@ -8880,30 +7961,6 @@
    "promocao": null
   },
   {
-   "titulo": "Tom Zé – 90 anos do Inquieto Jardineiro de Sons",
-   "categoria": "exposicao",
-   "subcategoria": "imersiva",
-   "descricao": "Exposição imersiva e interativa gratuita em homenagem aos 90 anos de Tom Zé, na CAIXA Cultural.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-10-06",
-   "fim": "2026-12-13",
-   "dias_horarios": "Consulte o site do local para horários de visita",
-   "local": "CAIXA Cultural São Paulo",
-   "endereco": "Praça da Sé, 111",
-   "bairro": "Sé",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://catracalivre.com.br/gira/caixa-cultural-sao-paulo-homenageia-os-90-anos-de-tom-ze-com-exposicao-imersiva-e-interativa/",
-   "fonte": "Catraca Livre",
-   "promocao": null
-  },
-  {
    "titulo": "Do Pranto o Oceano, e Nadamos no Amor (Zéh Palito)",
    "categoria": "exposicao",
    "subcategoria": "artes visuais",
@@ -9141,6 +8198,30 @@
    "local": "Casa Mário de Andrade",
    "link": "https://www.correiodamanha.com.br/cultura/2026/12/amp/340000-sao-paulo-reune-exposicoes-e-eventos-natalinos.html",
    "fonte": "Correio da Manhã"
+  },
+  {
+   "titulo": "Natal Mágico 2026 – A Fabulosa Casa do Natal Mágico",
+   "categoria": "infantil",
+   "subcategoria": "musical natalino / mansão temática",
+   "descricao": "Visita a uma mansão temática de Natal seguida de musical, em sessão de cerca de quatro horas, no Espaço GAP.",
+   "tipo_data": "temporada",
+   "datas": null,
+   "inicio": "2026-11-19",
+   "fim": "2026-12-20",
+   "dias_horarios": "quinta a domingo (sessões 13h30 e 18h/18h30 aos sábados; horários variam entre fontes, conferir)",
+   "local": "Espaço GAP",
+   "endereco": "Avenida Professor Fonseca Rodrigues, 255",
+   "bairro": "Alto de Pinheiros",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": 350.0,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": true,
+   "link": "https://www.guiadasemana.com.br/sao-paulo/teatro/evento/natal-magico-2026-musical-mansao-papai-noel-sao-paulo",
+   "fonte": "Guia da Semana",
+   "promocao": null
   }
  ]
 }

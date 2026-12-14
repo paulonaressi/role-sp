@@ -175,14 +175,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-05",
-    "hora": "11:00"
-   },
-   {
-    "data": "2026-12-12",
-    "hora": "11:00"
-   },
-   {
     "data": "2026-12-19",
     "hora": "11:00"
    }
@@ -202,30 +194,6 @@
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/cantinho-do-bebe/",
   "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "João, Joãozinho, Joãozito",
-  "categoria": "infantil",
-  "subcategoria": "teatro musical com bonecos",
-  "descricao": "Musical com 19 bonecos feitos à mão e músicas caipiras sobre a infância de Guimarães Rosa, menino curioso do sertão. Entrada gratuita.",
-  "tipo_data": "temporada",
-  "datas": null,
-  "inicio": "2026-08-29",
-  "fim": "2026-12-13",
-  "dias_horarios": "qui e sex 11h; sáb e dom 15h",
-  "local": "Teatro do SESI-SP",
-  "endereco": "Avenida Paulista, 1313",
-  "bairro": "Bela Vista",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": null,
-  "bom_para_criancas": true,
-  "link": "https://catracalivre.com.br/agenda/musical-joao-joaozinho-joaozito-teatro-do-sesi-sp/",
-  "fonte": "Catraca Livre",
   "promocao": null
  },
  {
@@ -323,78 +291,6 @@
   "local": "Sesc 14 Bis",
   "endereco": null,
   "bairro": "Bela Vista",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Mãos que Brincam",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Espaço de brincadeiras manuais para crianças pequenas nos fins de semana, com entrada gratuita.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-05",
-  "fim": "2026-12-13",
-  "dias_horarios": "sáb e dom 13h30-17h30",
-  "local": "Sesc 24 de Maio",
-  "endereco": null,
-  "bairro": "Centro",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Tamanduateí: Perto Daqui Tem um Rio",
-  "categoria": "infantil",
-  "subcategoria": "exposição interativa",
-  "descricao": "Vivência para crianças pequenas inspirada no rio Tamanduateí, em dois períodos nos fins de semana. Gratuita.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-05",
-  "fim": "2026-12-13",
-  "dias_horarios": "sáb e dom 10h-13h e 15h-18h",
-  "local": "Sesc Belenzinho",
-  "endereco": null,
-  "bairro": "Belenzinho",
-  "cidade": "São Paulo",
-  "regiao": "Zona Leste",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Inventatório",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Espaço de invenção e brincadeira para crianças até 6 anos, nos fins de semana e em dias extras de dezembro. Gratuito.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-05",
-  "fim": "2026-12-13",
-  "dias_horarios": "sáb e dom 15h-17h; também 5, 6 e 12/12 10h-12h",
-  "local": "Sesc Consolação",
-  "endereco": null,
-  "bairro": "Consolação",
   "cidade": "São Paulo",
   "regiao": "Centro",
   "preco_min": 0,
@@ -510,10 +406,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-12",
-    "hora": "10:30"
-   },
-   {
     "data": "2026-12-26",
     "hora": "10:30"
    }
@@ -608,47 +500,6 @@
   "promocao": null
  },
  {
-  "titulo": "Brincar em Todo Lugar",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Vivência de brincadeiras para crianças pequenas, com duas sessões em cada dia. Gratuita.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-09",
-    "hora": "10:30"
-   },
-   {
-    "data": "2026-12-09",
-    "hora": "14:30"
-   },
-   {
-    "data": "2026-12-10",
-    "hora": "10:30"
-   },
-   {
-    "data": "2026-12-10",
-    "hora": "14:30"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Vila Mariana",
-  "endereco": null,
-  "bairro": "Vila Mariana",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
   "titulo": "Morro da Batucada",
   "categoria": "infantil",
   "subcategoria": "musical infantil",
@@ -680,10 +531,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-08",
-    "hora": "14:30"
-   },
-   {
     "data": "2026-12-15",
     "hora": "14:30"
    }
@@ -702,35 +549,6 @@
   "faixa_etaria": "até 3 anos",
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/brinca-bebe-o-video-clip-da-musica-que-seu-bebe-faz/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Bolheiros e Bolhas",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Brincadeira com bolhas de sabão para crianças pequenas, aos domingos à tarde.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-13",
-    "hora": "14:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Campo Limpo",
-  "endereco": null,
-  "bairro": "Campo Limpo",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/bolheiros-e-bolhas/",
   "fonte": "São Paulo para Crianças (guia dos Sescs)",
   "promocao": null
  },
@@ -764,57 +582,12 @@
   "promocao": null
  },
  {
-  "titulo": "Corpo-Sentir",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Vivência corporal e sensorial para crianças pequenas, de quarta a sexta.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-09",
-    "hora": "11:00"
-   },
-   {
-    "data": "2026-12-10",
-    "hora": "11:00"
-   },
-   {
-    "data": "2026-12-11",
-    "hora": "11:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Pinheiros",
-  "endereco": null,
-  "bairro": "Pinheiros",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/corpo-sentir-6/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
   "titulo": "Quintal de Vó",
   "categoria": "infantil",
   "subcategoria": "teatro",
   "descricao": "Espetáculo gratuito no Sesc Pompeia, com sessões nos fins de semana.",
   "tipo_data": "unica",
   "datas": [
-   {
-    "data": "2026-12-12",
-    "hora": "16:30"
-   },
-   {
-    "data": "2026-12-13",
-    "hora": "16:30"
-   },
    {
     "data": "2026-12-20",
     "hora": "16:30"
@@ -834,39 +607,6 @@
   "faixa_etaria": "Livre",
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/quintal-de-vo/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "A Máquina do Mundo: Abeni e o Mistério que Veio do Espaço",
-  "categoria": "infantil",
-  "subcategoria": "teatro",
-  "descricao": "Espetáculo infantil gratuito; retirada de ingresso na Central a partir do meio-dia.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-12",
-    "hora": "16:00"
-   },
-   {
-    "data": "2026-12-13",
-    "hora": "16:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Casa Verde",
-  "endereco": null,
-  "bairro": "Casa Verde",
-  "cidade": "São Paulo",
-  "regiao": "Zona Norte",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/a-maquina-do-mundo-abeni-e-o-misterio-que-veio-do-espaco-6/",
   "fonte": "São Paulo para Crianças (guia dos Sescs)",
   "promocao": null
  },
@@ -944,14 +684,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-12",
-    "hora": "11:00"
-   },
-   {
-    "data": "2026-12-13",
-    "hora": "11:00"
-   },
-   {
     "data": "2026-12-19",
     "hora": "11:00"
    },
@@ -993,10 +725,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-13",
-    "hora": "13:30"
-   },
-   {
     "data": "2026-12-20",
     "hora": "13:30"
    },
@@ -1029,18 +757,6 @@
   "descricao": "Espaço de brincar com mediação para crianças pequenas, com senha 30 min antes.",
   "tipo_data": "unica",
   "datas": [
-   {
-    "data": "2026-12-08",
-    "hora": "14:00"
-   },
-   {
-    "data": "2026-12-12",
-    "hora": "12:00"
-   },
-   {
-    "data": "2026-12-13",
-    "hora": "12:00"
-   },
    {
     "data": "2026-12-15",
     "hora": "14:00"
@@ -1082,10 +798,6 @@
   "descricao": "Experiências de arte para crianças pequenas, aos sábados de manhã e início da tarde.",
   "tipo_data": "unica",
   "datas": [
-   {
-    "data": "2026-12-12",
-    "hora": "11:00"
-   },
    {
     "data": "2026-12-19",
     "hora": "11:00"
@@ -1171,35 +883,6 @@
   "promocao": null
  },
  {
-  "titulo": "Cafú e Café",
-  "categoria": "infantil",
-  "subcategoria": "espetáculo infantil",
-  "descricao": "Atração infantil gratuita no Sesc Interlagos, classificação livre.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-12",
-    "hora": "14:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Interlagos",
-  "endereco": null,
-  "bairro": "Interlagos",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/unidades/interlagos/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
   "titulo": "O Reizinho Mandão (narração de Ruth Rocha)",
   "categoria": "infantil",
   "subcategoria": "contação de histórias",
@@ -1236,10 +919,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-12",
-    "hora": "16:00"
-   },
-   {
     "data": "2026-12-26",
     "hora": "16:00"
    }
@@ -1258,64 +937,6 @@
   "faixa_etaria": "Livre",
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/narracoes-de-historias-de-ruth-rocha-a-cinderela-das-bonecas/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "Encontro",
-  "categoria": "infantil",
-  "subcategoria": "espetáculo infantil",
-  "descricao": "Atração gratuita para toda a família no Sesc Bom Retiro, classificação livre.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-13",
-    "hora": "16:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Bom Retiro",
-  "endereco": null,
-  "bairro": "Bom Retiro",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/encontro-2/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "A Tartaruga que Queria Voar",
-  "categoria": "infantil",
-  "subcategoria": "contação de histórias",
-  "descricao": "História infantil gratuita no Sesc Santo Amaro, classificação livre.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-12",
-    "hora": "14:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Santo Amaro",
-  "endereco": null,
-  "bairro": "Santo Amaro",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/unidades/santo-amaro/",
   "fonte": "Sesc SP",
   "promocao": null
  },
@@ -1384,10 +1005,6 @@
   "descricao": "Atividade gratuita do Queremos Férias no Sesc Santo André, para todas as idades.",
   "tipo_data": "unica",
   "datas": [
-   {
-    "data": "2026-12-12",
-    "hora": "13:30"
-   },
    {
     "data": "2026-12-19",
     "hora": "13:30"
@@ -1479,54 +1096,6 @@
   "faixa_etaria": "Livre",
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/jogos-do-mundo-28/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "Ateliê do Cuidado: Reparos de Brinquedos de Pano",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Oficina gratuita de reparo de brinquedos de pano no Sesc 14 Bis, para todas as idades.",
-  "tipo_data": "temporada",
-  "datas": null,
-  "inicio": "2026-12-12",
-  "fim": "2026-12-13",
-  "dias_horarios": "sábado e domingo, 13h30 às 15h",
-  "local": "Sesc 14 Bis",
-  "endereco": null,
-  "bairro": "Bela Vista",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/atelie-do-cuidado-reparos-de-brinquedos-de-pano/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "Corpo Brincante: Brincadeiras e Cantigas",
-  "categoria": "infantil",
-  "subcategoria": "vivência",
-  "descricao": "Brincadeiras e cantigas gratuitas no Sesc 14 Bis, para todas as idades.",
-  "tipo_data": "temporada",
-  "datas": null,
-  "inicio": "2026-12-12",
-  "fim": "2026-12-13",
-  "dias_horarios": "sábado e domingo, 16h às 18h",
-  "local": "Sesc 14 Bis",
-  "endereco": null,
-  "bairro": "Bela Vista",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/corpo-brincante-brincadeiras-e-cantigas/",
   "fonte": "Sesc SP",
   "promocao": null
  },

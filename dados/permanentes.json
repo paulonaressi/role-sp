@@ -198,10 +198,10 @@
     "gratis_crianca": {
       "regra": "até 1 ano e 11 meses não pagam (retirar na bilheteria com documento)",
       "idade_max_meses": 23,
-      "verificado_em": "2026-11-23"
+      "verificado_em": "2026-12-14"
     },
     "promocao": null,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
   },
   {
     "titulo": "Cia dos Bichos (fazendinha)",
@@ -212,26 +212,26 @@
     "datas": [],
     "inicio": null,
     "fim": null,
-    "dias_horarios": "Sáb, dom e feriados 10h-17h; só dinheiro e débito",
+    "dias_horarios": "Sáb, dom e feriados 10h-17h; só dinheiro e débito; fecha no Natal e Réveillon e na 1ª quinzena de janeiro",
     "local": "Cia dos Bichos",
     "endereco": "Estrada do Capuava, 2990",
     "bairro": null,
     "cidade": "Cotia",
     "regiao": "Grande SP",
-    "preco_min": 110.0,
-    "preco_max": 110.0,
+    "preco_min": null,
+    "preco_max": null,
     "gratuito": false,
     "faixa_etaria": "1 a 8 anos",
     "bom_para_criancas": true,
     "link": "https://www.ciadosbichos.com.br/funcionamento/",
     "fonte": "Site oficial Cia dos Bichos",
     "gratis_crianca": {
-      "regra": "menores de 2 anos completos não pagam",
-      "idade_max_meses": 23,
-      "verificado_em": "2026-11-23"
+      "regra": "regra não publicada em texto no site; confirme pelo WhatsApp (11) 93427-1398",
+      "idade_max_meses": null,
+      "verificado_em": "2026-12-14"
     },
     "promocao": null,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
   },
   {
     "titulo": "Mini Fazenda Pet Zoo (fazendinha)",
@@ -287,10 +287,10 @@
     "gratis_crianca": {
       "regra": "até 1 ano e 11 meses não pagam",
       "idade_max_meses": 23,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-14"
     },
     "promocao": null,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
   },
   {
     "titulo": "Fazendinha Velho Jou (Mairiporã)",
@@ -742,7 +742,7 @@
     "datas": null,
     "inicio": null,
     "fim": null,
-    "dias_horarios": "ter 10h-20h (grátis); qua, qui, sáb e dom 10h-18h; sex 10h-21h (grátis 18h-21h); fechado seg",
+    "dias_horarios": "ter 10h-20h (grátis); qua a dom 10h-18h; sex 10h-21h (grátis 18h-21h); fechado seg, 24, 25 e 31/12 e 1/1; agendamento online obrigatório",
     "local": "MASP",
     "endereco": "Avenida Paulista, 1578",
     "bairro": "Bela Vista",
@@ -758,10 +758,10 @@
     "gratis_crianca": {
       "regra": "crianças com 10 anos ou menos não pagam (cortesia na bilheteria)",
       "idade_max_meses": 131,
-      "verificado_em": "2026-11-23"
+      "verificado_em": "2026-12-14"
     },
     "promocao": null,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
   },
   {
     "titulo": "Parque Ibirapuera",
@@ -820,7 +820,7 @@
     "datas": [],
     "inicio": null,
     "fim": null,
-    "dias_horarios": "ter 10h-20h (grátis), qua, qui, sáb e dom 10h-18h, sex 10h-21h (grátis após 18h); fechado seg",
+    "dias_horarios": "ter 10h-20h (grátis); qua a dom 10h-18h; sex 10h-21h (grátis 18h-21h); fechado seg, 24, 25 e 31/12 e 1/1",
     "local": "MASP",
     "endereco": "Av. Paulista, 1578",
     "bairro": "Bela Vista",
@@ -836,7 +836,7 @@
     "gratis_crianca": {
       "regra": "crianças com 10 anos ou menos não pagam (cortesia na bilheteria)",
       "idade_max_meses": 131,
-      "verificado_em": "2026-11-04"
+      "verificado_em": "2026-12-14"
     },
     "promocao": null
   },
@@ -902,26 +902,26 @@
     "datas": [],
     "inicio": null,
     "fim": null,
-    "dias_horarios": "ter a dom 10h-17h (última entrada 16h); grátis às quartas e no 1º domingo do mês",
+    "dias_horarios": "ter a dom 10h-17h (última entrada 16h); grátis às quartas e no 1º domingo do mês (ingresso grátis retirado na bilheteria); fechado 24, 25 e 31/12 e 1/1",
     "local": "Museu do Ipiranga (Museu Paulista da USP)",
     "endereco": "Parque da Independência",
     "bairro": "Ipiranga",
     "cidade": "São Paulo",
     "regiao": "Zona Sul",
-    "preco_min": 15.0,
-    "preco_max": 30.0,
+    "preco_min": null,
+    "preco_max": null,
     "gratuito": false,
     "faixa_etaria": null,
     "bom_para_criancas": false,
     "link": "https://museudoipiranga.org.br/visite/",
     "fonte": "Museu do Ipiranga",
     "gratis_crianca": {
-      "regra": "menores de 6 anos não pagam",
-      "idade_max_meses": 71,
-      "verificado_em": "2026-11-23"
+      "regra": "crianças até 6 anos não pagam",
+      "idade_max_meses": 83,
+      "verificado_em": "2026-12-14"
     },
     "promocao": null,
-    "verificado_em": "2026-11-23"
+    "verificado_em": "2026-12-14"
   },
   {
     "titulo": "Museu do Futebol: exposição principal",
@@ -948,7 +948,7 @@
     "gratis_crianca": {
       "regra": "crianças até 7 anos não pagam",
       "idade_max_meses": 83,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-14"
     },
     "promocao": null
   },
@@ -1020,19 +1020,19 @@
     "bairro": "Mooca",
     "cidade": "São Paulo",
     "regiao": "Zona Leste",
-    "preco_min": 8.0,
-    "preco_max": 16.0,
+    "preco_min": 8,
+    "preco_max": 16,
     "gratuito": false,
     "faixa_etaria": "Livre",
     "bom_para_criancas": true,
     "link": "https://museudaimigracao.org.br/visite-o-museu",
     "fonte": "Museu da Imigração",
     "promocao": null,
-    "verificado_em": "2026-11-09",
+    "verificado_em": "2026-12-14",
     "gratis_crianca": {
       "regra": "crianças até 7 anos não pagam (RG ou certidão)",
       "idade_max_meses": 83,
-      "verificado_em": "2026-11-09"
+      "verificado_em": "2026-12-14"
     }
   },
   {
