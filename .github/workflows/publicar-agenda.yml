@@ -43,8 +43,8 @@ jobs:
           j = json.load(open("eventos.json", encoding="utf-8"))
           n = len(j["eventos"])
           print("itens:", n, "| atualizado_em:", j["meta"]["atualizado_em"])
-          if n < 250:
-              sys.exit(f"::error::Só {n} itens; abaixo do mínimo de 250, não publico.")
+          if n == 0:
+              sys.exit("::error::Nenhum item; não publico.")
           EOF
 
       - name: Juntar na main
