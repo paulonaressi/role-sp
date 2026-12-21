@@ -1,1265 +1,474 @@
 [
- {
-  "titulo": "Noite de Festa - Orquestra Sinfônica Municipal",
-  "categoria": "show",
-  "subcategoria": "música clássica",
-  "descricao": "Orquestra Sinfônica Municipal, Coro Lírico e Coral Paulistano num programa festivo de fim de ano.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": "20:00"
-   },
-   {
-    "data": "2026-12-19",
-    "hora": "17:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Theatro Municipal de São Paulo",
-  "endereco": "Praça Ramos de Azevedo, s/n",
-  "bairro": "República",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 13,
-  "preco_max": 100,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-  "fonte": "BaresSP",
-  "promocao": null
- },
- {
-  "titulo": "Corpo Sonoro - Orquestra Experimental de Repertório",
-  "categoria": "show",
-  "subcategoria": "música clássica",
-  "descricao": "Concerto matinal da Orquestra Experimental de Repertório na Sala de Espetáculos do Theatro Municipal.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": "11:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Theatro Municipal de São Paulo",
-  "endereco": "Praça Ramos de Azevedo, s/n",
-  "bairro": "República",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 13,
-  "preco_max": 50,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://www.baressp.com.br/eventos/theatro-municipal-de-sao-paulo-encerra-temporada-de-2026-com-concertos-natalinos",
-  "fonte": "BaresSP",
-  "promocao": null
- },
- {
-  "categoria": "show",
-  "tipo_data": "unica",
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "cidade": "São Paulo",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "fonte": "Songkick",
-  "titulo": "Jota Quest",
-  "subcategoria": "pop rock",
-  "descricao": "Show da banda mineira Jota Quest no Suhai Music Hall, com portões abertos às 21h. Ingressos pela Ticketmaster.",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "local": "Suhai Music Hall",
-  "endereco": "Av. das Nações Unidas, 22540",
-  "bairro": "Jurubatuba",
-  "regiao": "Zona Sul",
-  "link": "https://www.songkick.com/pt/concerts/43538287-jota-quest-at-suhai-music-hall"
- },
- {
-  "titulo": "Carol Biazin - Odeio Muito a Despedida",
-  "categoria": "show",
-  "subcategoria": "pop",
-  "descricao": "Carol Biazin leva ao Espaço Unimed a turnê Odeio Muito a Despedida, com seus sucessos do pop em um show único na capital.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Espaço Unimed",
-  "endereco": "Rua Tagipuru, 795",
-  "bairro": "Barra Funda",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://visitesaopaulo.com/evento/carol-biazin-odeio-muito-a-despedida-2026/",
-  "fonte": "Visite São Paulo",
-  "promocao": null
- },
- {
-  "titulo": "MC Livinho - Fazer Falta Tour",
-  "categoria": "show",
-  "subcategoria": "funk",
-  "descricao": "Último show da carreira de MC Livinho antes de uma pausa, com a turnê Fazer Falta; portões às 19h e show às 21h.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-23",
-    "hora": "21:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Espaço Unimed",
-  "endereco": "Rua Tagipuru, 795",
-  "bairro": "Barra Funda",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": "16 anos",
-  "bom_para_criancas": false,
-  "link": "https://visitesaopaulo.com/evento/livinho-fazer-falta-tour-2026/",
-  "fonte": "Visite São Paulo",
-  "promocao": null
- },
- {
-  "titulo": "Dead Fish - Especial de Natal",
-  "categoria": "show",
-  "subcategoria": "rock/punk",
-  "descricao": "Show natalino da banda capixaba de hardcore e punk rock no Hangar 110, no Bom Retiro.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Hangar 110",
-  "endereco": "Rua Rodolfo Miranda, 110",
-  "bairro": "Bom Retiro",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://visitesaopaulo.com/evento/dead-fish-especial-de-natal-2026/",
-  "fonte": "Visite São Paulo",
-  "promocao": null
- },
- {
-  "titulo": "Lionel Richie",
-  "categoria": "show",
-  "subcategoria": "pop/soul",
-  "descricao": "Show do ícone do pop e soul com repertório de hits, em estádio na Água Branca; venda pela Eventim.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Nubank Parque",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": 147.5,
-  "preco_max": 9895,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://www.riotimesonline.com/lionel-richie-sao-paulo-2026-nubank-parque-december-19/",
-  "fonte": "Rio Times / Eventim",
-  "promocao": null
- },
- {
-  "titulo": "Anyma - ÆDEN",
-  "categoria": "show",
-  "subcategoria": "música eletrônica",
-  "descricao": "Única apresentação no Brasil do projeto de música eletrônica Anyma, no Nubank Parque.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-23",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Nubank Parque",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://www.riotimesonline.com/nubank-parque-anyma-sao-paulo-2026/",
-  "fonte": "Rio Times",
-  "promocao": null
- },
- {
-  "titulo": "A Espetacular Charanga do França",
-  "categoria": "show",
-  "subcategoria": "MPB/samba-rock",
-  "descricao": "Banda de metais e percussão leva ritmos brasileiros dançantes ao palco do Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-17",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/a-espetacular-charanga-do-franca-sao-paulo-2026-12-17",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Gabi Anias - Eric Clapton Tribute",
-  "categoria": "show",
-  "subcategoria": "tributo/blues",
-  "descricao": "Tributo ao guitarrista Eric Clapton com repertório de blues e rock clássico.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-17",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/gabi-anias-eric-clapton-tribute-sao-paulo-2026-12-17",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Luna Di canta Édith Piaf",
-  "categoria": "show",
-  "subcategoria": "chanson",
-  "descricao": "Noite dedicada ao repertório de Édith Piaf, em show intimista no Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/luna-di-canta-edith-piaf-sao-paulo-2026-12-18",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Manifesto Tropical - Pedro Baby e Lucio Mauro Filho",
-  "categoria": "show",
-  "subcategoria": "MPB",
-  "descricao": "Show de Pedro Baby e Lucio Mauro Filho com repertório da música brasileira.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/manifesto-tropical-pedro-baby-e-lucio-mauro-filho-sao-paulo-2026-12-18",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Mar Aberto - Nostalgia 30+",
-  "categoria": "show",
-  "subcategoria": "pop/nostalgia",
-  "descricao": "Show com sucessos que marcaram quem hoje tem mais de 30 anos.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/mar-aberto-nostalgia-30-sao-paulo-2026-12-18",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Mark Lambert - Tributo a Sting & The Police",
-  "categoria": "show",
-  "subcategoria": "tributo/pop rock",
-  "descricao": "Mark Lambert interpreta clássicos de Sting e The Police.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/mark-lambert-tributo-a-sting-e-the-police-sao-paulo-2026-12-19",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Paulinho Moska - Os violões fênix do Museu Nacional",
-  "categoria": "show",
-  "subcategoria": "MPB",
-  "descricao": "Paulinho Moska apresenta show com violões ligados ao acervo do Museu Nacional.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/paulinho-moska-os-violoes-fenix-do-museu-nacional-sao-paulo-2026-12-19",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Tonanni canta Michael Bublé - Especial de Natal",
-  "categoria": "show",
-  "subcategoria": "jazz/pop",
-  "descricao": "Repertório de Michael Bublé em edição especial de Natal.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/tonanni-canta-michael-buble-especial-de-natal-sao-paulo-2026-12-19",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Miles Davis 100 anos - Do Bebop à Bossa Nova",
-  "categoria": "show",
-  "subcategoria": "jazz",
-  "descricao": "Homenagem ao centenário de Miles Davis, passando do bebop à bossa nova.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/miles-davis-100-anos-do-bebop-a-bossa-nova-sao-paulo-2026-12-20",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "The Christmas Jazz Big Band",
-  "categoria": "show",
-  "subcategoria": "jazz/natal",
-  "descricao": "Big band de jazz com repertório natalino no Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-23",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/the-christmas-jazz-big-band-sao-paulo-2026-12-23",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Réveillon 2027 - Blue Note São Paulo",
-  "categoria": "show",
-  "subcategoria": "réveillon",
-  "descricao": "Festa de virada de ano com música ao vivo no Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-31",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/reveillon-2027-blue-note-sao-paulo-sao-paulo-2026-12-31",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Dominic Miller",
-  "categoria": "show",
-  "subcategoria": "jazz/violão",
-  "descricao": "Show do violonista Dominic Miller no Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-05",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/dominic-miller-sao-paulo-2027-01-05",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Antonio Lobato & Banda - George Michael Tribute",
-  "categoria": "show",
-  "subcategoria": "tributo/pop",
-  "descricao": "Tributo ao cantor George Michael com banda ao vivo.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-07",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/antonio-lobato-e-banda-george-michael-tribute-sao-paulo-2027-01-07",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Jay Vaquer - Voz e Piano",
-  "categoria": "show",
-  "subcategoria": "MPB",
-  "descricao": "Jay Vaquer em formato intimista, só voz e piano.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-07",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/jay-vaquer-voz-e-piano-sao-paulo-2027-01-07",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Diamond Dogs - David Bowie 80 anos",
-  "categoria": "show",
-  "subcategoria": "tributo/rock",
-  "descricao": "Tributo aos 80 anos de David Bowie com banda ao vivo.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-08",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/diamond-dogs-david-bowie-80-anos-sao-paulo-2027-01-08",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Elvis Is Alive",
-  "categoria": "show",
-  "subcategoria": "tributo/rock'n'roll",
-  "descricao": "Show em homenagem a Elvis Presley.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-08",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/elvis-is-alive-sao-paulo-2027-01-08",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Banda Mantiqueira - Jazz Brasileiro",
-  "categoria": "show",
-  "subcategoria": "jazz",
-  "descricao": "Big band paulista toca jazz brasileiro no Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-09",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/banda-mantiqueira-jazz-brasileiro-sao-paulo-2027-01-09",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Celestino canta TimDjavan",
-  "categoria": "show",
-  "subcategoria": "MPB",
-  "descricao": "Celestino interpreta canções de Tim Maia e Djavan.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-10",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/celestino-canta-timdjavan-sao-paulo-2027-01-10",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Desorden Público e OBMJ - Mucho! Ciudad Sonora",
-  "categoria": "show",
-  "subcategoria": "ska/latino",
-  "descricao": "Noite com a banda venezuelana Desorden Público e OBMJ no Cine Joia.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-16",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Cine Joia",
-  "endereco": null,
-  "bairro": "Liberdade",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/desorden-publico-e-obmj-mucho-ciudad-sonora-sao-paulo-2026-12-16",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Marcos Valle e convidados",
-  "categoria": "show",
-  "subcategoria": "MPB/bossa nova",
-  "descricao": "Marcos Valle recebe convidados no Cine Joia.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Cine Joia",
-  "endereco": null,
-  "bairro": "Liberdade",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/marcos-valle-e-convidados-sao-paulo-2026-12-18",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Supercombo",
-  "categoria": "show",
-  "subcategoria": "rock",
-  "descricao": "Show da banda Supercombo no Cine Joia.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Cine Joia",
-  "endereco": null,
-  "bairro": "Liberdade",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/agenda/supercombo",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Irma",
-  "categoria": "show",
-  "subcategoria": "pop",
-  "descricao": "Show da cantora Irma no Cine Joia.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-08",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Cine Joia",
-  "endereco": null,
-  "bairro": "Liberdade",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/irma-sao-paulo-2027-01-08",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Chico Chico - encerramento de Deixa Arder, Let It Burn",
-  "categoria": "show",
-  "subcategoria": "pop/MPB",
-  "descricao": "Chico Chico encerra a turnê Deixa Arder no Audio.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Audio",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/chico-chico-encerramento-de-deixa-arder-let-it-burn-sao-paulo-2026-12-19",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Pagode do Pericão - Especial de Verão",
-  "categoria": "show",
-  "subcategoria": "pagode",
-  "descricao": "Roda de pagode em edição especial de verão no Audio.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2027-01-07",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Audio",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/pagode-do-pericao-especial-de-verao-sao-paulo-2027-01-07",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Réveillon Agrada Gregos",
-  "categoria": "show",
-  "subcategoria": "réveillon",
-  "descricao": "Festa de virada de ano no Audio.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-31",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Audio",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/reveillon-agrada-gregos-sao-paulo-2026-12-31",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Victor & Leo",
-  "categoria": "show",
-  "subcategoria": "sertanejo",
-  "descricao": "Dupla Victor & Leo no Suhai Music Hall.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Suhai Music Hall",
-  "endereco": "Av. das Nações Unidas, 22540",
-  "bairro": "Jurubatuba",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/victor-e-leo-sao-paulo-2026-12-20",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Slayer - 40 anos de Reign in Blood",
-  "categoria": "show",
-  "subcategoria": "metal",
-  "descricao": "Slayer celebra os 40 anos do álbum Reign in Blood no Nubank Parque.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-17",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Nubank Parque",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/slayer-40-anos-de-reign-in-blood-sao-paulo-2026-12-17",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Gato Galáctico - Natal na Vila Láctea",
-  "categoria": "infantil",
-  "subcategoria": "infantil/musical",
-  "descricao": "Espetáculo musical infantil de Natal do Gato Galáctico no Tokio Marine Hall.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Tokio Marine Hall",
-  "endereco": "Rua Bragança Paulista, 1281",
-  "bairro": "Chácara Santo Antônio",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": true,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/gato-galactico-natal-na-vila-lactea-sao-paulo-2026-12-20",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Roberto Carlos",
-  "categoria": "show",
-  "subcategoria": "MPB/romântico",
-  "descricao": "Roberto Carlos em show no Ginásio do Corinthians.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": "21:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Ginásio do Corinthians",
-  "endereco": null,
-  "bairro": "Tatuapé",
-  "cidade": "São Paulo",
-  "regiao": "Zona Leste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/agenda/roberto-carlos",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Luan Santana - Registro Histórico",
-  "categoria": "show",
-  "subcategoria": "sertanejo",
-  "descricao": "Luan Santana grava show ao ar livre no Pacaembu.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "22:00"
-   },
-   {
-    "data": "2026-12-20",
-    "hora": "22:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Mercado Livre Arena Pacaembu",
-  "endereco": null,
-  "bairro": "Pacaembu",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/luan-santana-praca-publica-de-sao-paulo-2026-19-12-17",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Paulo Ricardo - Reinventar",
-  "categoria": "show",
-  "subcategoria": "pop rock",
-  "descricao": "Paulo Ricardo apresenta o show Reinventar no Teatro Bradesco.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "21:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Teatro Bradesco",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/agenda/paulo-ricardo",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Rodrigo Teaser - Tributo ao Rei do Pop",
-  "categoria": "show",
-  "subcategoria": "tributo",
-  "descricao": "Espetáculo em homenagem a Michael Jackson no Teatro Bradesco.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-21",
-    "hora": null
-   },
-   {
-    "data": "2026-12-22",
-    "hora": null
-   },
-   {
-    "data": "2026-12-23",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Teatro Bradesco",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/rodrigo-teaser-tributo-ao-rei-do-pop-sao-paulo-2026-12-21",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "João Carlos Martins - Concerto de Natal",
-  "categoria": "show",
-  "subcategoria": "clássico",
-  "descricao": "Concerto natalino do maestro e pianista João Carlos Martins no Teatro Santander.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-15",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Teatro Santander",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/joao-carlos-martins-concerto-de-natal-sao-paulo-2026-12-15",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Paralamas e Frejat",
-  "categoria": "show",
-  "subcategoria": "rock",
-  "descricao": "Os Paralamas do Sucesso e Frejat dividem o palco no Juventus Live Hall.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Juventus Live Hall",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": "Zona Leste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/agenda/paralamas-do-sucesso",
-  "fonte": "Livehoje"
- },
- {
-  "titulo": "Corpo Sonoro - Ensaio Aberto",
-  "categoria": "show",
-  "subcategoria": "música clássica",
-  "descricao": "Ensaio aberto e gratuito da Orquestra Experimental de Repertório, na Praça das Artes.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": "17:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Praça das Artes - Sala das Orquestras",
-  "endereco": "Av. São João, 281",
-  "bairro": "Centro",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://catracalivre.com.br/gira/theatro-municipal-encerra-o-ano-com-concertos-natalinos-beethoven-e-ensaios-abertos-gratuitos/",
-  "fonte": "Catraca Livre"
- }
+  {
+    "titulo": "MC Livinho - Fazer Falta Tour",
+    "categoria": "show",
+    "subcategoria": "funk",
+    "descricao": "Último show da carreira de MC Livinho antes de uma pausa, com a turnê Fazer Falta; portões às 19h e show às 21h.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-23",
+        "hora": "21:00"
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Espaço Unimed",
+    "endereco": "Rua Tagipuru, 795",
+    "bairro": "Barra Funda",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": "16 anos",
+    "bom_para_criancas": false,
+    "link": "https://visitesaopaulo.com/evento/livinho-fazer-falta-tour-2026/",
+    "fonte": "Visite São Paulo",
+    "promocao": null
+  },
+  {
+    "titulo": "Anyma - ÆDEN",
+    "categoria": "show",
+    "subcategoria": "música eletrônica",
+    "descricao": "Única apresentação no Brasil do projeto de música eletrônica Anyma, no Nubank Parque.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-23",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Nubank Parque",
+    "endereco": null,
+    "bairro": "Água Branca",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "link": "https://www.riotimesonline.com/nubank-parque-anyma-sao-paulo-2026/",
+    "fonte": "Rio Times",
+    "promocao": null
+  },
+  {
+    "titulo": "The Christmas Jazz Big Band",
+    "categoria": "show",
+    "subcategoria": "jazz/natal",
+    "descricao": "Big band de jazz com repertório natalino no Blue Note.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-23",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/the-christmas-jazz-big-band-sao-paulo-2026-12-23",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Réveillon 2027 - Blue Note São Paulo",
+    "categoria": "show",
+    "subcategoria": "réveillon",
+    "descricao": "Festa de virada de ano com música ao vivo no Blue Note.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-31",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/reveillon-2027-blue-note-sao-paulo-sao-paulo-2026-12-31",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Dominic Miller",
+    "categoria": "show",
+    "subcategoria": "jazz/violão",
+    "descricao": "Show do violonista Dominic Miller no Blue Note.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-05",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/dominic-miller-sao-paulo-2027-01-05",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Antonio Lobato & Banda - George Michael Tribute",
+    "categoria": "show",
+    "subcategoria": "tributo/pop",
+    "descricao": "Tributo ao cantor George Michael com banda ao vivo.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-07",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/antonio-lobato-e-banda-george-michael-tribute-sao-paulo-2027-01-07",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Jay Vaquer - Voz e Piano",
+    "categoria": "show",
+    "subcategoria": "MPB",
+    "descricao": "Jay Vaquer em formato intimista, só voz e piano.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-07",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/jay-vaquer-voz-e-piano-sao-paulo-2027-01-07",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Diamond Dogs - David Bowie 80 anos",
+    "categoria": "show",
+    "subcategoria": "tributo/rock",
+    "descricao": "Tributo aos 80 anos de David Bowie com banda ao vivo.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-08",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/diamond-dogs-david-bowie-80-anos-sao-paulo-2027-01-08",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Elvis Is Alive",
+    "categoria": "show",
+    "subcategoria": "tributo/rock'n'roll",
+    "descricao": "Show em homenagem a Elvis Presley.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-08",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/elvis-is-alive-sao-paulo-2027-01-08",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Banda Mantiqueira - Jazz Brasileiro",
+    "categoria": "show",
+    "subcategoria": "jazz",
+    "descricao": "Big band paulista toca jazz brasileiro no Blue Note.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-09",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/banda-mantiqueira-jazz-brasileiro-sao-paulo-2027-01-09",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Celestino canta TimDjavan",
+    "categoria": "show",
+    "subcategoria": "MPB",
+    "descricao": "Celestino interpreta canções de Tim Maia e Djavan.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-10",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/celestino-canta-timdjavan-sao-paulo-2027-01-10",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Irma",
+    "categoria": "show",
+    "subcategoria": "pop",
+    "descricao": "Show da cantora Irma no Cine Joia.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-08",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Cine Joia",
+    "endereco": null,
+    "bairro": "Liberdade",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/irma-sao-paulo-2027-01-08",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Pagode do Pericão - Especial de Verão",
+    "categoria": "show",
+    "subcategoria": "pagode",
+    "descricao": "Roda de pagode em edição especial de verão no Audio.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-07",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Audio",
+    "endereco": null,
+    "bairro": "Água Branca",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/pagode-do-pericao-especial-de-verao-sao-paulo-2027-01-07",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Réveillon Agrada Gregos",
+    "categoria": "show",
+    "subcategoria": "réveillon",
+    "descricao": "Festa de virada de ano no Audio.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-31",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Audio",
+    "endereco": null,
+    "bairro": "Água Branca",
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/reveillon-agrada-gregos-sao-paulo-2026-12-31",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Rodrigo Teaser - Tributo ao Rei do Pop",
+    "categoria": "show",
+    "subcategoria": "tributo",
+    "descricao": "Espetáculo em homenagem a Michael Jackson no Teatro Bradesco.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-21",
+        "hora": null
+      },
+      {
+        "data": "2026-12-22",
+        "hora": null
+      },
+      {
+        "data": "2026-12-23",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Teatro Bradesco",
+    "endereco": null,
+    "bairro": null,
+    "cidade": "São Paulo",
+    "regiao": "Zona Oeste",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://livehoje.com.br/evento/sao-paulo/rodrigo-teaser-tributo-ao-rei-do-pop-sao-paulo-2026-12-21",
+    "fonte": "Livehoje"
+  },
+  {
+    "titulo": "Fourplusone - Tina Turner e a história de Anna Mae",
+    "categoria": "show",
+    "subcategoria": "tributo",
+    "descricao": "Tributo à trajetória de Tina Turner, de Anna Mae aos grandes sucessos, no palco do Blue Note São Paulo.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2027-01-15",
+        "hora": null
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": null,
+    "local": "Blue Note São Paulo",
+    "endereco": "Av. Paulista, 2073",
+    "bairro": "Consolação",
+    "cidade": "São Paulo",
+    "regiao": "Centro",
+    "preco_min": null,
+    "preco_max": null,
+    "gratuito": false,
+    "faixa_etaria": null,
+    "bom_para_criancas": false,
+    "promocao": null,
+    "link": "https://visitesaopaulo.com/evento/fourplusone-tina-turner-e-a-historia-de-anna-mae-2027/",
+    "fonte": "Visite São Paulo (ingressos via Eventim)"
+  }
 ]

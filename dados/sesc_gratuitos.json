@@ -168,117 +168,6 @@
   "link": "https://www.sescsp.org.br/programacao/brinquedos-naturalizados-gira-pula-e-equilibra/"
  },
  {
-  "titulo": "Cantinho do Bebê",
-  "categoria": "infantil",
-  "subcategoria": "vivência sensorial",
-  "descricao": "Vivência sensorial para bebês e crianças pequenas com cuidadores, usando água, argila, terra e tintas naturais. Gratuita.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "11:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc SP - Espaço de Brincar (unidade a confirmar)",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": null,
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": null,
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/cantinho-do-bebe/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "A Futura Rainha (Cia. Mar)",
-  "categoria": "infantil",
-  "subcategoria": "teatro infantil",
-  "descricao": "Espetáculo sobre uma princesa que se perde na floresta e vive uma jornada de descobertas. Grátis, para todas as idades.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "16:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Campo Limpo - Tenda Praça",
-  "endereco": "Rua Nossa Senhora do Bom Conselho, 120",
-  "bairro": "Campo Limpo",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/editorial/dezembro-no-sesc-campo-limpo/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "ASTRONAUT(A)",
-  "categoria": "infantil",
-  "subcategoria": "espetáculo",
-  "descricao": "Espetáculo gratuito na Tenda Praça do Sesc Campo Limpo, aberto a todas as idades.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": "16:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Campo Limpo - Tenda Praça",
-  "endereco": "Rua Nossa Senhora do Bom Conselho, 120",
-  "bairro": "Campo Limpo",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/editorial/dezembro-no-sesc-campo-limpo/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "Círculo das Baleias",
-  "categoria": "infantil",
-  "subcategoria": "teatro infantil",
-  "descricao": "Espetáculo de bonecos da Cia. Pia Fraus sobre preservação ambiental, com sessões nos fins de semana. Entrada gratuita.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-12",
-  "fim": "2026-12-20",
-  "dias_horarios": "sáb e dom 15h (60 min)",
-  "local": "Sesc 14 Bis",
-  "endereco": null,
-  "bairro": "Bela Vista",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
   "titulo": "Brincar com Sinais",
   "categoria": "infantil",
   "subcategoria": "oficina",
@@ -293,30 +182,6 @@
   "bairro": "Bela Vista",
   "cidade": "São Paulo",
   "regiao": "Centro",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Fulelê de Brincar",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Brincadeiras para a criançada pequena nas tardes de sábado e domingo, em duas sessões por dia. Grátis.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-05",
-  "fim": "2026-12-20",
-  "dias_horarios": "sáb e dom 15h e 16h30",
-  "local": "Sesc Casa Verde",
-  "endereco": null,
-  "bairro": "Casa Verde",
-  "cidade": "São Paulo",
-  "regiao": "Zona Norte",
   "preco_min": 0,
   "preco_max": 0,
   "gratuito": true,
@@ -369,30 +234,6 @@
   "preco_max": 0,
   "gratuito": true,
   "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Brincando com os Sentidos",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Brincadeiras sensoriais para bebês e crianças de até 3 anos, em manhãs de fim de semana. Gratuito.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-05",
-  "fim": "2026-12-20",
-  "dias_horarios": "sáb e dom 10h-12h (exceto 12 e 19/12)",
-  "local": "Sesc Santana",
-  "endereco": null,
-  "bairro": "Santana",
-  "cidade": "São Paulo",
-  "regiao": "Zona Norte",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 3 anos",
   "bom_para_criancas": true,
   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
   "fonte": "São Paulo para Crianças (guia dos Sescs)",
@@ -500,150 +341,6 @@
   "promocao": null
  },
  {
-  "titulo": "Morro da Batucada",
-  "categoria": "infantil",
-  "subcategoria": "musical infantil",
-  "descricao": "Espetáculo infantil musical em sessões de domingo, com ingresso pago e meia-entrada.",
-  "tipo_data": "temporada",
-  "datas": [],
-  "inicio": "2026-12-06",
-  "fim": "2026-12-20",
-  "dias_horarios": "dom 15h e 17h (60 min)",
-  "local": "Sesc Pinheiros",
-  "endereco": null,
-  "bairro": "Pinheiros",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": 12,
-  "preco_max": 40,
-  "gratuito": false,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Brinca, Bebê!",
-  "categoria": "infantil",
-  "subcategoria": "brincadeira sensorial",
-  "descricao": "Encontros de brincadeira para bebês até 3 anos e acompanhantes, às terças à tarde. Senha 30 min antes.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-15",
-    "hora": "14:30"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Santo André",
-  "endereco": "Rua Tamarutaca, 302",
-  "bairro": "Vila Guiomar",
-  "cidade": "Santo André",
-  "regiao": "Grande SP",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 3 anos",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/brinca-bebe-o-video-clip-da-musica-que-seu-bebe-faz/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Mistérios da Natureza",
-  "categoria": "infantil",
-  "subcategoria": "oficina",
-  "descricao": "Atividade de exploração da natureza para crianças pequenas, aos domingos à tarde.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": "14:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Campo Limpo",
-  "endereco": null,
-  "bairro": "Campo Limpo",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/misterios-da-natureza-3/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "Quintal de Vó",
-  "categoria": "infantil",
-  "subcategoria": "teatro",
-  "descricao": "Espetáculo gratuito no Sesc Pompeia, com sessões nos fins de semana.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-20",
-    "hora": "16:30"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Pompeia",
-  "endereco": null,
-  "bairro": "Pompeia",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/quintal-de-vo/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "O Menino dos Pés de Barro",
-  "categoria": "infantil",
-  "subcategoria": "teatro",
-  "descricao": "Espetáculo de 45 minutos para toda a família, com entrada gratuita.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-18",
-    "hora": "16:00"
-   },
-   {
-    "data": "2026-12-20",
-    "hora": "16:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Casa Verde",
-  "endereco": null,
-  "bairro": "Casa Verde",
-  "cidade": "São Paulo",
-  "regiao": "Zona Norte",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Todas as idades",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/o-menino-dos-pes-de-barro-6/",
-  "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
   "titulo": "Quintal de Vó (Casa Verde)",
   "categoria": "infantil",
   "subcategoria": "teatro",
@@ -684,14 +381,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-19",
-    "hora": "11:00"
-   },
-   {
-    "data": "2026-12-20",
-    "hora": "11:00"
-   },
-   {
     "data": "2026-12-26",
     "hora": "11:00"
    },
@@ -725,10 +414,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-20",
-    "hora": "13:30"
-   },
-   {
     "data": "2026-12-27",
     "hora": "13:30"
    }
@@ -757,18 +442,6 @@
   "descricao": "Espaço de brincar com mediação para crianças pequenas, com senha 30 min antes.",
   "tipo_data": "unica",
   "datas": [
-   {
-    "data": "2026-12-15",
-    "hora": "14:00"
-   },
-   {
-    "data": "2026-12-19",
-    "hora": "12:00"
-   },
-   {
-    "data": "2026-12-20",
-    "hora": "12:00"
-   },
    {
     "data": "2026-12-22",
     "hora": "14:00"
@@ -799,10 +472,6 @@
   "tipo_data": "unica",
   "datas": [
    {
-    "data": "2026-12-19",
-    "hora": "11:00"
-   },
-   {
     "data": "2026-12-26",
     "hora": "11:00"
    }
@@ -822,35 +491,6 @@
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/unidades/pinheiros/",
   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-  "promocao": null
- },
- {
-  "titulo": "A Cabaça e o Canto Ancestral",
-  "categoria": "infantil",
-  "subcategoria": "música / contação",
-  "descricao": "Apresentação gratuita com música e cantos de matriz africana, feita para toda a família.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "14:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Interlagos",
-  "endereco": null,
-  "bairro": "Interlagos",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/a-cabaca-e-o-canto-ancestral/",
-  "fonte": "Sesc SP",
   "promocao": null
  },
  {
@@ -879,35 +519,6 @@
   "faixa_etaria": "Livre",
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/a-grande-arvore-2/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "O Reizinho Mandão (narração de Ruth Rocha)",
-  "categoria": "infantil",
-  "subcategoria": "contação de histórias",
-  "descricao": "Narração gratuita da história de Ruth Rocha sobre um rei que só queria mandar.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "16:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Ipiranga",
-  "endereco": null,
-  "bairro": "Ipiranga",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/narracoes-de-historias-de-ruth-rocha-o-reizinho-mandao/",
   "fonte": "Sesc SP",
   "promocao": null
  },
@@ -941,35 +552,6 @@
   "promocao": null
  },
  {
-  "titulo": "A Galinha que Queria Botar um Ovo de Ouro",
-  "categoria": "infantil",
-  "subcategoria": "contação de histórias",
-  "descricao": "História infantil gratuita no Sesc Santo Amaro, classificação livre.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "14:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Santo Amaro",
-  "endereco": null,
-  "bairro": "Santo Amaro",
-  "cidade": "São Paulo",
-  "regiao": "Zona Sul",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/unidades/santo-amaro/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
   "titulo": "O Menino Corajoso e o Grão de Arroz",
   "categoria": "infantil",
   "subcategoria": "contação de histórias",
@@ -999,59 +581,6 @@
   "promocao": null
  },
  {
-  "titulo": "Mãos que Animam Histórias",
-  "categoria": "infantil",
-  "subcategoria": "oficina / histórias",
-  "descricao": "Atividade gratuita do Queremos Férias no Sesc Santo André, para todas as idades.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-19",
-    "hora": "13:30"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Sesc Santo André",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "Santo André",
-  "regiao": "Grande SP",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/unidades/santo-andre/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "Água para Brincar!",
-  "categoria": "infantil",
-  "subcategoria": "vivência",
-  "descricao": "Vivência gratuita de brincadeiras com água para crianças de até 6 anos no Sesc Pinheiros.",
-  "tipo_data": "temporada",
-  "datas": null,
-  "inicio": "2026-12-16",
-  "fim": "2026-12-18",
-  "dias_horarios": "quarta a sexta, 11h às 15h",
-  "local": "Sesc Pinheiros",
-  "endereco": null,
-  "bairro": "Pinheiros",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "até 6 anos",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/unidades/pinheiros/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
   "titulo": "Ocupação Xirezinho: Brincando com a Natureza",
   "categoria": "infantil",
   "subcategoria": "vivência",
@@ -1072,30 +601,6 @@
   "faixa_etaria": "Livre",
   "bom_para_criancas": true,
   "link": "https://www.sescsp.org.br/programacao/ocupacao-xirezinho-brincando-com-a-natureza-2/",
-  "fonte": "Sesc SP",
-  "promocao": null
- },
- {
-  "titulo": "Jogos do Mundo",
-  "categoria": "infantil",
-  "subcategoria": "jogos / vivência",
-  "descricao": "Jogos de diferentes culturas, grátis, aos domingos à tarde no Sesc Santana, para todas as idades.",
-  "tipo_data": "temporada",
-  "datas": null,
-  "inicio": "2026-12-13",
-  "fim": "2026-12-20",
-  "dias_horarios": "domingos, 16h às 18h",
-  "local": "Sesc Santana",
-  "endereco": null,
-  "bairro": "Santana",
-  "cidade": "São Paulo",
-  "regiao": "Zona Norte",
-  "preco_min": 0,
-  "preco_max": 0,
-  "gratuito": true,
-  "faixa_etaria": "Livre",
-  "bom_para_criancas": true,
-  "link": "https://www.sescsp.org.br/programacao/jogos-do-mundo-28/",
   "fonte": "Sesc SP",
   "promocao": null
  },

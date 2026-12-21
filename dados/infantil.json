@@ -77,30 +77,6 @@
     "promocao": null
   },
   {
-    "titulo": "Natal by Expoflora 2026",
-    "categoria": "infantil",
-    "subcategoria": "vila de Natal",
-    "descricao": "Natal no parque da Expoflora, com fazendinha e parque de diversões (brinquedos cobrados à parte).",
-    "tipo_data": "temporada",
-    "datas": null,
-    "inicio": "2026-11-14",
-    "fim": "2026-12-20",
-    "dias_horarios": "sábados e feriado de 20/11, 16h à meia-noite; domingos 16h-23h",
-    "local": "Parque da Expoflora",
-    "endereco": "Alameda Mauricio de Nassau, 675",
-    "bairro": "Centro",
-    "cidade": "Holambra",
-    "regiao": "Interior/Litoral",
-    "preco_min": 49.9,
-    "preco_max": null,
-    "gratuito": false,
-    "faixa_etaria": null,
-    "bom_para_criancas": true,
-    "link": "https://www.passeios.org/eventos/natal-by-expoflora-2026em-holambra/",
-    "fonte": "Passeios",
-    "promocao": null
-  },
-  {
     "titulo": "Vila Natal - Encanto e Magia",
     "categoria": "infantil",
     "subcategoria": "vila de Natal",
@@ -413,64 +389,6 @@
     "fonte": "Catraca Livre"
   },
   {
-    "titulo": "Brincar e Imaginar (Maria Clara e JP)",
-    "categoria": "infantil",
-    "subcategoria": "show musical",
-    "descricao": "Show da dupla Maria Clara e JP com músicas e brincadeiras para a família, no Teatro Bradesco. Crianças até 2 anos não pagam.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-19",
-        "hora": "14:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Teatro Bradesco (Bourbon Shopping)",
-    "endereco": null,
-    "bairro": "Perdizes",
-    "cidade": "São Paulo",
-    "regiao": "Zona Oeste",
-    "preco_min": 55,
-    "preco_max": 80,
-    "gratuito": false,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://saopauloparacriancas.com.br/maria-clara-jp-brincar-e-imaginar/",
-    "fonte": "São Paulo para Crianças",
-    "promocao": null
-  },
-  {
-    "categoria": "infantil",
-    "subcategoria": "show musical",
-    "descricao": "Show de Natal do Gato Galáctico com música e aventura espacial para a família. Até 2 anos não pagam; acima disso, meia-entrada.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-20",
-        "hora": "17:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Tokio Marine Hall",
-    "endereco": null,
-    "bairro": "Vila Cruzeiro",
-    "cidade": "São Paulo",
-    "regiao": "Zona Sul",
-    "preco_min": 210,
-    "preco_max": 405,
-    "gratuito": false,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://saopauloparacriancas.com.br/gato-galactico-em-sao-paulo/",
-    "fonte": "São Paulo para Crianças",
-    "promocao": null,
-    "titulo": "Gato Galáctico: Natal na Vila Láctea"
-  },
-  {
     "categoria": "danca",
     "subcategoria": "ballet",
     "descricao": "Ballet clássico de Natal em temporada no Teatro Santander. Dura cerca de 150 minutos com intervalo, o que pode ser longo para os bem pequenos.",
@@ -493,96 +411,6 @@
     "fonte": "São Paulo para Crianças",
     "promocao": null,
     "titulo": "O Quebra-Nozes (Ballet) no Teatro Santander"
-  },
-  {
-    "categoria": "infantil",
-    "subcategoria": "teatro infantil gratuito",
-    "descricao": "Peças infantis gratuitas em teatros municipais (Planeta Pelúcia, Diferentão, Poema, A bicicleta que tinha bigodes e outras). Retirada de ingresso pelo Sympla.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-05",
-        "hora": "12:00"
-      },
-      {
-        "data": "2026-12-05",
-        "hora": "16:00"
-      },
-      {
-        "data": "2026-12-06",
-        "hora": "12:00"
-      },
-      {
-        "data": "2026-12-06",
-        "hora": "16:00"
-      },
-      {
-        "data": "2026-12-19",
-        "hora": "12:00"
-      },
-      {
-        "data": "2026-12-19",
-        "hora": "16:00"
-      },
-      {
-        "data": "2026-12-20",
-        "hora": "12:00"
-      },
-      {
-        "data": "2026-12-20",
-        "hora": "16:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Teatros municipais (Alfredo Mesquita, João Caetano, Cacilda Becker)",
-    "endereco": null,
-    "bairro": "Santana, Vila Clementino e Lapa",
-    "cidade": "São Paulo",
-    "regiao": null,
-    "preco_min": 0,
-    "preco_max": 0,
-    "gratuito": true,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://mundonegro.inf.br/festival-2026-em-cena-espetaculos-gratuitos-sao-paulo/",
-    "fonte": "Mundo Negro",
-    "promocao": null,
-    "titulo": "Festival Em Cena: espetáculos infantis nos teatros municipais"
-  },
-  {
-    "titulo": "Fábrica dos Sonhos de Natal - O Musical (Morumbi)",
-    "categoria": "infantil",
-    "subcategoria": "musical de Natal",
-    "descricao": "Musical de Natal para a família, com 60 minutos de duração, em duas sessões no Teatro Multiplan MorumbiShopping, depois da temporada no Tatuapé.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-19",
-        "hora": "17:00"
-      },
-      {
-        "data": "2026-12-20",
-        "hora": "17:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Teatro Multiplan MorumbiShopping",
-    "endereco": "Av. Roque Petroni Júnior, 1.089, piso G2",
-    "bairro": "Morumbi",
-    "cidade": "São Paulo",
-    "regiao": "Zona Sul",
-    "preco_min": 60,
-    "preco_max": 120,
-    "gratuito": false,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://catracalivre.com.br/vila-mundo/musical-infantil-fabrica-dos-sonhos-de-natal-estreia-neste-sabado-com-aventura-para-toda-a-familia/",
-    "fonte": "Catraca Livre",
-    "promocao": null
   },
   {
     "titulo": "Vilazinha de Belém",
@@ -657,30 +485,6 @@
     "promocao": null
   },
   {
-    "titulo": "A Magia do Natal - Mundo do Circo",
-    "categoria": "infantil",
-    "subcategoria": "circo",
-    "descricao": "Programação natalina gratuita no Mundo do Circo, sujeita à lotação.",
-    "tipo_data": "temporada",
-    "datas": null,
-    "inicio": "2026-11-27",
-    "fim": "2026-12-20",
-    "dias_horarios": "Consultar horários no site do equipamento",
-    "local": "Mundo do Circo",
-    "endereco": "Av. Cruzeiro do Sul, 2.630",
-    "bairro": "Carandiru",
-    "cidade": "São Paulo",
-    "regiao": "Zona Norte",
-    "preco_min": 0,
-    "preco_max": 0,
-    "gratuito": true,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://amigosdaarte.org.br/equipamentos/mundo-circo/",
-    "fonte": "Passeios Kids",
-    "promocao": null
-  },
-  {
     "titulo": "Natal Hello Kitty no Complexo Tatuapé",
     "categoria": "infantil",
     "subcategoria": "Natal",
@@ -725,76 +529,6 @@
     "faixa_etaria": "Livre",
     "bom_para_criancas": true,
     "link": "https://saopauloparacriancas.com.br/natal-no-shopping-paulista/",
-    "fonte": "São Paulo para Crianças",
-    "promocao": null
-  },
-  {
-    "titulo": "Paradas Natalinas no Top Center Shopping",
-    "categoria": "infantil",
-    "subcategoria": "Natal",
-    "descricao": "Desfiles natalinos gratuitos e encontro com personagem na Avenida Paulista.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-13",
-        "hora": "12:00"
-      },
-      {
-        "data": "2026-12-13",
-        "hora": "14:00"
-      },
-      {
-        "data": "2026-12-13",
-        "hora": "16:00"
-      },
-      {
-        "data": "2026-12-20",
-        "hora": "13:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Top Center Shopping",
-    "endereco": "Av. Paulista, 854",
-    "bairro": "Bela Vista",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 0,
-    "preco_max": 0,
-    "gratuito": true,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://espacodopovo.com.br/natal-em-sp-tera-papai-noel-negro-ballet-paraisopolis-e-atracoes-gratuitas-em-shoppings/",
-    "fonte": "Passeios Kids",
-    "promocao": null
-  },
-  {
-    "titulo": "Ateliê com Natureza: Colagem com Arte Orgânica (Itaú Cultural)",
-    "categoria": "infantil",
-    "subcategoria": "oficina",
-    "descricao": "Oficina gratuita de colagem com materiais orgânicos para famílias, no Bulevar do Rádio, ao lado do Itaú Cultural. 20 vagas, por ordem de chegada.",
-    "tipo_data": "unica",
-    "datas": [
-      {
-        "data": "2026-12-20",
-        "hora": "11:00"
-      }
-    ],
-    "inicio": null,
-    "fim": null,
-    "dias_horarios": null,
-    "local": "Bulevar do Rádio (Itaú Cultural)",
-    "endereco": "Rua Leôncio de Carvalho, entre Av. Paulista e Al. Santos",
-    "bairro": "Paraíso",
-    "cidade": "São Paulo",
-    "regiao": "Centro",
-    "preco_min": 0,
-    "preco_max": 0,
-    "gratuito": true,
-    "faixa_etaria": "Livre",
-    "bom_para_criancas": true,
-    "link": "https://saopauloparacriancas.com.br/itau-cultural-programacao/",
     "fonte": "São Paulo para Crianças",
     "promocao": null
   },
@@ -982,5 +716,34 @@
     "link": "https://museuafrobrasil.org.br/exposicao/encantario-ibeji-salve-as-criancas/",
     "fonte": "Catraca Livre",
     "promocao": null
+  },
+  {
+    "titulo": "Réveillon Kids no Pullman Guarulhos (Jardim da Meia-Noite)",
+    "categoria": "infantil",
+    "subcategoria": "réveillon familiar",
+    "descricao": "Festa de virada com Estação Kids, recreação monitorada, personagens, DJ e música ao vivo. Crianças até 5 anos não pagam.",
+    "tipo_data": "unica",
+    "datas": [
+      {
+        "data": "2026-12-31",
+        "hora": "20:00"
+      }
+    ],
+    "inicio": null,
+    "fim": null,
+    "dias_horarios": "31/12, das 20h às 2h",
+    "local": "Pullman Guarulhos",
+    "endereco": null,
+    "bairro": null,
+    "cidade": "Guarulhos",
+    "regiao": "Grande SP",
+    "preco_min": 665.5,
+    "preco_max": null,
+    "faixa_etaria": "Livre",
+    "bom_para_criancas": true,
+    "link": "https://saopauloparacriancas.com.br/?p=288499",
+    "fonte": "São Paulo para Crianças",
+    "promocao": null,
+    "gratuito": false
   }
 ]

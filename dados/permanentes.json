@@ -72,7 +72,7 @@
     "gratis_crianca": {
       "regra": "ingressos valem a partir de 2 anos; menores de 2 só apresentam documento",
       "idade_max_meses": 23,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-21"
     },
     "promocao": null,
     "verificado_em": "2026-11-23"
@@ -102,7 +102,7 @@
     "gratis_crianca": {
       "regra": "0 a 3 anos, 11 meses e 29 dias não pagam (com documento)",
       "idade_max_meses": 47,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-21"
     },
     "promocao": null,
     "verificado_em": "2026-11-23"
@@ -132,7 +132,7 @@
     "gratis_crianca": {
       "regra": "até 3 anos, 11 meses e 30 dias não pagam; 4 a 13 anos pagam meia",
       "idade_max_meses": 47,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-21"
     },
     "promocao": null,
     "verificado_em": "2026-11-23"
@@ -162,7 +162,7 @@
     "gratis_crianca": {
       "regra": "ingresso infantil de 2 a 12 anos; site oficial não cita gratuidade para menores de 2, confirme",
       "idade_max_meses": 23,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-21"
     },
     "promocao": {
       "texto": "Online: adulto R$ 150, infantil (2 a 12) R$ 120 (cheio R$ 300); segundas R$ 120 para todos. Por tempo limitado.",
@@ -212,7 +212,7 @@
     "datas": [],
     "inicio": null,
     "fim": null,
-    "dias_horarios": "Sáb, dom e feriados 10h-17h; só dinheiro e débito; fecha no Natal e Réveillon e na 1ª quinzena de janeiro",
+    "dias_horarios": "Sáb, dom e feriados 10h-17h; fechada no Natal e Ano Novo (férias coletivas) e na 1ª quinzena de janeiro; na 2ª quinzena de janeiro abre qua a dom; só dinheiro e débito",
     "local": "Cia dos Bichos",
     "endereco": "Estrada do Capuava, 2990",
     "bairro": null,
@@ -228,7 +228,7 @@
     "gratis_crianca": {
       "regra": "regra não publicada em texto no site; confirme pelo WhatsApp (11) 93427-1398",
       "idade_max_meses": null,
-      "verificado_em": "2026-12-14"
+      "verificado_em": "2026-12-21"
     },
     "promocao": null,
     "verificado_em": "2026-12-14"
@@ -287,7 +287,7 @@
     "gratis_crianca": {
       "regra": "até 1 ano e 11 meses não pagam",
       "idade_max_meses": 23,
-      "verificado_em": "2026-12-14"
+      "verificado_em": "2026-12-21"
     },
     "promocao": null,
     "verificado_em": "2026-12-14"
@@ -634,7 +634,7 @@
     "datas": [],
     "inicio": null,
     "fim": null,
-    "dias_horarios": "Ter a dom 9h-17h (bilheteria fecha às 16h); fechado seg; grátis às terças",
+    "dias_horarios": "Ter a dom 9h-17h (bilheteria fecha às 16h); fechado seg; grátis às terças e 1º e 2º domingos do mês; site cita horário especial de Natal/Ano Novo sem detalhar, confirme",
     "local": "Museu Catavento",
     "endereco": "Av. Mercúrio, s/n",
     "bairro": "Parque Dom Pedro II",
@@ -650,7 +650,7 @@
     "gratis_crianca": {
       "regra": "crianças até 7 anos não pagam",
       "idade_max_meses": 83,
-      "verificado_em": "2026-12-07"
+      "verificado_em": "2026-12-21"
     },
     "promocao": null,
     "verificado_em": "2026-11-23"
