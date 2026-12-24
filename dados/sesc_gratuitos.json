@@ -627,5 +627,67 @@
   "link": "https://www.sescsp.org.br/unidades/ipiranga/",
   "fonte": "Sesc SP",
   "promocao": null
+ },
+ {
+  "titulo": "Sentir Infância",
+  "categoria": "infantil",
+  "subcategoria": "experiência sensorial para bebês",
+  "descricao": "Experiências com arte e natureza para bebês explorarem texturas, cheiros, cores e formas, aos domingos. Gratuito, até 6 anos.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-27",
+    "hora": "11:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": "dom 11h às 14h (6 a 27/12)",
+  "local": "Sesc Pinheiros (unidade a confirmar)",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": 0,
+  "preco_max": 0,
+  "gratuito": true,
+  "faixa_etaria": "até 6 anos",
+  "bom_para_criancas": true,
+  "link": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf",
+  "fonte": "Sesc SP (guia Em Cartaz dezembro 2026)",
+  "promocao": null
+ },
+ {
+  "titulo": "CineClubinho: oficina de artesanato",
+  "categoria": "infantil",
+  "subcategoria": "oficina",
+  "descricao": "Oficina de artesanato do CineClubinho no Cinesesc, com entrada gratuita, em dois dias do fim de semana pós-Natal.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-26",
+    "hora": "14:00"
+   },
+   {
+    "data": "2026-12-27",
+    "hora": "14:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Cinesesc",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": 0,
+  "preco_max": 0,
+  "gratuito": true,
+  "faixa_etaria": null,
+  "bom_para_criancas": true,
+  "link": "https://www.sescsp.org.br/editorial/filmes-da-semana-3/",
+  "fonte": "Sesc SP",
+  "promocao": null
  }
 ]
