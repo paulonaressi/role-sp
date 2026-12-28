@@ -5,7 +5,7 @@
     "validade": "2027-01-31",
     "link": "https://animaliapark.com.br/precos-e-horario/",
     "fonte": "Animália Park (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
   },
   {
     "titulo": "Animália Park (Animália Reserva)",
@@ -13,15 +13,7 @@
     "validade": "2027-01-31",
     "link": "https://animaliapark.com.br/precos-e-horario/",
     "fonte": "Animália Park (site oficial)",
-    "verificado_em": "2026-12-21"
-  },
-  {
-    "titulo": "Parque da Mônica (Shopping SP Market)",
-    "texto": "Ingresso antecipado online com preços promocionais a partir de R$ 109 (varia por data); inteira a partir de R$ 390.",
-    "validade": null,
-    "link": "https://saopauloparacriancas.com.br/parque-da-monica/",
-    "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-12-14"
+    "verificado_em": "2026-12-28"
   },
   {
     "titulo": "Bichomania Parque Fazenda",
@@ -29,23 +21,15 @@
     "validade": null,
     "link": "https://www.bichomania.com.br",
     "fonte": "Bichomania (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
   },
   {
     "titulo": "Museu das Ilusões (Shopping SP Market)",
-    "texto": "Grupos de 3 ou mais pessoas (a partir de 5 anos) pagam meia-entrada: R$ 45 em vez de R$ 90.",
+    "texto": "Grupos de 3 ou mais pessoas (a partir de 5 anos) pagam R$ 45 por pessoa em vez de R$ 90.",
     "validade": null,
     "link": "https://museudasilusoes.com.br",
     "fonte": "Museu das Ilusões (site oficial)",
-    "verificado_em": "2026-12-14"
-  },
-  {
-    "titulo": "Museu da Imaginação (Água Branca)",
-    "texto": "Combos: 3 ingressos R$ 99,90 cada; 4 a R$ 89,90; 5 ou 6 a R$ 79,90 (avulso R$ 120).",
-    "validade": null,
-    "link": "https://saopauloparacriancas.com.br/museu-da-imaginacao-um-espaco-ludico-que-estimula-criancas-a-explorar-o-mundo-combinando-arte-brincadeira-experiencia-e-conhecimento/",
-    "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-11-16"
+    "verificado_em": "2026-12-28"
   },
   {
     "titulo": "Aquário de São Paulo",
@@ -53,22 +37,22 @@
     "validade": null,
     "link": "https://aquariodesp.com.br/site/preco-e-horarios/",
     "fonte": "Aquário de SP (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
   },
   {
     "titulo": "Zoológico de São Paulo",
-    "texto": "Combão de Natal a partir de R$ 149,90 e Natal Zoo a partir de R$ 99,90 na página de ingressos. Validade não informada.",
+    "texto": "Combo de Férias a partir de R$ 149,40; Todo Mundo Paga Meia a partir de R$ 69,90 (página de ingressos). Validade não informada.",
     "validade": null,
     "link": "https://www.zoologico.com.br/tickets",
     "fonte": "Zoo SP (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
   },
   {
     "titulo": "Simba Safari (Zoo Safari)",
-    "texto": "Combo Natal a partir de R$ 149,90 (avulso a partir de R$ 89,90). Itens e validade não informados.",
+    "texto": "Combo de Férias a partir de R$ 149,40; Todo Mundo Paga Meia a partir de R$ 99,90 (meia-entrada R$ 59,90). Validade não informada.",
     "validade": null,
     "link": "https://www.simbasafari.com.br/tickets",
     "fonte": "Simba Safari (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
   }
 ]

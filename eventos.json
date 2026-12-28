@@ -1,7 +1,9 @@
 {
  "meta": {
-  "atualizado_em": "2026-12-24",
+  "atualizado_em": "2026-12-28",
   "fontes": [
+   "ABC do ABC",
+   "ABC do ABC (venda via Sympla)",
    "ABCdoABC",
    "AdoroCinema",
    "Agenda Cultural São Paulo",
@@ -20,9 +22,11 @@
    "MASP",
    "MIS",
    "Melhores Destinos",
+   "Metrópoles",
    "Museu da Imigração",
    "Museu do Futebol",
    "Museu do Ipiranga",
+   "Omelete",
    "Parque Ibirapuera / A Cidade de São Paulo",
    "Parque Villa-Lobos / A Cidade de São Paulo",
    "Passeios",
@@ -31,9 +35,11 @@
    "Pinacoteca de São Paulo",
    "Prefeitura de SP, Subprefeitura Sé",
    "Prefeitura de São Paulo",
+   "Rolling Stone Brasil",
    "SEMIL-SP / Melhores Destinos",
    "Sesc SP",
-   "Sesc SP (guia Em Cartaz dezembro 2026)",
+   "Sesc SP / ABC do ABC",
+   "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
    "Site oficial Action Park",
    "Site oficial Animália Park",
    "Site oficial Aquário de SP",
@@ -58,6 +64,7 @@
    "São Paulo para Crianças (guia dos Sescs)",
    "São Paulo para Crianças (site oficial bloqueado para leitura)",
    "Teatro Renaissance",
+   "Uhuu / ABC do ABC",
    "Visite São Paulo",
    "Visite São Paulo (ingressos via Eventim)"
   ]
@@ -1336,30 +1343,6 @@
    "promocao": null
   },
   {
-   "titulo": "The Symphony May Contain Hope.",
-   "categoria": "cinema",
-   "subcategoria": "show",
-   "descricao": "Filme-concerto gravado no Royal Albert Hall, com RAYE e 117 músicos interpretando seu segundo álbum.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-12-13",
-   "fim": null,
-   "dias_horarios": "Horários no link",
-   "local": "Vários cinemas",
-   "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
-   "preco_min": null,
-   "preco_max": null,
-   "gratuito": false,
-   "faixa_etaria": null,
-   "bom_para_criancas": false,
-   "link": "https://www.ingresso.com/noticias/lista-filmes-estreias-lancamentos-cinema-mes-dezembro-2026",
-   "fonte": "Ingresso.com",
-   "promocao": null
-  },
-  {
    "titulo": "One Piece: Aventura em Dobro",
    "categoria": "cinema",
    "subcategoria": "animação",
@@ -1989,6 +1972,30 @@
    "promocao": null
   },
   {
+   "titulo": "Lobis-Homem (Werwulf)",
+   "categoria": "cinema",
+   "subcategoria": "terror",
+   "descricao": "Terror de Robert Eggers com Aaron Taylor-Johnson, Lily-Rose Depp e Willem Dafoe, sobre uma criatura lupina em plena Europa medieval.",
+   "tipo_data": "temporada",
+   "datas": null,
+   "inicio": "2027-01-21",
+   "fim": null,
+   "dias_horarios": "Horários no link",
+   "local": "Vários cinemas",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "link": "https://www.omelete.com.br/filmes/lobis-homem-werwulf-robert-eggers-trailer",
+   "fonte": "Omelete",
+   "promocao": null
+  },
+  {
    "titulo": "O Show da Luna no Planetário",
    "categoria": "infantil",
    "subcategoria": "show / sessão de planetário",
@@ -2284,30 +2291,6 @@
   {
    "categoria": "infantil",
    "datas": null,
-   "gratuito": false,
-   "preco_min": null,
-   "preco_max": null,
-   "endereco": "Rua Olimpíadas, 360",
-   "promocao": null,
-   "bom_para_criancas": true,
-   "titulo": "Natal no Bosque (Shopping Vila Olímpia)",
-   "subcategoria": "natal em shopping",
-   "descricao": "Árvore de Natal de 10 metros com escorregador em espiral, cenários de lebres, ursos e renas e Papai Noel diariamente das 12h às 20h. Paradas de Natal em 12 e 13/12.",
-   "tipo_data": "temporada",
-   "inicio": "2026-11-07",
-   "fim": "2026-12-25",
-   "dias_horarios": "shopping: seg a sáb 10h-22h; dom e feriados 14h-20h; Papai Noel todos os dias 12h-20h",
-   "local": "Shopping Vila Olímpia",
-   "bairro": "Vila Olímpia",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "faixa_etaria": "Todas as idades",
-   "link": "https://catracalivre.com.br/vila-mundo/shopping-vila-olimpia-inaugura-natal-no-bosque-com-arvore-de-10-metros-e-escorregador-gigante/",
-   "fonte": "Catraca Livre"
-  },
-  {
-   "categoria": "infantil",
-   "datas": null,
    "gratuito": true,
    "preco_min": 0.0,
    "preco_max": 0.0,
@@ -2504,10 +2487,6 @@
    "descricao": "Espetáculo infantil da Cia Os Crespos aos domingos ao meio-dia no teatro do Sesc Bom Retiro.",
    "tipo_data": "unica",
    "datas": [
-    {
-     "data": "2026-12-27",
-     "hora": "12:00"
-    },
     {
      "data": "2027-01-03",
      "hora": "12:00"
@@ -2834,6 +2813,63 @@
    "link": "https://saopauloparacriancas.com.br/passeio-thermas-da-mata-parque-aquatico-cotia/"
   },
   {
+   "titulo": "Sesc Verão 2027",
+   "categoria": "infantil",
+   "subcategoria": "atividades esportivas e recreativas",
+   "descricao": "Brincadeiras, esportes, oficinas e circuitos gratuitos para crianças e famílias em várias unidades do Sesc; algumas atividades pedem inscrição ou senha.",
+   "tipo_data": "temporada",
+   "datas": [],
+   "inicio": "2027-01-09",
+   "fim": "2027-02-21",
+   "dias_horarios": "terça a domingo, horários variam por unidade e atividade",
+   "local": "Unidades do Sesc (Casa Verde, Belenzinho, Pinheiros, Interlagos, 14 Bis, Pompeia, Itaquera e outras)",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "Livre",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "São Paulo para Crianças",
+   "promocao": null
+  },
+  {
+   "titulo": "Teatro de Ideias (Teatro Multiplan)",
+   "categoria": "infantil",
+   "subcategoria": "teatro infantil",
+   "descricao": "Peça infantil de cerca de 50 minutos que mistura história, oficina de arte e tecnologia, com Daniel Warren e os personagens Guarda Juvenal e Dona Eva.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-16",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "11:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Teatro Multiplan (MorumbiShopping)",
+   "endereco": "Av. Roque Petroni Júnior, 1089",
+   "bairro": "Jardim das Acácias",
+   "cidade": "São Paulo",
+   "regiao": "Zona Sul",
+   "preco_min": 40.0,
+   "preco_max": 80.0,
+   "gratuito": false,
+   "faixa_etaria": "Livre",
+   "bom_para_criancas": true,
+   "link": "https://abcdoabc.com.br/evento/teatro-multiplan-espetaculo-infantil/",
+   "fonte": "ABC do ABC (venda via Sympla)",
+   "promocao": null
+  },
+  {
    "categoria": "cinema",
    "datas": [],
    "inicio": null,
@@ -2906,16 +2942,16 @@
    "gratis_crianca": {
     "regra": "ingressos valem a partir de 2 anos; menores de 2 só apresentam documento",
     "idade_max_meses": 23,
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
    "promocao": {
     "texto": "Ingresso Reserva promocional R$ 150 (cheio R$ 380), com agendamento. Professor e 60+ pagam R$ 100. · Animália Diversão + Aventura por R$ 40 online (R$ 50 na bilheteria) junto com Reserva promocional; sem combo, R$ 100.",
     "validade": "2027-01-31",
     "link": "https://animaliapark.com.br/precos-e-horario/",
     "fonte": "Animália Park (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Zoológico de São Paulo",
@@ -2942,16 +2978,16 @@
    "gratis_crianca": {
     "regra": "0 a 3 anos, 11 meses e 29 dias não pagam (com documento)",
     "idade_max_meses": 47,
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
    "promocao": {
-    "texto": "Combão de Natal a partir de R$ 149,90 e Natal Zoo a partir de R$ 99,90 na página de ingressos. Validade não informada.",
+    "texto": "Combo de Férias a partir de R$ 149,40; Todo Mundo Paga Meia a partir de R$ 69,90 (página de ingressos). Validade não informada.",
     "validade": null,
     "link": "https://www.zoologico.com.br/tickets",
     "fonte": "Zoo SP (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Simba Safari (Zoo Safari)",
@@ -2978,16 +3014,16 @@
    "gratis_crianca": {
     "regra": "até 3 anos, 11 meses e 30 dias não pagam; 4 a 13 anos pagam meia",
     "idade_max_meses": 47,
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
    "promocao": {
-    "texto": "Combo Natal a partir de R$ 149,90 (avulso a partir de R$ 89,90). Itens e validade não informados.",
+    "texto": "Combo de Férias a partir de R$ 149,40; Todo Mundo Paga Meia a partir de R$ 99,90 (meia-entrada R$ 59,90). Validade não informada.",
     "validade": null,
     "link": "https://www.simbasafari.com.br/tickets",
     "fonte": "Simba Safari (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Aquário de São Paulo",
@@ -3014,16 +3050,16 @@
    "gratis_crianca": {
     "regra": "ingresso infantil de 2 a 12 anos; site oficial não cita gratuidade para menores de 2, confirme",
     "idade_max_meses": 23,
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
    "promocao": {
     "texto": "Ingresso promocional online: adulto R$ 150, infantil (2 a 12 anos) R$ 120 (cheio R$ 300); segundas R$ 120 para todos. Promo por tempo limitado.",
     "validade": null,
     "link": "https://aquariodesp.com.br/site/preco-e-horarios/",
     "fonte": "Aquário de SP (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Parque da Mônica (Shopping SP Market)",
@@ -3052,13 +3088,7 @@
     "idade_max_meses": 23,
     "verificado_em": "2026-12-14"
    },
-   "promocao": {
-    "texto": "Ingresso antecipado online com preços promocionais a partir de R$ 109 (varia por data); inteira a partir de R$ 390.",
-    "validade": null,
-    "link": "https://saopauloparacriancas.com.br/parque-da-monica/",
-    "fonte": "São Paulo para Crianças",
-    "verificado_em": "2026-12-14"
-   },
+   "promocao": null,
    "verificado_em": "2026-12-14"
   },
   {
@@ -3145,16 +3175,16 @@
    "gratis_crianca": {
     "regra": "até 1 ano e 11 meses não pagam",
     "idade_max_meses": 23,
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
    "promocao": {
     "texto": "Compra antecipada pelo site: ingresso por R$ 72,90 (de R$ 79,90).",
     "validade": null,
     "link": "https://www.bichomania.com.br",
     "fonte": "Bichomania (site oficial)",
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
-   "verificado_em": "2026-12-14"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Fazendinha Velho Jou (Mairiporã)",
@@ -3498,7 +3528,7 @@
    "datas": [],
    "inicio": null,
    "fim": null,
-   "dias_horarios": "Ter a dom 9h-17h (bilheteria fecha às 16h); fechado seg; grátis às terças e 1º e 2º domingos do mês; site cita horário especial de Natal/Ano Novo sem detalhar, confirme",
+   "dias_horarios": "Ter a dom 9h-17h (bilheteria fecha às 16h); fechado seg; site cita meia-entrada/gratuidade em dezembro, confirme https://museucatavento.org.br/horarios-e-precos",
    "local": "Museu Catavento",
    "endereco": "Av. Mercúrio, s/n",
    "bairro": "Parque Dom Pedro II",
@@ -3514,10 +3544,10 @@
    "gratis_crianca": {
     "regra": "crianças até 7 anos não pagam",
     "idade_max_meses": 83,
-    "verificado_em": "2026-12-21"
+    "verificado_em": "2026-12-28"
    },
    "promocao": null,
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Museu das Ilusões (Shopping SP Market)",
@@ -3528,7 +3558,7 @@
    "datas": [],
    "inicio": null,
    "fim": null,
-   "dias_horarios": "Ter a sáb 10h-22h; dom e feriados 12h-20h",
+   "dias_horarios": "Seg a sáb 10h-22h (segundas só até 31/01); dom e feriados 12h-20h; última entrada 1h antes; fecha 1º/01",
    "local": "Museu das Ilusões - Shopping SP Market",
    "endereco": "Av. das Nações Unidas, 22.540",
    "bairro": "Jurubatuba",
@@ -3539,21 +3569,21 @@
    "gratuito": false,
    "faixa_etaria": "Livre",
    "bom_para_criancas": false,
-   "link": "https://catracalivre.com.br/vila-mundo/museu-das-ilusoes-maior-acervo-de-ilusao-otica-do-mundo-esta-em-novo-endereco-em-sao-paulo/",
+   "link": "https://museudasilusoes.com.br",
    "fonte": "Catraca Livre",
    "gratis_crianca": {
-    "regra": "menores de 4 anos não pagam",
-    "idade_max_meses": 47,
-    "verificado_em": "2026-11-23"
+    "regra": "menores de 5 anos não pagam",
+    "idade_max_meses": 59,
+    "verificado_em": "2026-12-28"
    },
    "promocao": {
-    "texto": "Grupos de 3 ou mais pessoas (a partir de 5 anos) pagam meia-entrada: R$ 45 em vez de R$ 90.",
+    "texto": "Grupos de 3 ou mais pessoas (a partir de 5 anos) pagam R$ 45 por pessoa em vez de R$ 90.",
     "validade": null,
     "link": "https://museudasilusoes.com.br",
     "fonte": "Museu das Ilusões (site oficial)",
-    "verificado_em": "2026-12-14"
+    "verificado_em": "2026-12-28"
    },
-   "verificado_em": "2026-11-23"
+   "verificado_em": "2026-12-28"
   },
   {
    "titulo": "Action Park (parque indoor)",
@@ -4038,30 +4068,6 @@
    "promocao": null
   },
   {
-   "titulo": "Espaço de Brincar",
-   "categoria": "infantil",
-   "subcategoria": "espaço de brincar",
-   "descricao": "Sala de brincar para crianças de 0 a 6 anos com acompanhantes, aberta nos fins de semana e feriados. Grátis, sem retirada de ingresso.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-01-17",
-   "fim": "2026-12-27",
-   "dias_horarios": "sáb, dom e feriados 10h-17h (pausa para limpeza 14h30-15h)",
-   "local": "Sesc Consolação - Sala Gama (7º andar)",
-   "endereco": "Rua Dr. Vila Nova, 245",
-   "bairro": "Vila Buarque",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "0 a 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/espaco-de-brincar-14",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
    "categoria": "infantil",
    "tipo_data": "temporada",
    "datas": null,
@@ -4084,131 +4090,6 @@
    "regiao": "Centro",
    "faixa_etaria": "a partir de 4 anos",
    "link": "https://www.sescsp.org.br/programacao/brinquedos-naturalizados-gira-pula-e-equilibra/"
-  },
-  {
-   "titulo": "Brincar com Sinais",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Brincadeiras com sinais para crianças pequenas e suas famílias, nas manhãs de sábado e domingo. Gratuito.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-05",
-   "fim": "2026-12-27",
-   "dias_horarios": "sáb e dom 10h30-12h30",
-   "local": "Sesc 14 Bis",
-   "endereco": null,
-   "bairro": "Bela Vista",
-   "cidade": "São Paulo",
-   "regiao": "Centro",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Quintal para Bebês",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Espaço de exploração e brincadeira para bebês e crianças pequenas, nas manhãs de domingo. Gratuito.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-06",
-   "fim": "2026-12-27",
-   "dias_horarios": "dom 11h-14h",
-   "local": "Sesc Pinheiros",
-   "endereco": null,
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Coletivo Regar",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Ocupação de brincadeiras para crianças pequenas, de quinta a domingo, exceto 24 e 25/12. Gratuita.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-03",
-   "fim": "2026-12-27",
-   "dias_horarios": "qui a dom 10h-17h (exceto 24 e 25/12)",
-   "local": "Sesc Pompeia",
-   "endereco": null,
-   "bairro": "Pompeia",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Plim Plim, Bolinha de Sabão!",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Brincadeira com bolhas de sabão para a criançada pequena, em duas manhãs de sábado. Gratuita.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-26",
-     "hora": "10:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Itaquera",
-   "endereco": null,
-   "bairro": "Itaquera",
-   "cidade": "São Paulo",
-   "regiao": "Zona Leste",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Domingo de Brincar",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Hora de brincadeiras para crianças pequenas aos domingos de manhã. Gratuito.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-06",
-   "fim": "2026-12-27",
-   "dias_horarios": "dom 11h-12h",
-   "local": "Sesc Santo André",
-   "endereco": null,
-   "bairro": "Santo André",
-   "cidade": "Santo André",
-   "regiao": "Grande SP",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 6 anos",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
   },
   {
    "titulo": "Campo de Criação: Arquiteturas das Infâncias",
@@ -4235,238 +4116,36 @@
    "promocao": null
   },
   {
-   "titulo": "Clima de Brincadeira",
+   "titulo": "Ocupação Coletivo Foca",
    "categoria": "infantil",
    "subcategoria": "oficina",
-   "descricao": "Brincadeiras para toda a família nas tardes de domingo. Entrada gratuita.",
-   "tipo_data": "temporada",
-   "datas": [],
-   "inicio": "2026-12-06",
-   "fim": "2026-12-27",
-   "dias_horarios": "dom 14h30-16h",
-   "local": "Sesc Interlagos",
-   "endereco": null,
-   "bairro": "Interlagos",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Quintal de Vó (Casa Verde)",
-   "categoria": "infantil",
-   "subcategoria": "teatro",
-   "descricao": "Sessões gratuitas de fim de ano para toda a família.",
+   "descricao": "Espaço de brincar com mediação para crianças pequenas, com senha 30 min antes.",
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-26",
-     "hora": "14:30"
+     "data": "2026-12-29",
+     "hora": "12:00"
     },
     {
-     "data": "2026-12-27",
-     "hora": "14:30"
+     "data": "2026-12-30",
+     "hora": "12:00"
     }
    ],
    "inicio": null,
    "fim": null,
    "dias_horarios": null,
-   "local": "Sesc Casa Verde",
-   "endereco": null,
-   "bairro": "Casa Verde",
-   "cidade": "São Paulo",
-   "regiao": "Zona Norte",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Todas as idades",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/quintal-de-vo-2/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Brincando Juntos",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Brincadeiras livres para crianças e famílias nos fins de semana de dezembro.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-26",
-     "hora": "11:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo Amaro",
-   "endereco": null,
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "até 12 anos",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/unidades/santo-amaro/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Leiturinha: Sempre com o Livro na Mão",
-   "categoria": "infantil",
-   "subcategoria": "leitura",
-   "descricao": "Momento de leitura para crianças e famílias, aos domingos.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-27",
-     "hora": "13:30"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo Amaro",
-   "endereco": null,
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/leiturinha-sempre-com-o-livro-na-mao/",
-   "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "Arte-experiência para Crianças",
-   "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Experiências de arte para crianças pequenas, aos sábados de manhã e início da tarde.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-26",
-     "hora": "11:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Pinheiros",
-   "endereco": null,
-   "bairro": "Pinheiros",
-   "cidade": "São Paulo",
-   "regiao": "Zona Oeste",
+   "local": "Sesc Santo André",
+   "endereco": "Rua Tamarutaca, 302",
+   "bairro": "Vila Guiomar",
+   "cidade": "Santo André",
+   "regiao": "Grande SP",
    "preco_min": 0.0,
    "preco_max": 0.0,
    "gratuito": true,
    "faixa_etaria": "até 6 anos",
    "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/unidades/pinheiros/",
+   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
    "fonte": "São Paulo para Crianças (guia dos Sescs)",
-   "promocao": null
-  },
-  {
-   "titulo": "A Grande Árvore",
-   "categoria": "infantil",
-   "subcategoria": "teatro infantil",
-   "descricao": "Espetáculo infantil gratuito apresentado no Sesc Interlagos, para toda a família.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-26",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Interlagos",
-   "endereco": null,
-   "bairro": "Interlagos",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/a-grande-arvore-2/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "A Cinderela das Bonecas (narração de Ruth Rocha)",
-   "categoria": "infantil",
-   "subcategoria": "contação de histórias",
-   "descricao": "Narração gratuita de história de Ruth Rocha aos sábados à tarde no Sesc Ipiranga.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-26",
-     "hora": "16:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Ipiranga",
-   "endereco": null,
-   "bairro": "Ipiranga",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/programacao/narracoes-de-historias-de-ruth-rocha-a-cinderela-das-bonecas/",
-   "fonte": "Sesc SP",
-   "promocao": null
-  },
-  {
-   "titulo": "O Menino Corajoso e o Grão de Arroz",
-   "categoria": "infantil",
-   "subcategoria": "contação de histórias",
-   "descricao": "História infantil gratuita no Sesc Santo Amaro, classificação livre.",
-   "tipo_data": "unica",
-   "datas": [
-    {
-     "data": "2026-12-26",
-     "hora": "14:00"
-    }
-   ],
-   "inicio": null,
-   "fim": null,
-   "dias_horarios": null,
-   "local": "Sesc Santo Amaro",
-   "endereco": null,
-   "bairro": "Santo Amaro",
-   "cidade": "São Paulo",
-   "regiao": "Zona Sul",
-   "preco_min": 0.0,
-   "preco_max": 0.0,
-   "gratuito": true,
-   "faixa_etaria": "Livre",
-   "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/unidades/santo-amaro/",
-   "fonte": "Sesc SP",
    "promocao": null
   },
   {
@@ -4494,15 +4173,20 @@
    "promocao": null
   },
   {
-   "titulo": "Curumininices (oficinas de arte)",
+   "titulo": "Narração de histórias de Ruth Rocha: O Reizinho Mandão",
    "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Oficinas gratuitas de arte para crianças a partir de 6 anos aos fins de semana no Sesc Ipiranga.",
-   "tipo_data": "temporada",
-   "datas": null,
-   "inicio": "2026-12-12",
-   "fim": "2026-12-27",
-   "dias_horarios": "sábado e domingo, 12h às 14h (senha 30 min antes)",
+   "subcategoria": "contação de histórias",
+   "descricao": "Contação do clássico de Ruth Rocha, aos sábados, dentro da série do Sesc Ipiranga. Gratuita.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-02",
+     "hora": "16:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
    "local": "Sesc Ipiranga",
    "endereco": null,
    "bairro": "Ipiranga",
@@ -4511,72 +4195,245 @@
    "preco_min": 0.0,
    "preco_max": 0.0,
    "gratuito": true,
-   "faixa_etaria": "a partir de 6 anos",
-   "bom_para_criancas": false,
-   "link": "https://www.sescsp.org.br/unidades/ipiranga/",
-   "fonte": "Sesc SP",
+   "faixa_etaria": "Livre",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/programacao-sescs/",
+   "fonte": "São Paulo para Crianças (guia dos Sescs)",
    "promocao": null
   },
   {
-   "titulo": "Sentir Infância",
+   "titulo": "Povo Polvo (espetáculo interativo)",
    "categoria": "infantil",
-   "subcategoria": "experiência sensorial para bebês",
-   "descricao": "Experiências com arte e natureza para bebês explorarem texturas, cheiros, cores e formas, aos domingos. Gratuito, até 6 anos.",
+   "subcategoria": "espetáculo",
+   "descricao": "Espetáculo interativo ao ar livre do Sesc Verão 2027, em São Caetano do Sul. Gratuito.",
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-27",
+     "data": "2027-01-10",
      "hora": "11:00"
     }
    ],
    "inicio": null,
    "fim": null,
-   "dias_horarios": "dom 11h às 14h (6 a 27/12)",
-   "local": "Sesc Pinheiros (unidade a confirmar)",
+   "dias_horarios": null,
+   "local": "Espaço Verde Chico Mendes (Sesc São Caetano)",
    "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
+   "bairro": "Centro",
+   "cidade": "São Caetano do Sul",
+   "regiao": "Grande SP",
    "preco_min": 0.0,
    "preco_max": 0.0,
    "gratuito": true,
-   "faixa_etaria": "até 6 anos",
+   "faixa_etaria": "Livre",
    "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf",
-   "fonte": "Sesc SP (guia Em Cartaz dezembro 2026)",
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
    "promocao": null
   },
   {
-   "titulo": "CineClubinho: oficina de artesanato",
+   "titulo": "Saltimbancos com Banda Estralo",
    "categoria": "infantil",
-   "subcategoria": "oficina",
-   "descricao": "Oficina de artesanato do CineClubinho no Cinesesc, com entrada gratuita, em dois dias do fim de semana pós-Natal.",
+   "subcategoria": "show infantil",
+   "descricao": "Show musical da Banda Estralo no Sesc Verão 2027, em São Caetano do Sul. Gratuito.",
    "tipo_data": "unica",
    "datas": [
     {
-     "data": "2026-12-26",
-     "hora": "14:00"
-    },
-    {
-     "data": "2026-12-27",
-     "hora": "14:00"
+     "data": "2027-01-23",
+     "hora": "15:00"
     }
    ],
    "inicio": null,
    "fim": null,
    "dias_horarios": null,
-   "local": "Cinesesc",
+   "local": "Espaço Verde Chico Mendes (Sesc São Caetano)",
    "endereco": null,
-   "bairro": null,
-   "cidade": "São Paulo",
-   "regiao": null,
+   "bairro": "Centro",
+   "cidade": "São Caetano do Sul",
+   "regiao": "Grande SP",
    "preco_min": 0.0,
    "preco_max": 0.0,
    "gratuito": true,
-   "faixa_etaria": null,
+   "faixa_etaria": "Livre",
    "bom_para_criancas": true,
-   "link": "https://www.sescsp.org.br/editorial/filmes-da-semana-3/",
-   "fonte": "Sesc SP",
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
+   "promocao": null
+  },
+  {
+   "titulo": "Brinca Aí! Na Rua sem Wifi",
+   "categoria": "infantil",
+   "subcategoria": "brincadeiras",
+   "descricao": "Brincadeiras de rua no gramado do Sesc Mogi, no Sesc Verão 2027. Gratuito.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-02",
+     "hora": "14:00"
+    },
+    {
+     "data": "2027-01-03",
+     "hora": "14:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": "14h às 17h",
+   "local": "Sesc Mogi das Cruzes - Gramado Galpão",
+   "endereco": null,
+   "bairro": "Centro",
+   "cidade": "Mogi das Cruzes",
+   "regiao": "Grande SP",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "Livre",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
+   "promocao": null
+  },
+  {
+   "titulo": "Esporte Criança (Sesc Campinas)",
+   "categoria": "infantil",
+   "subcategoria": "esporte",
+   "descricao": "Atividade esportiva para crianças pequenas com adulto de referência, no Sesc Verão 2027.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-13",
+     "hora": "11:00"
+    },
+    {
+     "data": "2027-01-20",
+     "hora": "11:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": "quartas, 11h-12h e 17h30-18h30",
+   "local": "Sesc Campinas - Espaço Multiuso",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "Campinas",
+   "regiao": "Interior/Litoral",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "3 a 6 anos, com adulto",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
+   "promocao": null
+  },
+  {
+   "titulo": "Movimentos da Ginástica (Sesc Campinas)",
+   "categoria": "infantil",
+   "subcategoria": "esporte",
+   "descricao": "Vivência de ginástica para crianças pequenas com adulto de referência, no Sesc Verão 2027.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-15",
+     "hora": "16:00"
+    },
+    {
+     "data": "2027-01-22",
+     "hora": "16:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": "sextas, 16h-17h",
+   "local": "Sesc Campinas - Espaço Multiuso",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "Campinas",
+   "regiao": "Interior/Litoral",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "3 a 6 anos, com adulto",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
+   "promocao": null
+  },
+  {
+   "titulo": "Ritmos para Crianças (Sesc Campinas)",
+   "categoria": "infantil",
+   "subcategoria": "dança",
+   "descricao": "Aula de ritmos e movimento para crianças com adulto de referência, no Sesc Verão 2027.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-16",
+     "hora": "15:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": "15h-15h45",
+   "local": "Sesc Campinas - Espaço Multiuso",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "Campinas",
+   "regiao": "Interior/Litoral",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "a partir de 3 anos, com adulto",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
+   "promocao": null
+  },
+  {
+   "titulo": "Brincadeiras Refrescantes (Sesc Bauru)",
+   "categoria": "infantil",
+   "subcategoria": "brincadeiras",
+   "descricao": "Brincadeiras com água na praça de convivência do Sesc Bauru, nos fins de semana de janeiro.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-09",
+     "hora": "13:00"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "13:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "13:00"
+    },
+    {
+     "data": "2027-01-17",
+     "hora": "13:00"
+    },
+    {
+     "data": "2027-01-23",
+     "hora": "13:00"
+    },
+    {
+     "data": "2027-01-24",
+     "hora": "13:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": "sáb e dom, 13h",
+   "local": "Sesc Bauru - Praça de Convivência",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "Bauru",
+   "regiao": "Interior/Litoral",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": "Todas as idades",
+   "bom_para_criancas": true,
+   "link": "https://saopauloparacriancas.com.br/sesc-verao-2027/",
+   "fonte": "Sesc SP / São Paulo para Crianças (Sesc Verão 2027)",
    "promocao": null
   },
   {
@@ -4984,6 +4841,692 @@
    "preco_max": null,
    "gratuito": false,
    "promocao": null
+  },
+  {
+   "titulo": "Réveillon na Paulista 2027",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Virada gratuita na Paulista com Dubdogz, Lauana Prado, Joelma, Jão, Alcione, Péricles e Baby do Brasil; fogos silenciosos à meia-noite.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": "08:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Avenida Paulista",
+   "endereco": "Av. Paulista, 2355",
+   "bairro": "Bela Vista",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": 0.0,
+   "preco_max": 0.0,
+   "gratuito": true,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/",
+   "fonte": "Catraca Livre"
+  },
+  {
+   "titulo": "Réveillon no Edifício Martinelli - 12 horas de festa com Kasino",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de virada de 12 horas no Edifício Martinelli, com Kasino.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Edifício Martinelli",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": 358.4,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/reveillon-no-edificio-martinelli-12-horas-de-festa-com-kasino-31-12/3537493",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Réveillon La Nuit 2027 - Casa Aragon",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de réveillon com open bar premium e food, com Chemical Surf e Dre Guazzelli.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": "20:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Casa Aragon",
+   "endereco": null,
+   "bairro": "Butantã",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": "18 anos",
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/reveillon-la-nuit-2027-casa-aragon-open-bar-premium-food-sao-paulo/3537648",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Samba do Sol - Réveillon 2027",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de virada com samba, do fim da noite de 31/12 até as 6h de 1º de janeiro.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": "21:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Coringa Mada",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/lgc/3658116",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Réveillon no Tokyo - 12 horas de festa",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de virada de 12 horas, das 20h de 31/12 às 8h de 1º de janeiro.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": "20:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Tokyo",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/reveillon-no-tokyo-dong-jing-12-horas-de-festa/3500341",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Réveillon Ephigenia 2027",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de réveillon em São Paulo; detalhes na página de ingressos.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Ephigenia",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/reveillon-ephigenia-2027/3659332",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Réveillon dos Sonhos 2027",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de réveillon em São Paulo; detalhes na página de ingressos.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "A confirmar",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/reveillon-dos-sonhos-2027/3650798",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Réveillon 2027 La Vieiras - Festa de Ano Novo All Inclusive",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Festa de ano novo all inclusive com música ao vivo.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "La Vieiras",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://www.sympla.com.br/evento/reveillon-2027-la-vieiras-festa-de-ano-novo-all-inclusive-com-musica-ao-vivo/3563889",
+   "fonte": "Sympla"
+  },
+  {
+   "titulo": "Réveillon Sampa Festival 2027",
+   "categoria": "festival",
+   "subcategoria": "réveillon",
+   "descricao": "Réveillon com Nuwance, Matheuzinho, open bar premium e show de fogos.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2026-12-31",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sonora Garden (Estádio do Canindé)",
+   "endereco": null,
+   "bairro": "Canindé",
+   "cidade": "São Paulo",
+   "regiao": "Zona Norte",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://baressp.com.br/eventos/reveillon-sampa-festival-2027-tera-nuwance-matheuzinho-open-bar-premium-e-show-de-fogos-em-sao-paulo",
+   "fonte": "BaresSP"
+  },
+  {
+   "titulo": "Pianoquetoca - Antonio Vaz Lemes, Diálogo Entre Mundos (Wanderlust 2027)",
+   "categoria": "show",
+   "subcategoria": "jazz",
+   "descricao": "Show instrumental no Blue Note dentro do projeto Wanderlust 2027.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-20",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Blue Note São Paulo",
+   "endereco": "Av. Paulista, 2073",
+   "bairro": "Bela Vista",
+   "cidade": "São Paulo",
+   "regiao": "Centro",
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://visitesaopaulo.com/evento/pianoquetoca-antonio-vaz-lemes-dialogo-entre-mundos-wanderlust-2027/",
+   "fonte": "Visite São Paulo"
+  },
+  {
+   "titulo": "Rush - Fifty Something Tour (24/01, esgotado)",
+   "categoria": "show",
+   "subcategoria": "rock",
+   "descricao": "Retorno do trio canadense ao Brasil após 17 anos. Ingressos desta data esgotados.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-24",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Allianz Parque",
+   "endereco": "Av. Francisco Matarazzo, 1705",
+   "bairro": "Água Branca",
+   "cidade": "São Paulo",
+   "regiao": "Zona Oeste",
+   "preco_min": 445.0,
+   "preco_max": 1145.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://rollingstone.com.br/musica/quanto-custam-os-ingressos-para-show-extra-do-rush-em-sao-paulo/",
+   "fonte": "Rolling Stone Brasil"
+  },
+  {
+   "titulo": "Maiara e Maraisa",
+   "categoria": "show",
+   "subcategoria": "sertanejo",
+   "descricao": "Show da dupla sertaneja em São Paulo; local e horário não confirmados.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-22",
+     "hora": null
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": null,
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": null,
+   "preco_max": null,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://metropoles.com/sao-paulo/principais-shows-2027-sao-paulo",
+   "fonte": "Metrópoles"
+  },
+  {
+   "titulo": "Planta e Raiz - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "reggae",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 18.0,
+   "preco_max": 60.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Majur - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-08",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-09",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-10",
+     "hora": "18:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 21.0,
+   "preco_max": 70.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Cordel do Fogo Encantado - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "rock",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-15",
+     "hora": "20:00"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 21.0,
+   "preco_max": 70.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Kleiton e Kledir - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-15",
+     "hora": "20:30"
+    },
+    {
+     "data": "2027-01-16",
+     "hora": "20:30"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 21.0,
+   "preco_max": 70.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Coro de Câmara do Vale do Paraíba - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "coral",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-17",
+     "hora": "18:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 9.0,
+   "preco_max": 30.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Don L - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "rap",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-22",
+     "hora": "20:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 21.0,
+   "preco_max": 70.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Valter Lobo (POR) - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-22",
+     "hora": "20:30"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 18.0,
+   "preco_max": 60.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Galocantô - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-23",
+     "hora": "20:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 18.0,
+   "preco_max": 60.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Moda de Rock convida Andreas Kisser - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "rock",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-23",
+     "hora": "20:30"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 18.0,
+   "preco_max": 60.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "Zezé Motta - Sesc Belenzinho",
+   "categoria": "show",
+   "subcategoria": "MPB",
+   "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+   "tipo_data": "unica",
+   "datas": [
+    {
+     "data": "2027-01-24",
+     "hora": "18:00"
+    },
+    {
+     "data": "2027-01-25",
+     "hora": "18:00"
+    }
+   ],
+   "inicio": null,
+   "fim": null,
+   "dias_horarios": null,
+   "local": "Sesc Belenzinho",
+   "endereco": "Rua Padre Adelino, 1000",
+   "bairro": "Belenzinho",
+   "cidade": "São Paulo",
+   "regiao": "Zona Leste",
+   "preco_min": 18.0,
+   "preco_max": 60.0,
+   "gratuito": false,
+   "faixa_etaria": null,
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+   "fonte": "Sesc SP / ABC do ABC"
+  },
+  {
+   "titulo": "O Neguinho da Beija-Flor - Musical",
+   "categoria": "teatro",
+   "subcategoria": "musical",
+   "descricao": "Musical sobre a trajetória de Neguinho da Beija-Flor.",
+   "tipo_data": "temporada",
+   "datas": [],
+   "inicio": "2027-01-07",
+   "fim": "2027-01-31",
+   "dias_horarios": "qui e sex 20h30, sáb 17h30 e 20h30, dom 17h e 20h",
+   "local": "Teatro Claro Mais",
+   "endereco": "Rua Olimpíadas, 360",
+   "bairro": "Vila Olímpia",
+   "cidade": "São Paulo",
+   "regiao": "Zona Sul",
+   "preco_min": 30.0,
+   "preco_max": 350.0,
+   "gratuito": false,
+   "faixa_etaria": "14 anos",
+   "bom_para_criancas": false,
+   "promocao": null,
+   "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161",
+   "fonte": "Uhuu / ABC do ABC"
   },
   {
    "titulo": "Pixel Zoo Ocean",
@@ -6412,6 +6955,30 @@
    "bom_para_criancas": true,
    "link": "https://saopauloparacriancas.com.br/museu-catavento-programacao-ferias-espetaculos/",
    "fonte": "São Paulo para Crianças",
+   "promocao": null
+  },
+  {
+   "titulo": "Edifício Solar",
+   "categoria": "teatro",
+   "subcategoria": "comédia",
+   "descricao": "Comédia ácida sobre uma família de classe média que se reúne para um jantar e enfrenta revelações sobre a estrutura insegura do prédio.",
+   "tipo_data": "temporada",
+   "datas": null,
+   "inicio": "2027-01-27",
+   "fim": "2027-04-29",
+   "dias_horarios": "qua e qui 20h (sem sessão em 11 e 12/2, 11, 24 e 25/3)",
+   "local": "Teatro FAAP",
+   "endereco": null,
+   "bairro": null,
+   "cidade": "São Paulo",
+   "regiao": null,
+   "preco_min": 60.0,
+   "preco_max": 120.0,
+   "gratuito": false,
+   "faixa_etaria": "12 anos",
+   "bom_para_criancas": false,
+   "link": "https://abcdoabc.com.br/edificio-solar-estreia-teatro-faap-27-janeiro/",
+   "fonte": "ABC do ABC",
    "promocao": null
   }
  ]

@@ -1,92 +1,5 @@
 [
  {
-  "titulo": "MC Livinho - Fazer Falta Tour",
-  "categoria": "show",
-  "subcategoria": "funk",
-  "descricao": "Último show da carreira de MC Livinho antes de uma pausa, com a turnê Fazer Falta; portões às 19h e show às 21h.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-23",
-    "hora": "21:00"
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Espaço Unimed",
-  "endereco": "Rua Tagipuru, 795",
-  "bairro": "Barra Funda",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": "16 anos",
-  "bom_para_criancas": false,
-  "link": "https://visitesaopaulo.com/evento/livinho-fazer-falta-tour-2026/",
-  "fonte": "Visite São Paulo",
-  "promocao": null
- },
- {
-  "titulo": "Anyma - ÆDEN",
-  "categoria": "show",
-  "subcategoria": "música eletrônica",
-  "descricao": "Única apresentação no Brasil do projeto de música eletrônica Anyma, no Nubank Parque.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-23",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Nubank Parque",
-  "endereco": null,
-  "bairro": "Água Branca",
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "link": "https://www.riotimesonline.com/nubank-parque-anyma-sao-paulo-2026/",
-  "fonte": "Rio Times",
-  "promocao": null
- },
- {
-  "titulo": "The Christmas Jazz Big Band",
-  "categoria": "show",
-  "subcategoria": "jazz/natal",
-  "descricao": "Big band de jazz com repertório natalino no Blue Note.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-23",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Blue Note São Paulo",
-  "endereco": "Av. Paulista, 2073",
-  "bairro": "Consolação",
-  "cidade": "São Paulo",
-  "regiao": "Centro",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/the-christmas-jazz-big-band-sao-paulo-2026-12-23",
-  "fonte": "Livehoje"
- },
- {
   "titulo": "Réveillon 2027 - Blue Note São Paulo",
   "categoria": "show",
   "subcategoria": "réveillon",
@@ -406,43 +319,6 @@
   "fonte": "Livehoje"
  },
  {
-  "titulo": "Rodrigo Teaser - Tributo ao Rei do Pop",
-  "categoria": "show",
-  "subcategoria": "tributo",
-  "descricao": "Espetáculo em homenagem a Michael Jackson no Teatro Bradesco.",
-  "tipo_data": "unica",
-  "datas": [
-   {
-    "data": "2026-12-21",
-    "hora": null
-   },
-   {
-    "data": "2026-12-22",
-    "hora": null
-   },
-   {
-    "data": "2026-12-23",
-    "hora": null
-   }
-  ],
-  "inicio": null,
-  "fim": null,
-  "dias_horarios": null,
-  "local": "Teatro Bradesco",
-  "endereco": null,
-  "bairro": null,
-  "cidade": "São Paulo",
-  "regiao": "Zona Oeste",
-  "preco_min": null,
-  "preco_max": null,
-  "gratuito": false,
-  "faixa_etaria": null,
-  "bom_para_criancas": false,
-  "promocao": null,
-  "link": "https://livehoje.com.br/evento/sao-paulo/rodrigo-teaser-tributo-ao-rei-do-pop-sao-paulo-2026-12-21",
-  "fonte": "Livehoje"
- },
- {
   "titulo": "Fourplusone - Tina Turner e a história de Anna Mae",
   "categoria": "show",
   "subcategoria": "tributo",
@@ -528,5 +404,691 @@
   "preco_max": null,
   "gratuito": false,
   "promocao": null
+ },
+ {
+  "titulo": "Réveillon na Paulista 2027",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Virada gratuita na Paulista com Dubdogz, Lauana Prado, Joelma, Jão, Alcione, Péricles e Baby do Brasil; fogos silenciosos à meia-noite.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": "08:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Avenida Paulista",
+  "endereco": "Av. Paulista, 2355",
+  "bairro": "Bela Vista",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 0,
+  "preco_max": 0,
+  "gratuito": true,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://catracalivre.com.br/gira/reveillon-na-paulista-2027-vai-ter-alcione-jao-joelma-lauana-prado-pericles-e-baby-do-brasil/",
+  "fonte": "Catraca Livre"
+ },
+ {
+  "titulo": "Réveillon no Edifício Martinelli - 12 horas de festa com Kasino",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de virada de 12 horas no Edifício Martinelli, com Kasino.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Edifício Martinelli",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 358.4,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/reveillon-no-edificio-martinelli-12-horas-de-festa-com-kasino-31-12/3537493",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Réveillon La Nuit 2027 - Casa Aragon",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de réveillon com open bar premium e food, com Chemical Surf e Dre Guazzelli.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Casa Aragon",
+  "endereco": null,
+  "bairro": "Butantã",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": "18 anos",
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/reveillon-la-nuit-2027-casa-aragon-open-bar-premium-food-sao-paulo/3537648",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Samba do Sol - Réveillon 2027",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de virada com samba, do fim da noite de 31/12 até as 6h de 1º de janeiro.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": "21:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Coringa Mada",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/lgc/3658116",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Réveillon no Tokyo - 12 horas de festa",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de virada de 12 horas, das 20h de 31/12 às 8h de 1º de janeiro.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Tokyo",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/reveillon-no-tokyo-dong-jing-12-horas-de-festa/3500341",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Réveillon Ephigenia 2027",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de réveillon em São Paulo; detalhes na página de ingressos.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Ephigenia",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/reveillon-ephigenia-2027/3659332",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Réveillon dos Sonhos 2027",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de réveillon em São Paulo; detalhes na página de ingressos.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "A confirmar",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/reveillon-dos-sonhos-2027/3650798",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Réveillon 2027 La Vieiras - Festa de Ano Novo All Inclusive",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Festa de ano novo all inclusive com música ao vivo.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "La Vieiras",
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://www.sympla.com.br/evento/reveillon-2027-la-vieiras-festa-de-ano-novo-all-inclusive-com-musica-ao-vivo/3563889",
+  "fonte": "Sympla"
+ },
+ {
+  "titulo": "Réveillon Sampa Festival 2027",
+  "categoria": "festival",
+  "subcategoria": "réveillon",
+  "descricao": "Réveillon com Nuwance, Matheuzinho, open bar premium e show de fogos.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2026-12-31",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sonora Garden (Estádio do Canindé)",
+  "endereco": null,
+  "bairro": "Canindé",
+  "cidade": "São Paulo",
+  "regiao": "Zona Norte",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://baressp.com.br/eventos/reveillon-sampa-festival-2027-tera-nuwance-matheuzinho-open-bar-premium-e-show-de-fogos-em-sao-paulo",
+  "fonte": "BaresSP"
+ },
+ {
+  "titulo": "Pianoquetoca - Antonio Vaz Lemes, Diálogo Entre Mundos (Wanderlust 2027)",
+  "categoria": "show",
+  "subcategoria": "jazz",
+  "descricao": "Show instrumental no Blue Note dentro do projeto Wanderlust 2027.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-20",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Blue Note São Paulo",
+  "endereco": "Av. Paulista, 2073",
+  "bairro": "Bela Vista",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://visitesaopaulo.com/evento/pianoquetoca-antonio-vaz-lemes-dialogo-entre-mundos-wanderlust-2027/",
+  "fonte": "Visite São Paulo"
+ },
+ {
+  "titulo": "Rush - Fifty Something Tour (24/01, esgotado)",
+  "categoria": "show",
+  "subcategoria": "rock",
+  "descricao": "Retorno do trio canadense ao Brasil após 17 anos. Ingressos desta data esgotados.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-24",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Allianz Parque",
+  "endereco": "Av. Francisco Matarazzo, 1705",
+  "bairro": "Água Branca",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": 445,
+  "preco_max": 1145,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://rollingstone.com.br/musica/quanto-custam-os-ingressos-para-show-extra-do-rush-em-sao-paulo/",
+  "fonte": "Rolling Stone Brasil"
+ },
+ {
+  "titulo": "Maiara e Maraisa",
+  "categoria": "show",
+  "subcategoria": "sertanejo",
+  "descricao": "Show da dupla sertaneja em São Paulo; local e horário não confirmados.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-22",
+    "hora": null
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": null,
+  "endereco": null,
+  "bairro": null,
+  "cidade": "São Paulo",
+  "regiao": null,
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://metropoles.com/sao-paulo/principais-shows-2027-sao-paulo",
+  "fonte": "Metrópoles"
+ },
+ {
+  "titulo": "Planta e Raiz - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "reggae",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-08",
+    "hora": "20:00"
+   },
+   {
+    "data": "2027-01-09",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 18,
+  "preco_max": 60,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Majur - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-08",
+    "hora": "20:30"
+   },
+   {
+    "data": "2027-01-09",
+    "hora": "20:30"
+   },
+   {
+    "data": "2027-01-10",
+    "hora": "18:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 21,
+  "preco_max": 70,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Cordel do Fogo Encantado - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "rock",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-15",
+    "hora": "20:00"
+   },
+   {
+    "data": "2027-01-16",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 21,
+  "preco_max": 70,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Kleiton e Kledir - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-15",
+    "hora": "20:30"
+   },
+   {
+    "data": "2027-01-16",
+    "hora": "20:30"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 21,
+  "preco_max": 70,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Coro de Câmara do Vale do Paraíba - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "coral",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-17",
+    "hora": "18:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 9,
+  "preco_max": 30,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Don L - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "rap",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-22",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 21,
+  "preco_max": 70,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Valter Lobo (POR) - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-22",
+    "hora": "20:30"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 18,
+  "preco_max": 60,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Galocantô - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-23",
+    "hora": "20:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 18,
+  "preco_max": 60,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Moda de Rock convida Andreas Kisser - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "rock",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-23",
+    "hora": "20:30"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 18,
+  "preco_max": 60,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "Zezé Motta - Sesc Belenzinho",
+  "categoria": "show",
+  "subcategoria": "MPB",
+  "descricao": "Show na programação de janeiro do Sesc Belenzinho.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-24",
+    "hora": "18:00"
+   },
+   {
+    "data": "2027-01-25",
+    "hora": "18:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Sesc Belenzinho",
+  "endereco": "Rua Padre Adelino, 1000",
+  "bairro": "Belenzinho",
+  "cidade": "São Paulo",
+  "regiao": "Zona Leste",
+  "preco_min": 18,
+  "preco_max": 60,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://abcdoabc.com.br/sesc-belenzinho-agenda-shows-janeiro-2027/",
+  "fonte": "Sesc SP / ABC do ABC"
+ },
+ {
+  "titulo": "O Neguinho da Beija-Flor - Musical",
+  "categoria": "teatro",
+  "subcategoria": "musical",
+  "descricao": "Musical sobre a trajetória de Neguinho da Beija-Flor.",
+  "tipo_data": "temporada",
+  "datas": [],
+  "inicio": "2027-01-07",
+  "fim": "2027-01-31",
+  "dias_horarios": "qui e sex 20h30, sáb 17h30 e 20h30, dom 17h e 20h",
+  "local": "Teatro Claro Mais",
+  "endereco": "Rua Olimpíadas, 360",
+  "bairro": "Vila Olímpia",
+  "cidade": "São Paulo",
+  "regiao": "Zona Sul",
+  "preco_min": 30,
+  "preco_max": 350,
+  "gratuito": false,
+  "faixa_etaria": "14 anos",
+  "bom_para_criancas": false,
+  "promocao": null,
+  "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161",
+  "fonte": "Uhuu / ABC do ABC"
  }
 ]
