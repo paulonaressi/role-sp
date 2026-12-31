@@ -1475,5 +1475,90 @@
   "link": "https://abcdoabc.com.br/edificio-solar-estreia-teatro-faap-27-janeiro/",
   "fonte": "ABC do ABC",
   "promocao": null
+ },
+ {
+  "subcategoria": "teatro infantil",
+  "descricao": "Espetáculo infantil de 50 minutos que une peça, oficina de arte e tecnologia, com Daniel Warren.",
+  "tipo_data": "unica",
+  "datas": [
+   {
+    "data": "2027-01-16",
+    "hora": "11:00"
+   },
+   {
+    "data": "2027-01-23",
+    "hora": "11:00"
+   },
+   {
+    "data": "2027-01-30",
+    "hora": "11:00"
+   }
+  ],
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "local": "Teatro Multiplan (MorumbiShopping)",
+  "endereco": "Av. Roque Petroni Júnior, 1089",
+  "bairro": "Jardim das Acácias",
+  "cidade": "São Paulo",
+  "regiao": "Zona Sul",
+  "preco_min": 40,
+  "preco_max": 80,
+  "gratuito": false,
+  "faixa_etaria": "Livre",
+  "bom_para_criancas": true,
+  "link": "https://abcdoabc.com.br/evento/teatro-multiplan-espetaculo-infantil/",
+  "fonte": "ABC do ABC",
+  "promocao": null,
+  "titulo": "Teatro de Ideias, com Daniel Warren",
+  "categoria": "infantil"
+ },
+ {
+  "subcategoria": "teatro infantil",
+  "descricao": "Espetáculo infantil em cartaz no Teatro B32 durante as férias de janeiro. Horários e preços não constam na fonte consultada.",
+  "tipo_data": "temporada",
+  "datas": null,
+  "inicio": "2027-01-16",
+  "fim": "2027-01-31",
+  "dias_horarios": null,
+  "local": "Teatro B32",
+  "endereco": "Av. Brigadeiro Faria Lima, 3732",
+  "bairro": "Itaim Bibi",
+  "cidade": "São Paulo",
+  "regiao": "Zona Oeste",
+  "preco_min": null,
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": "Livre",
+  "bom_para_criancas": true,
+  "link": "https://saopauloparacriancas.com.br/teatro-b32-programacao-infantil-abril-2025/",
+  "fonte": "São Paulo para Crianças",
+  "promocao": null,
+  "titulo": "No Colo da Mata",
+  "categoria": "infantil"
+ },
+ {
+  "subcategoria": "programação de férias",
+  "descricao": "Janeiro no Vão Livre com DJs às sextas, yoga aos domingos, oficinas e o espetáculo O Gato Malhado e a Andorinha Sinhá (23/1, 15h, com Libras).",
+  "tipo_data": "temporada",
+  "datas": null,
+  "inicio": "2027-01-08",
+  "fim": "2027-01-31",
+  "dias_horarios": "sex 18h-22h (DJs); sáb 15h (Pirambô, teatro, oficina); dom 10h (yoga)",
+  "local": "MASP",
+  "endereco": "Av. Paulista, 1578",
+  "bairro": "Bela Vista",
+  "cidade": "São Paulo",
+  "regiao": "Centro",
+  "preco_min": 0,
+  "preco_max": 0,
+  "gratuito": true,
+  "faixa_etaria": null,
+  "bom_para_criancas": true,
+  "link": "https://abcdoabc.com.br/masp-abre-ferias-gratuitas-teatro-infantil-jazz/",
+  "fonte": "ABC do ABC",
+  "promocao": null,
+  "titulo": "Férias no MASP: programação gratuita no Vão Livre",
+  "categoria": "passeio"
  }
 ]

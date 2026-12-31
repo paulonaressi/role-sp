@@ -1090,5 +1090,121 @@
   "promocao": null,
   "link": "https://uhuu.com/evento/sp/sao-paulo/o-neguinho-da-beija-flor-musical-17161",
   "fonte": "Uhuu / ABC do ABC"
+ },
+ {
+  "categoria": "show",
+  "tipo_data": "unica",
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "cidade": "São Paulo",
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "titulo": "Baco Exu do Blues - Espaço Unimed",
+  "subcategoria": "rap/hip hop",
+  "descricao": "Baco Exu do Blues abre o ano no palco do Espaço Unimed, na Barra Funda, com repertório de sucessos.",
+  "datas": [
+   {
+    "data": "2027-01-22",
+    "hora": "23:00"
+   }
+  ],
+  "local": "Espaço Unimed",
+  "endereco": "Rua Tagipuru, 795",
+  "bairro": "Barra Funda",
+  "regiao": "Zona Oeste",
+  "preco_min": 70,
+  "link": "https://www.ticket360.com.br/evento/34394/ingressos-para-baco-exu-do-blues/ingressos",
+  "fonte": "Catraca Livre"
+ },
+ {
+  "categoria": "show",
+  "tipo_data": "unica",
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "cidade": "São Paulo",
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "titulo": "Majis - MAJ'IS'ROCK - Casa Natura Musical",
+  "subcategoria": "rock/R&B",
+  "descricao": "Estreia de Majis na Casa Natura, com rap, rock, R&B e soul, guitarras distorcidas e batidas intensas.",
+  "datas": [
+   {
+    "data": "2027-01-28",
+    "hora": "21:00"
+   }
+  ],
+  "link": "https://visitesaopaulo.com/evento/majis-majisrock-2027/",
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "regiao": "Zona Oeste",
+  "fonte": "Visite São Paulo",
+  "preco_min": null
+ },
+ {
+  "categoria": "show",
+  "tipo_data": "unica",
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "cidade": "São Paulo",
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "titulo": "Fundo de Quintal - Casa Natura Musical",
+  "subcategoria": "pagode",
+  "descricao": "Grupo carioca com cinco décadas de história, nascido nas rodas do Cacique de Ramos, traz o repertório clássico do pagode.",
+  "datas": [
+   {
+    "data": "2027-01-30",
+    "hora": "22:00"
+   }
+  ],
+  "link": "https://visitesaopaulo.com/evento/fundo-de-quintal-2027/",
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "regiao": "Zona Oeste",
+  "fonte": "Visite São Paulo",
+  "preco_min": null
+ },
+ {
+  "categoria": "show",
+  "tipo_data": "unica",
+  "inicio": null,
+  "fim": null,
+  "dias_horarios": null,
+  "cidade": "São Paulo",
+  "preco_max": null,
+  "gratuito": false,
+  "faixa_etaria": null,
+  "bom_para_criancas": false,
+  "promocao": null,
+  "titulo": "Ritaleena - Ensaio Geral - Casa Natura Musical",
+  "subcategoria": "bloco de carnaval",
+  "descricao": "Bloco Ritaleena celebra 12 anos com ensaio no palco da Casa, inspirado no espírito irreverente de Rita Lee.",
+  "datas": [
+   {
+    "data": "2027-01-24",
+    "hora": null
+   }
+  ],
+  "link": "https://visitesaopaulo.com/evento/ritaleena-ensaio-geral-2027/",
+  "local": "Casa Natura Musical",
+  "endereco": "Rua Artur de Azevedo, 2134",
+  "bairro": "Pinheiros",
+  "regiao": "Zona Oeste",
+  "fonte": "Visite São Paulo",
+  "preco_min": null
  }
 ]
